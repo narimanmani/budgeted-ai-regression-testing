@@ -1,0 +1,38 @@
+\begin{figure}[!htbp]
+\centering
+\begin{tikzpicture}[x=8cm,y=4.5cm,>=Stealth,font=\small]
+  \fill[blue!8] (0,0)--(0,1)--(0.666667,0)--cycle;
+  \draw[->] (0,0)--(1.06,0) node[right] {$\rho$};
+  \draw[->] (0,0)--(0,1.12) node[above] {$\alpha$};
+  \foreach \x/\label in {0/0,0.5/0.5,1/1}
+    \draw (\x,0.012)--(\x,-0.012) node[below] {\label};
+  \foreach \y/\label in {0.5/0.5,1/1}
+    \draw (0.008,\y)--(-0.008,\y) node[left] {\label};
+  \draw[dotted,gray] (0,1)--(1,1);
+  \draw[thick,green!40!black,dash dot] (0,1)--(1,0.5);
+  \draw[thick,orange!80!black,dashed] (0,1)--(1,0);
+  \draw[thick,blue!70!black] (0,1)--(0.666667,0);
+  \node[anchor=west] at (0.73,1.04) {$m=0$};
+  \node[anchor=west,text=green!40!black] at (0.83,0.64) {$m=1$};
+  \node[anchor=west,text=orange!80!black] at (0.73,0.33) {$m=2$};
+  \node[anchor=west,text=blue!70!black] at (0.48,0.36) {$m=3$};
+  \node[align=left,anchor=west,text=blue!65!black] at (0.025,0.16)
+    {Fewer requests\\than full retesting\\for $m=3$};
+  \fill (0.30,0.50) circle[radius=1.5pt];
+  \node[anchor=east,font=\scriptsize] at (0.27,0.50) {$(0.30,0.50)$};
+  \node at (0.52,-0.18) {Profile-purchase ratio};
+  \node[rotate=90] at (-0.12,0.53) {Executed-pair fraction};
+\end{tikzpicture}
+\caption{Analytical request-cost boundary $m\rho/2+\alpha=1$. Points below a
+line use fewer requests than complete paired retesting at that profiling
+intensity. The shaded region is the $m=3$ saving region. Neither the lines nor
+the illustrative point are additional experimental observations. That point
+has normalized demand 0.95 for $m=3$. Request
+savings alone do not establish preserved detection. The model assumes complete
+profile blocks and fresh selected endpoints.}
+\Description{A line plot of profile-purchase ratio against executed-pair
+fraction. The break-even line becomes steeper as profiling intensity rises
+from zero to three. The region below the line for three profiles is shaded.
+An illustrative point at ratios 0.30 and 0.50 has normalized demand 0.95.}
+\label{fig:acquisition-boundary}
+\end{figure}

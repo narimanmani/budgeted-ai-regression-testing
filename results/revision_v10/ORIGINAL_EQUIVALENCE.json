@@ -1,0 +1,20 @@
+{
+  "by_method": {
+    "CG1": 288,
+    "always_combined": 288,
+    "budgeted_retest_all": 288,
+    "cost_only": 288,
+    "history_only": 288,
+    "impact_only": 288,
+    "seeded_random": 288
+  },
+  "compared": "episode selections, operational outcomes and flips, acquisition IDs, chosen arms, impact statistics, reference metrics, all recorded non-CPU costs",
+  "cpu_fields_excluded": [
+    "decision_cpu_seconds",
+    "operational_mask_cpu_seconds",
+    "total_allocated_native_wall_plus_controller_cpu_proxy_seconds"
+  ],
+  "saved_results_modified": false,
+  "status": "PASS",
+  "trajectories_checked": 2016
+}

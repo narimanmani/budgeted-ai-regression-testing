@@ -7,6 +7,47 @@ containers, models or paid providers. It does not claim to reexecute the
 original application environment or to independently validate the authored
 requirements.
 
+## Reconstruct the additional post hoc revision
+
+The A01–A14 / R01–R14 revision has a separate one-command saved-record path:
+
+```text
+python -I -B experiment/revision_v10/reproduce.py --output reproduced/revision-v10
+```
+
+For a fully local reconstruction, provide an already downloaded pinned archive:
+
+```text
+python -I -B experiment/revision_v10/reproduce.py --archive downloads/archives/transfer_v9_evidence.zip --output reproduced/revision-v10-local
+```
+
+Use a fresh output directory. The wrapper verifies the existing v9 ZIP and its
+4,489 manifest-bound files, stages a separate workspace, then runs the revision
+under a guard against network and child-process dispatch. Without `--archive`,
+only retrieval of that pinned old archive may use the network. There are no new
+application/model observations. The extension uses the standard library and was
+checked with Python 3.13.13; the original full-study audit commands below retain
+their Python 3.12 requirement.
+
+The checked reconstruction completed all 2,016 original trajectory equivalence
+comparisons before the additional analyses. It evaluated 10,920 canonical input
+configurations (10,608 normalized identities, 312 explicit-default aliases),
+covering 11,976 R-family memberships, with zero new native requests, zero model
+calls and zero attempted prohibited dispatches. The code/design/input hashes
+are bound in `results/REANALYSIS_PLAN.json` before scientific result output and
+rechecked before completion. `results/RUN_RECEIPT.json` binds the findings hash;
+`results/FINDINGS.json` lists output hashes. Timestamps and runtime receipts are
+bookkeeping and can differ on another host.
+
+See [the public revision code and schema guide](../experiment/revision_v10/README.md),
+[the completed result directory](../results/revision_v10/), and
+[the bounded result interpretation](REVISION_V10_RESULTS.md). Cached old
+endpoints, known future acquisition schedules, nested first-m profiles,
+same-state no/partial reuse and idealized recorded-duration budgets each have
+explicit assumptions. Reconstruction verifies saved-data consistency; it does
+not repeat native experiments, add independent faults, or measure online
+throughput. Original v8/v9 commands and results remain available below.
+
 ## Choose a level of inspection
 
 | Level | Inputs | What you can do |

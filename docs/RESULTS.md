@@ -5,6 +5,38 @@ is stored. The canonical reports are [the main Vanna/Rasa report](../experiment/
 and [the separate OpenWebUI/Dify report](../experiment/RESULTS_DEVELOPMENT_V8.md).
 They preserve unsuccessful attempts, null effects and unfavorable comparisons.
 
+## Additional post hoc analyses (November 29)
+
+[The complete revision results digest](REVISION_V10_RESULTS.md) supplements the
+original sections below. A01–A14 reanalyze the same saved records; R01–R14 vary
+recognition/history channels, synthetic error/omission rates and seeds,
+inexpensive controls, profiling intensity, caches, allocation, reuse and
+recorded-duration allowances. No original primary findings or evidence bytes are
+replaced. There are still four upstream historical cases.
+
+The [completed receipt](../results/revision_v10/RUN_RECEIPT.json) records 2,016
+original-equivalence passes, 10,920 canonical input configurations representing
+10,608 normalized identities, 11,976 extension memberships, and zero new
+native/model calls or attempted prohibited dispatches. Explicit-default aliases
+are visible in the [identity table](../results/revision_v10/NORMALIZED_IDENTITY_ALIASES.csv).
+
+The principal findings are conditional. CG1's fixed-anchor R01 detections are
+261/142/240/126 for exact / recognition-only / feedback-only / both perturbed
+channels, out of 384 repeated reference opportunities. Profile-free controls
+match catalog retesting; the comparison with CG1 changes between budgets 128
+and 256. Paid local filtering has no exact-channel detection gain and only a
+small noisy gain. Lower profiling intensity changes the acquisition tradeoff;
+mask signs and allocation effects depend on the declared setting and budget.
+The digest retains the unfavorable and null comparisons.
+
+Use the [full output directory](../results/revision_v10/) for exact table cells.
+Unique-case union recall and defect-trajectory instance recall are distinct.
+The [request-cost boundary](../results/tikz/acquisition-boundary.tex) is analytical,
+and [separated channels](../results/tikz/posthoc-channels.tex) is a post hoc
+recorded-outcome figure. Neither adds native evidence or online performance
+measurement. Commands and output schemas are in the
+[revision guide](../experiment/revision_v10/README.md).
+
 ## Evidence and denominators
 
 The main study has four historical faults in two pinned native-path settings.

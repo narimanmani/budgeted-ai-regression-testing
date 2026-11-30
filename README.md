@@ -18,6 +18,9 @@ applications.**
 | Goal | Entry point |
 |---|---|
 | Understand every main finding and its limits | [Results explained](docs/RESULTS.md) |
+| Read the additional post hoc A01–A14 / R01–R14 findings | [Offline revision results](docs/REVISION_V10_RESULTS.md) |
+| Reconstruct the offline revision in one command | [Revision reproduction guide](experiment/revision_v10/README.md) |
+| Browse every completed revision table and receipt | [Revision results](results/revision_v10/) |
 | Inspect the four historical source changes | [Case studies](docs/CASE_STUDIES.md) |
 | Understand the recorded execution environments | [Environments](docs/ENVIRONMENTS.md) |
 | Verify and reconstruct the saved results offline | [Reproducibility instructions](docs/REPRODUCIBILITY.md) |
@@ -205,6 +208,53 @@ reference index returns a bracketed label in a later native index, violating
 the same bare-label contract. The original results and a separately labeled
 post hoc sensitivity are both retained. [Supporting results explained](docs/RESULTS.md#supporting-native-ordering-study-v8).
 
+## Additional post hoc offline analyses (November 29)
+
+The revision adds A01–A14 saved-record analyses and R01–R14 diagnostic
+sensitivities. It preserves the original v8/v9 reports, evidence and result
+folders. A fresh reconstruction from the pinned public archive verified all
+2,016 original trajectories, analyzed 10,920 canonical input configurations
+(10,608 distinct normalized engine identities), and covered 11,976 extension
+memberships with **zero new native/model calls and zero attempted prohibited
+dispatches**. These counts do not add independent defects or applications.
+
+The channel diagnostic separates current recognition from retained historical
+feedback. At its fixed .25 judgment/.25 omission anchor, CG1 detects 261 repeated
+opportunities with exact channels, 142 with recognition-only error, 240 with
+feedback-only error, and 126 with both perturbed, out of 384 reference
+opportunities across 24 finite contexts. The feedback effect is policy-dependent;
+paid history-only can improve in some contexts. These are post hoc diagnostics,
+not an empirical estimate of a real checker's error rate.
+
+Profile-free history controls tie catalog retesting on detection, false alarms
+and request allocation in their anchor. At budget 128, they detect more than
+m=3 CG1 at the same request allocation, with more noisy false alarms. At budget
+256, CG1 ties their detections while allocating fewer requests and producing
+fewer noisy false alarms. Paid local-history filtering ties CG1 with exact
+channels and gains three repeated detections in two noisy contexts, without
+additional detected defect instances. Mask interaction signs vary, and profiling
+intensity, reuse and duration assumptions materially affect the finite results.
+
+From the cloned repository:
+
+```text
+python -I -B experiment/revision_v10/reproduce.py --output reproduced/revision-v10
+```
+
+The wrapper downloads only the pinned **existing** v9 evidence archive if it is
+not already available; an explicit `--archive` supports reconstruction without
+downloading. Subsequent analysis rejects network and child-process dispatch.
+See [the complete command/schema guide](experiment/revision_v10/README.md),
+[all results and assumptions](docs/REVISION_V10_RESULTS.md), and
+[the completed run receipt](results/revision_v10/RUN_RECEIPT.json).
+
+The analytical [acquisition boundary](results/tikz/acquisition-boundary.tex)
+assumes complete profiles and fresh selected endpoints; its illustrative point
+is not an observation. The [channel figure](results/tikz/posthoc-channels.tex)
+shows recorded-outcome diagnostics. Cached endpoints require exact identity;
+reuse sensitivities revisit the same saved states; recorded-duration allowances
+are idealized saved-cost allocations, not measured online runtime or deadlines.
+
 ## Inspect or reconstruct the results
 
 Clone with Git long-path support enabled; some retained upstream paths exceed
@@ -252,9 +302,11 @@ experiment/RESULTS_TRANSFER_V9.md  Sealed main-study report
 experiment/RESULTS_DEVELOPMENT_V8.md
 experiment/transfer_v9/            Main design, cohorts, case bindings, runners and auditors
 experiment/development_v8/         Supporting design, evaluator and archive tooling
+experiment/revision_v10/           Post hoc saved-record analyses and one-command reconstruction
 results/v9/                       CSV tables, PNG/SVG figures and presentation receipts
 results/v8/                       Compact supporting-study summaries
-results/tikz/                     Five original native TikZ figure sources and usage notes
+results/revision_v10/              Complete additional analyses, diagnostics and run receipts
+results/tikz/                     Five preserved original and two additional TikZ sources
 evidence/                         Original archive manifests, guides and ZIP checksums
 scripts/                          Release download and saved-data reproduction helpers
 ```
@@ -297,9 +349,10 @@ do not substitute for author review of the research requirements and conclusions
 - Rasa forms begin with parsed entity events, and its ranking path uses a
   non-generative trained classifier. Neither study validates an entire unseen
   deployed application.
-- Edge omissions and judgment flips are synthetic, precommitted stresses;
-  they do not measure natural prevalence or separate immediate recognition
-  errors from all subsequent feedback effects.
+- Original edge omissions and judgment flips are synthetic, precommitted
+  stresses and do not measure natural prevalence. The additional post hoc R01
+  design separates recognition and feedback channels within the finite replay
+  frame; it does not establish natural checker-error or deployment effects.
 - Native-request quotas, measured wall intervals, controller CPU and the hybrid
   proxy are different units. No production wall-budget optimum or energy saving
   is established.

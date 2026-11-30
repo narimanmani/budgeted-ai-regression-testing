@@ -1,0 +1,12 @@
+{
+  "acquisition-boundary.tex": {
+    "data_scope": "Analytical complete-profile/fresh-endpoint boundary; illustrative point is not an observation",
+    "sha256": "d7d7a1275692f91a76b14bcb4064819465a742799eebcbfe0e2d020ba6700dd2",
+    "source_kind": "Additional manuscript TikZ figure input; exact bytes preserved"
+  },
+  "posthoc-channels.tex": {
+    "data_scope": "Post hoc R01 fixed-anchor recorded-outcome channels; no new native evidence",
+    "sha256": "65472ca6a687f8335f8fa5f7b4f019e7cb10c2669158668f1bda70795a6edae1",
+    "source_kind": "Additional manuscript TikZ figure input; exact bytes preserved"
+  }
+}

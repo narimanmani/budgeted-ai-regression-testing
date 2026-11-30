@@ -1,0 +1,24 @@
+{
+  "distinct_normalized_engine_identities": 10608,
+  "explicit_default_alias_config_executions": 312,
+  "extension_memberships": 11976,
+  "findings_sha256": "cf29aabc24a545932ef15dbd4e77fa5d815d12e326a4152bab1c460c78b36093",
+  "guard": {
+    "attempts_by_event": {},
+    "blocked_classes": [
+      "all socket audit events, including connection and DNS",
+      "subprocess.Popen",
+      "os.system",
+      "os.spawn/posix_spawn/exec",
+      "pty.spawn"
+    ],
+    "blocked_dispatch_attempts": 0,
+    "installed": true
+  },
+  "input_bindings_sha256": "9afe0c58e01594958f31f435641da24e7cffc6dc39f1256676e392bc5f28a782",
+  "new_model_calls": 0,
+  "new_native_requests": 0,
+  "new_unique_offline_trajectories": 10920,
+  "original_saved_trajectories": 2016,
+  "status": "COMPLETE"
+}

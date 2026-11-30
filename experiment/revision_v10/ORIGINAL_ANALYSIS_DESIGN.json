@@ -1,0 +1,37 @@
+{
+  "schema_version": "v10-original-saved-record-analysis-design-1",
+  "scope": "Post hoc analyses A01-A14 of saved v9 observations, with no native execution, inference, network, or original replay rerun.",
+  "expected_trajectories": {"primary": 672, "secondary_amortization": 1344},
+  "units": {
+    "independent_historical_defect": "setting_id plus upstream case_id; four in the existing bank",
+    "revealing_opportunity": "setting_id/case_id/native_pass/episode_index/task_id with reference old-pass/new-fail on a fault-introduction episode",
+    "fault_introduction_episode": "direction=fault and at least one reference-revealing catalog task",
+    "replays": "Repeated finite counterfactual policy allocations; not independent faults or additional physical requests"
+  },
+  "analysis": {
+    "A01": "Unique detected upstream cases divided by unique reference-revealing fault-introduction cases. Repairs never establish a defect-recall denominator.",
+    "A02": "Reference-revealing fault-introduction episodes with a true operational alarm divided by all reference-revealing fault-introduction episodes.",
+    "A03": "Selection=selected reference-revealing opportunities/all reference-revealing opportunities; recognition=true alarms/selected reference-revealing opportunities; task recall=true alarms/all reference-revealing opportunities. Recognition is undefined when none selected.",
+    "A04": "Precision=true alarms/all operational alarms; false-alarm rate=discordant alarms/selected nonregression pairs; endpoint false-fail/false-pass rates divide by reference passing/failing selected endpoints. Include all four reference outcome states and repair alarms.",
+    "A05": "Allocated requests/true detection and allocated requests/unique detected defect; zero detection ratios are null, alongside separately reported cost. Aggregate unique-defect cost is explicitly conditional on the table stratum.",
+    "A06": "All seven registered methods, both settings/orders/impact levels/checker levels/budgets, all three retained passes, and primary/secondary horizons reported separately.",
+    "A07": "Exact opportunity-ID sets for cost C, impact I, history H and joint IH; I/H exclusives and overlap, joint loss from union and novelty over union, with observed floors and ceilings. Set contrasts are not causal attribution to combination.",
+    "A08": "Exact weak-all/strict-one Pareto dominance in detections(max), allocated requests(min), discordant alarms(min), within all identity factors other than method, including native pass (96 primary matched worlds). Also report 32 primary strata after summing three retained passes, with the pooling unit explicit. Equal objective triples remain nondominated together unless a third method dominates them.",
+    "A09": "Separate per-application and per-upstream-case summaries, retaining the finite four-case scope.",
+    "A10": "Realized omitted/observed old-trace edges and flipped/judged selected endpoints. Repeated allocations are not independent physical samples.",
+    "A11": "True, false, and missed historical positives among selected reference-labeled pairs. Downstream prior-history/ranking/selection associations and fixed-current-feature rank diagnostics do not identify trajectory-level causal feedback effects.",
+    "A12": "CG1 gate checked/enabled/unchecked, actual H arm use, current-token overlap, true compatible prior positives, and reference-revealing useful current tasks rejected with history. Gate exclusion is descriptive, not proof that the gate prevented a failure.",
+    "A13": "Theoretical independent symmetric endpoint errors: alarm probabilities PP=p(1-p), PF=(1-p)^2, FP=p^2, FF=p(1-p). This is not empirical mask accuracy.",
+    "A14": "Requests through first true alarm include preceding acquisition and ordered pair requests; nondetection is right-censored at final consumed requests. Retained native duration sum is a sequential recorded-cost proxy; controller latency and actual online wall time are unavailable. Also per-introduction request latency with nondetection censoring.",
+    "native_confirmation": "Summarize four existing fresh cells separately; Rasa CG1 and full retest each detect the one introduced historical case although their revealing task counts are one and two. No complete CG1 task-recall denominator is borrowed from another fresh cell."
+  },
+  "null_policy": "All zero-denominator rates and cost-effectiveness ratios are JSON null / blank CSV cells, never zero.",
+  "aggregation": "Sum opportunity/endpoint/episode counts within a declared stratum; union historical-case sets for unique-defect recall. Preserve trajectory-level defect instances as a distinct denominator. Primary and secondary frames, and secondary horizons, are never pooled.",
+  "limitations": [
+    "No new upstream defects, tasks, application deployment, or observed native outcomes are added.",
+    "Constructed repeated fault/repair sequences and recorded outcome reuse remain unchanged.",
+    "Recorded native/checker/feature durations do not reconstruct within-episode controller timing or measured online detection latency.",
+    "Observed overlap and original contaminated-history associations do not separate immediate error from causal feedback effects; R01 diagnostic replay is separate.",
+    "Blocked short-prefix secondary horizons change case composition; all summaries retain horizon/order."
+  ]
+}

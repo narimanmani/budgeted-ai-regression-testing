@@ -1,0 +1,423 @@
+{
+  "contexts": {
+    "case_sequences": [
+      "recurrence_blocked",
+      "mechanism_interleaved"
+    ],
+    "horizon": 16,
+    "initial_history": "cold_empty_and_own_selected_only",
+    "initial_old_endpoint_cache": "empty",
+    "recorded_native_passes": [
+      0,
+      1,
+      2
+    ],
+    "request_budgets": [
+      128,
+      256
+    ],
+    "settings": [
+      "rasa",
+      "vanna"
+    ]
+  },
+  "cost_reporting": {
+    "controller_cpu_fields": "retained for schema compatibility, zero/unmeasured; explicitly marked controller_cpu_measured=false",
+    "profile_acquisition_features": "charged only to consuming methods; no cost estimates from unpaid extra profiles",
+    "ratios_with_zero_denominator": "JSON null; costs and zero numerator reported separately",
+    "request_allocations_are_not_physical_new_requests": true,
+    "total_allocated_wall_seconds": "sum of recorded exclusive components, NOT actual online wall time"
+  },
+  "extension_definitions": {
+    "R01": {
+      "channels": [
+        "exact/exact",
+        "perturbed/exact",
+        "exact/perturbed",
+        "perturbed/perturbed"
+      ],
+      "feedback_channel": "receipt old/new_history_pass and strictly original-schema history_event old/new_primary_pass, used by subsequent decisions",
+      "interpretation": "Exact channel is selected-record reference truth only AFTER selection; diagnostic channel intervention is not a deployable oracle.",
+      "judgment_probability": 0.25,
+      "methods": [
+        "seeded_random",
+        "cost_only",
+        "impact_only",
+        "history_only",
+        "always_combined",
+        "CG1",
+        "budgeted_retest_all"
+      ],
+      "omission_probability": 0.25,
+      "recognition_channel": "receipt old/new_operational_pass, used only for immediate alarms/evaluation",
+      "same_potential_endpoint_flip_in_both_perturbed_channels": true
+    },
+    "R02": {
+      "channels": "both perturbed; p=0 is effective exact",
+      "judgment_probabilities": [
+        0.0,
+        0.05,
+        0.1,
+        0.15,
+        0.25,
+        0.4
+      ],
+      "methods": [
+        "seeded_random",
+        "cost_only",
+        "impact_only",
+        "history_only",
+        "always_combined",
+        "CG1",
+        "budgeted_retest_all"
+      ],
+      "omission_probability": 0.25
+    },
+    "R03": {
+      "judgment_probability": 0.25,
+      "methods": [
+        "impact_only",
+        "always_combined",
+        "CG1"
+      ],
+      "omission_identity": "original seed/edge_omission/setting/exact-old-state/task/edge anchor; no truth or arm",
+      "omission_probabilities": [
+        0.0,
+        0.1,
+        0.25,
+        0.4
+      ]
+    },
+    "R04": {
+      "complete_probability_seed_cross_product": false,
+      "fixed_anchors": [
+        {
+          "judgment": 0.25,
+          "omission": 0.0
+        },
+        {
+          "judgment": 0.0,
+          "omission": 0.25
+        },
+        {
+          "judgment": 0.25,
+          "omission": 0.25
+        }
+      ],
+      "mask_seeds": 20,
+      "methods": [
+        "cost_only",
+        "impact_only",
+        "history_only",
+        "always_combined",
+        "CG1"
+      ],
+      "uncertainty": "Distributions across authored masks; masks and repeated trajectories are not independent defects."
+    },
+    "R05": {
+      "m": 0,
+      "method": "profile_free_history",
+      "paid_original_history_comparator": "history_only m3 in matched R01 control/combined cells",
+      "ranking": "descending number of earlier own positive paired operational events; registered catalog order ties"
+    },
+    "R06": {
+      "failure_definition": "old judged pass and new judged fail, as frozen history positivity; not all new endpoint failures",
+      "m": 0,
+      "method": "recent_failure_first",
+      "ranking": "descending most recent own positive paired operational event episode; registered catalog order ties"
+    },
+    "R07": {
+      "additional_profile_free_end_to_end_comparator": "local_compatible_history m0 count ordering; acquisition/impact/ranking also differ so it does not isolate the gate",
+      "channels": [
+        "both exact",
+        "both perturbed"
+      ],
+      "gate_isolation": [
+        "CG1",
+        "CG1_local"
+      ],
+      "gate_isolation_m": 3,
+      "local_filter": "validate own prior history, then retain events whose public changed tokens intersect the current public change tokens before invoking unchanged frozen choose",
+      "same_acquisition_impact_cost_profile_budget_masks": true
+    },
+    "R08": {
+      "decay": 0.5,
+      "m": 0,
+      "method": "recency_weighted_history",
+      "score": "sum exp(-0.5 * (current episode - event episode)) over earlier own positive events",
+      "tie_break": "registered catalog order"
+    },
+    "R09": {
+      "additional_validity": "same raw output hash AND same exact contract judgment; checked only after sealed rank; mismatches become cache misses",
+      "assumption": "Conditional deterministic same-state output/exact-judgment identity; no stochastic cache safety or fresh execution established.",
+      "cache_key": [
+        "setting",
+        "exact-state digest",
+        "task",
+        "recorded pass",
+        "exact judgment identity"
+      ],
+      "cache_population": "earlier own selected old or new endpoints only; profiles do not populate cache",
+      "channels": "both exact only",
+      "charged_requests": "one new endpoint if old cache valid, otherwise old+new; corresponding native/checker durations charged",
+      "comparison": "empty-initial-cache cached old endpoint versus independently allocated old+new endpoints",
+      "method": "budgeted_retest_all"
+    },
+    "R10": {
+      "declared_future_schedule_is_assumed_known": true,
+      "duration_budget_combination": "not included",
+      "methods": [
+        "seeded_random",
+        "cost_only",
+        "impact_only",
+        "history_only",
+        "always_combined",
+        "CG1",
+        "budgeted_retest_all"
+      ],
+      "policies": [
+        "uniform",
+        "reserve_acquisition"
+      ],
+      "reservation_uses_future_outputs_or_unpaid_durations": false,
+      "reserve": "subtract exact deterministic request units needed for future required acquisition on declared state schedule and reuse policy, then share residual across remaining episodes",
+      "uniform": "after current required acquisition, integer request share remaining/episodes-left; two per normal pair"
+    },
+    "R11": {
+      "cost": "m requests per task/state acquisition, sum only first m native and applicable feature durations; no extra samples paid or used",
+      "dependency_estimator": "union of actual first m retained old observed traces only",
+      "latency_estimator": "twice median of actual first m retained old elapsed durations; original frozen three-sample function for m3",
+      "m": [
+        1,
+        2,
+        3
+      ],
+      "profile_free_m": 0,
+      "profiled_methods": [
+        "CG1",
+        "always_combined",
+        "cost_only",
+        "history_only",
+        "impact_only"
+      ],
+      "sampling_caveat": "Nested first-m subsets of retained passes, not fresh independent profiling rounds."
+    },
+    "R12": {
+      "mask_seed": 2026110109,
+      "method": "seeded_random",
+      "ranking_seed_does_not_change_mask_identity": true,
+      "ranking_seeds": 20
+    },
+    "R13": {
+      "genuinely_new_versions": false,
+      "methods": [
+        "CG1",
+        "always_combined",
+        "cost_only",
+        "history_only",
+        "impact_only"
+      ],
+      "none": "pay to reacquire the same retained old-state first-m records at every required episode",
+      "partial": "each otherwise eligible exact-state reuse EVENT permitted iff deterministic hash(reuse_seed,partial_profile_reuse,setting,state digest,episode)<0.5; target half of eligible events, realized proportion reported",
+      "reuse": [
+        "always",
+        "none",
+        "partial"
+      ],
+      "unsupported_claim": "No-reuse/partial-reuse are reacquisition counterfactuals of the same three states, not sampled distinct-version novelty."
+    },
+    "R14": {
+      "allocation": "uniform residual recorded-duration allowance per remaining episode after required acquisition",
+      "assumption": "Idealized recorded-duration accountant with advance knowledge of chosen attempt duration, not an implementable timeout guarantee or measured online wall-clock throughput; current/future reference outcomes never enter ranking",
+      "budget_anchor": "common setup + fraction times full catalog paired-retest sum of recorded native+checker durations over declared trajectory; derived from saved data for offline matching, not a selector feature",
+      "budget_fractions": [
+        0.5,
+        1.0
+      ],
+      "charged_components": [
+        "profile_native_seconds",
+        "selected_native_seconds",
+        "feature_seconds",
+        "checker_seconds",
+        "common_setup_seconds"
+      ],
+      "duration_feasibility": "Seal order first, inspect next chosen pair recorded native+checker duration at offline allocation boundary; stop episode at first unaffordable pair, no skipping or history for rejected candidates",
+      "methods": [
+        "seeded_random",
+        "cost_only",
+        "impact_only",
+        "history_only",
+        "always_combined",
+        "CG1",
+        "budgeted_retest_all",
+        "profile_free_history",
+        "recent_failure_first",
+        "local_compatible_history",
+        "recency_weighted_history",
+        "CG1_local"
+      ],
+      "not_included": [
+        "controller CPU",
+        "overlap/concurrency",
+        "online deadline overhead",
+        "stochastic future runtimes",
+        "energy or rental cost"
+      ],
+      "profile_free_cost_estimates": "none; no unpaid extra profile durations/traces reach ranking",
+      "request_budget": null
+    }
+  },
+  "frozen_input_sha256": {
+    "experiment/runs/transfer_v9_20261101/NATIVE_BANK.json": "7cd5876656c4aa134bd3a577413b0ea8e14828082303edc3ec1ccb34c073df2b",
+    "experiment/runs/transfer_v9_20261101/PROTOCOL.json": "6c0017819b36dfbd8b455cebd59b6212becb36f746ea8a5f262f8592d6df5c65",
+    "experiment/transfer_v9/design/replay.py": "52c9801863b85af4801b9bd2e9624d352b9f8edf3f61d135fe9a89c3aae2215c",
+    "experiment/validation_v7/guidance/policy.py": "f14903ce1c0c3f73979eca11bd531df4303ee1fdb4d996baebcc58be89dc0989"
+  },
+  "implementation_sha256": {
+    "replay_extensions.py": "369eb7dbb2eae064eb61615041bbc8b7c1fa3ef945b6b0775fdc6b5beee284c1",
+    "test_replay_extensions.py": "e779c787b121744dfe69c1c127105ab78cbf7a4ede4791d7643d58c444464fa1"
+  },
+  "manifest": {
+    "configurations_sha256": "576e4f8e38a6c6c3c622f16113172bcb0f47291c67a7c8e9e32da48059c79109",
+    "extension_memberships": {
+      "R01": 672,
+      "R02": 1008,
+      "R03": 288,
+      "R04": 7200,
+      "R05": 48,
+      "R06": 48,
+      "R07": 144,
+      "R08": 48,
+      "R09": 48,
+      "R10": 336,
+      "R11": 1008,
+      "R12": 480,
+      "R13": 360,
+      "R14": 288
+    },
+    "total_extension_memberships": 11976,
+    "unique_configurations": 10920
+  },
+  "methods": {
+    "new_profile_free": [
+      "profile_free_history",
+      "recent_failure_first",
+      "local_compatible_history",
+      "recency_weighted_history"
+    ],
+    "original_frozen_seven": [
+      "seeded_random",
+      "cost_only",
+      "impact_only",
+      "history_only",
+      "always_combined",
+      "CG1",
+      "budgeted_retest_all"
+    ],
+    "paid_local_gate_diagnostic": "CG1_local"
+  },
+  "not_prospectively_registered": true,
+  "original_bank_and_results_already_known": true,
+  "output_policy": "Root orchestrator canonical-config deduplication, online summaries, selected audit samples only; no duplicating 10920 full trajectory files. Keep cross-extension membership references and full manifest digest.",
+  "preread_original_output_sha256": {
+    "experiment/runs/transfer_v9_20261101/evaluation/CG1_COMPARISONS.json": "e254d91ee6cb6605a926fe68c009510e6bc5c0d901954e66031d5bd07b9ed72f",
+    "experiment/runs/transfer_v9_20261101/evaluation/MATCHED_CELLS.csv": "76afbf2f16128dedbcca69e74c90d8921ce8da854b7ad576d809ff7f11bc6f10",
+    "experiment/runs/transfer_v9_20261101/evaluation/SAME_CASE_CONFIRMATION.json": "3cc3ec5bf21b406788aa5387938d65992b3ec7854a3dca2deebfc74a3e9f7a14",
+    "experiment/runs/transfer_v9_20261101/evaluation/SUMMARY.json": "a71c6f33fb32233edc021bf0ccb85b2eebf8308c94e2f330cf7c9e846e42d2c5"
+  },
+  "preread_original_trajectory_directory": {
+    "count": 2016,
+    "sorted_filename_sha256_pairs_digest": "04c2568e483e2d0b63b03c2cc51ffb5edb1c95209134f55daa151597f0945099"
+  },
+  "prerequisite_before_grid": "verify_original_saved() must pass on all 2016 frozen v9 trajectories before extensions execute; nonCPU costs, selections, channel outcomes, masks, chosen arms, acquisition receipt identities and impact statistics must agree.",
+  "schema_version": "revision-v10-offline-replay-design-1",
+  "scope": "Finite counterfactual replay of retained v9 observations only; no native, model, network or process dispatch in engine; no independent new defects, applications, versions or observations.",
+  "seeds": {
+    "default_reuse_seed": 2026110109,
+    "mask_identity_matches_original_v9": true,
+    "mask_seeds": [
+      2026110109,
+      2026110110,
+      2026110111,
+      2026110112,
+      2026110113,
+      2026110114,
+      2026110115,
+      2026110116,
+      2026110117,
+      2026110118,
+      2026110119,
+      2026110120,
+      2026110121,
+      2026110122,
+      2026110123,
+      2026110124,
+      2026110125,
+      2026110126,
+      2026110127,
+      2026110128
+    ],
+    "mask_thresholds_are_nested_across_probabilities": true,
+    "ranking_masks_and_reuse_seeds_are_separate": true,
+    "ranking_seeds": [
+      2026110109,
+      2026111109,
+      2026111110,
+      2026111111,
+      2026111112,
+      2026111113,
+      2026111114,
+      2026111115,
+      2026111116,
+      2026111117,
+      2026111118,
+      2026111119,
+      2026111120,
+      2026111121,
+      2026111122,
+      2026111123,
+      2026111124,
+      2026111125,
+      2026111126,
+      2026111127
+    ]
+  },
+  "status": "POST_HOC_DIAGNOSTIC_DESIGN_WRITTEN_BEFORE_EXTENSION_GRID_OUTPUTS",
+  "tested_scope": {
+    "command": "python -m unittest discover -s experiment/revision_v10 -p test_replay_extensions.py -v",
+    "invariants": [
+      "strict own history and future boundary rejection",
+      "first choice invariant to future reference truth poisoning",
+      "both perturbed channels use same anchored mask",
+      "recognition-only changes cannot change selection/history",
+      "nested error thresholds and original omission anchor",
+      "profile intensity binds both paid latencies and traces; poisoned unpaid observations unused",
+      "profilefree methods cannot request profile costs",
+      "local gate isolation",
+      "declared recent/recency/catalog ordering",
+      "hard request/duration bounds including setup-only and zero-selection conditions",
+      "cache state/pass/raw output/exact judgment validity and strict prior source",
+      "separate ranking/mask seeds and twenty-seed coverage",
+      "zero-denominator nulls and invalid input rejection",
+      "bounded all14 extension grid manifest"
+    ],
+    "not_tested_or_claimed": [
+      "fresh native execution",
+      "new independent fault detection",
+      "online cache behavior under nondeterministic outputs",
+      "real wall-clock deadline behavior",
+      "external generalization"
+    ],
+    "result": "19 tests PASS",
+    "unit_original_equivalence": "224 matched primary cells (448 engine invocations): all seven original arms, both settings, both orders, both impact/checker levels, both budgets, nativepass0; root separately verifies all2016 saved originals before grid"
+  },
+  "truth_boundary": {
+    "chooser_inputs": "public task IDs/change tokens, charged first-m old-state cost/trace features if consumed, prior own selected operational feedback",
+    "denied_attempts": "offline scheduler may inspect candidate recorded duration but neither labels nor output identity enter chooser or feedback",
+    "future_truth": "BankIndex evaluator/source only; selected records after sealed choice; full reference evaluation after all trajectory decisions",
+    "history_schema": "unchanged frozen CG1 strict HISTORY_FIELDS; no extra truth labels in history",
+    "local_history_validation": "all own history validated before local filtering",
+    "new_rules": "all post hoc exploratory; frozen CG1 bytes never changed"
+  },
+  "written_at_utc": "2026-11-30T02:36:19.749247+00:00"
+}

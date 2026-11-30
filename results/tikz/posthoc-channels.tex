@@ -1,0 +1,39 @@
+\begin{figure}[!htbp]
+\centering
+\begin{tikzpicture}[x=1cm,y=0.011cm,font=\small]
+\draw[->] (0,0)--(10,0);
+\draw[->] (0,0)--(0,320) node[above right]{True detections /384};
+\foreach \y in {0,100,200,300}{\draw (-.08,\y)--(0,\y) node[left]{\y};
+\draw[gray!20] (0,\y)--(9.7,\y);}
+\fill[blue!65] (0.50,0) rectangle (0.79,261);
+\fill[orange!75] (0.85,0) rectangle (1.14,142);
+\fill[teal!70] (1.20,0) rectangle (1.49,240);
+\fill[purple!60] (1.55,0) rectangle (1.84,126);
+\node[below] at (1.17,-5) {CG1};
+\fill[blue!65] (2.90,0) rectangle (3.19,261);
+\fill[orange!75] (3.25,0) rectangle (3.54,142);
+\fill[teal!70] (3.60,0) rectangle (3.89,244);
+\fill[purple!60] (3.95,0) rectangle (4.24,129);
+\node[below] at (3.57,-5) {IH};
+\fill[blue!65] (5.30,0) rectangle (5.59,141);
+\fill[orange!75] (5.65,0) rectangle (5.94,73);
+\fill[teal!70] (6.00,0) rectangle (6.29,155);
+\fill[purple!60] (6.35,0) rectangle (6.64,76);
+\node[below] at (5.97,-5) {H};
+\fill[blue!65] (7.70,0) rectangle (7.99,288);
+\fill[orange!75] (8.05,0) rectangle (8.34,159);
+\fill[teal!70] (8.40,0) rectangle (8.69,288);
+\fill[purple!60] (8.75,0) rectangle (9.04,159);
+\node[below] at (8.37,-5) {Catalog retest};
+\end{tikzpicture}
+\par\small
+\textcolor{blue!65}{\rule{.3cm}{.15cm}} Both exact\quad
+\textcolor{orange!75}{\rule{.3cm}{.15cm}} Recognition perturbed\quad
+\textcolor{teal!70}{\rule{.3cm}{.15cm}} Feedback perturbed\quad
+\textcolor{purple!60}{\rule{.3cm}{.15cm}} Both perturbed
+\caption{Separating errors in current recognition from errors retained in
+history. The four columns share omission masks and budgets. Feedback errors
+can change selection; recognition-only errors leave selection fixed.
+Table~\ref{tab:posthoc-channels} gives all seven methods and exact values.}
+\label{fig:posthoc-channels}
+\end{figure}
