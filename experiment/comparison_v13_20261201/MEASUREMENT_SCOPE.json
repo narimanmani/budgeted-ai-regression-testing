@@ -1,0 +1,10 @@
+{
+  "created_at_utc": "2026-12-01T17:53:17.764783+00:00",
+  "duration_cold": "The same measured native-test segments plus exclusive recorded production imports/stdlib bootstrap. It is an import-sensitive recorded-cost model, not actual OS/container end-to-end walltime.",
+  "duration_warm": "Pre-imported native TEST fixture model: actual new Pipeline/Agent or cache/DataFrame/DB/store construction, public entry and explicit cleanup. It is not observed persistent application-service throughput.",
+  "native_reference": "Frozen functional contracts plus controlled independent endpoint error masks; no human answer-quality accuracy or live learned inference claim.",
+  "native_target_attempts_before_clarification": 0,
+  "physical_controller_cost": "Retain Popen/Docker/controller wall durations and worker/provenance/hash timing separately. Do not silently classify all launch/exit residual as import time or semantic oracle cost.",
+  "processing_clock": "High-resolution exclusive elapsed time; masks and coordination are experimental processing, not measured natural semantic checker errors.",
+  "same_protocol_source_pairs": "Six source-informed known-fault fixture comparisons; original four-case results stay in a distinct older frame."
+}

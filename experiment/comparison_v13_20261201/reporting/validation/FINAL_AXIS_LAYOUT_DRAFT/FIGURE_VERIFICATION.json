@@ -1,0 +1,69 @@
+{
+  "companion_view_scope": "Same complete predeclared primary anchor; present distinct outcome units, not a new selected condition or confirmatory hypothesis.",
+  "effective_protocol_sha256": "ea6796977700325b2854ef7f5f0090c70caccc304dd9430381d243ba7c490548",
+  "figures": {
+    "current_feedback_channels": {
+      "case_method_channel_cells": 216,
+      "selected_metric_rows": 648
+    },
+    "duration_scope_sensitivity": {
+      "case_method_duration_cells": 324,
+      "selected_metric_rows": 972
+    },
+    "fresh_confirmation": {
+      "actual_native_calls": 1056,
+      "all_trajectory_cost_keys_exported": true,
+      "cells_with_bank_mismatch": 0,
+      "fresh_cells": 18,
+      "outcome_granularities": [
+        "pair",
+        "fault_introduction",
+        "case_at_least_once"
+      ]
+    },
+    "primary_detection_by_case": {
+      "case_method_budget_cells": 162,
+      "outcome_granularities": [
+        "pair",
+        "fault_introduction",
+        "case_at_least_once"
+      ],
+      "postcollection_companion_views_same_primary_anchor": [
+        "pair",
+        "case_at_least_once"
+      ],
+      "selected_metric_rows": 486
+    },
+    "reuse_cost_tradeoffs": {
+      "case_method_reuse_cells": 216,
+      "selected_metric_rows": 648
+    }
+  },
+  "filters_from_precollection_visual_plan": true,
+  "fresh_confirmation_explicitly_skipped": false,
+  "matplotlib_exports": true,
+  "metrics_sha256": "db4d47cceaa9ddcc6adca253973e18cfa65b9f52085ba844a05e7de98fa68cdf",
+  "native_or_model_calls_by_reporting": 0,
+  "postcollection_companion_outcome_views": [
+    "primary_pair_detection_by_case",
+    "primary_case_once_detection"
+  ],
+  "reporting_runtime": {
+    "matplotlib": "3.10.9",
+    "numpy": "2.4.6",
+    "python": "3.13.13 (tags/v3.13.13:01104ce, Apr  7 2026, 19:25:48) [MSC v.1944 64 bit (AMD64)]"
+  },
+  "scope": "Descriptive six-case recorded-outcome plots and separately labeled fresh confirmation. Three passes are repeated worlds, not independent faults; no confidence interval or ten-case pooled estimate.",
+  "script_sha256": "77fff6cc46b0d05a93044244df0704adfeb3bb13bd154d04a005ec768006fd31",
+  "status": "COMPLETE_SAVED_RESULT_FIGURES",
+  "tikz_and_csv_exports": true,
+  "validated_metric_coverage": {
+    "complete_factorial_identity_coverage": true,
+    "count_and_denominator_consistency": true,
+    "distinct_cases": 6,
+    "methods": 9,
+    "recorded_native_passes": 3,
+    "rows": 46656
+  },
+  "visual_plan_sha256": "587d051e6bb3e9e59599087c3f0b92c41724ee8fba8512bd246fdc5f5f468a2d"
+}

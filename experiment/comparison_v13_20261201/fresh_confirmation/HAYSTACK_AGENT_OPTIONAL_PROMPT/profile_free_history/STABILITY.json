@@ -1,0 +1,10 @@
+{
+  "case_id": "HAYSTACK_AGENT_OPTIONAL_PROMPT",
+  "method": "profile_free_history",
+  "completed_at_utc": "2026-12-01T18:36:12.433034+00:00",
+  "actual_fresh_native_task_calls": 48,
+  "all_selected_contract_outcomes_match_bank": true,
+  "matching_observations": 48,
+  "observation_count": 48,
+  "scope": "Actual selected outputs; unselected opportunities are evaluated from the sealed bank only after the trajectory."
+}

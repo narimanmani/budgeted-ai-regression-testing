@@ -1,0 +1,54 @@
+{
+  "checked_at_utc": "2026-12-01T19:04:52.800268+00:00",
+  "input_source_sha256": {
+    "bank": "d0b73f1c87b80871d76547d5f75c739dcd52a8daea32aa7bfad154e41123df63",
+    "common_protocol": "c2a4b29b0b999f96e66289cde97f8251c4b17038056f7029a6b1c70e9dad381e",
+    "fresh_summary_csv": "0c1e3cc10d8b3317944a8edf05066d7d7447d7b80eeddd4fd497f16e46a7c3df",
+    "processing_clock_amendment": "603bcef3a369451914caad2f155f0ea934f0ea61d03ad98048134fc2441cf751",
+    "protocol": "ea6796977700325b2854ef7f5f0090c70caccc304dd9430381d243ba7c490548",
+    "root_ready": "e2d77c71bd8759c82cbfaf9027ce09194c0434700cfe0d52f58ccd85b4da98d8",
+    "sealed_trajectories": "e447215a20342e824affed6fa270713d6ca604c2c2b53a90585a0b89a31d20c4",
+    "trajectory_summary_csv": "db4d47cceaa9ddcc6adca253973e18cfa65b9f52085ba844a05e7de98fa68cdf"
+  },
+  "new_reviewer_application_imports_native_or_model_calls": 0,
+  "report_map": {
+    "canonical_bank_normalization_contexts": {
+      "report": "NORMALIZATION_AUDIT.json",
+      "report_sha256": "e0ba00ef9a0eca1ea0e72a7fc540dd25c9a39435adc44aa9594873ad63c163db",
+      "status": "PASS_SAVED_BANK_NORMALIZATION_AND_STATE_CONTEXT_RECONSTRUCTION"
+    },
+    "finite_interactions_and_all_sign_strata": {
+      "report": "FINITE_INTERACTIONS_CSV_AUDIT.json",
+      "report_sha256": "91f1ecc8699efe6e4538a36f3c652339fe4c8022584aea1c93f2a8177b826de4",
+      "status": "PASS_INDEPENDENT_FINITE_INTERACTION_CSV_RECONSTRUCTION"
+    },
+    "fresh_actual_selected_outcomes_and_native_costs": {
+      "report": "FRESH_OUTCOME_AND_COST_AUDIT.json",
+      "report_sha256": "91f9d3b1e3fbbb2d260d7ec4c27be119b58a8b0870f625a4dbe243faf08590cc",
+      "status": "PASS_INDEPENDENT_FRESH_OUTCOME_AND_NATIVE_COST_RECONSTRUCTION"
+    },
+    "full_factorial_metrics_costs_processing_analyzer_arms_prefixes": {
+      "report": "FULL_TRAJECTORY_METRIC_AUDIT.json",
+      "report_sha256": "924fc1660bcfb0bed76de8e99247281e45a2814835dfa6646fe12941082d1198",
+      "status": "PASS_INDEPENDENT_COMPARISON_METRIC_RECONSTRUCTION"
+    },
+    "native_execution_contract_source_meter": {
+      "report": "FINAL_NATIVE_AUDIT.json",
+      "report_sha256": "7b277a97d76474f8fade4d88955fef1c664ea001ac92c8dab01504423846c1a8",
+      "status": "PASS_COMPLETE_NATIVE_AUDIT"
+    },
+    "three_granularities_conditional_anchors_joint_resources": {
+      "report": "THREE_GRANULARITY_AND_RESOURCE_CSV_AUDIT_V2.json",
+      "report_sha256": "8f80cd036a8406735213ae4d473ea5f81fbc7747f101c46ecd25c46b97747520",
+      "status": "PASS_INDEPENDENT_THREE_GRANULARITY_CSV_ARITHMETIC_AUDIT"
+    }
+  },
+  "role": "Internal read-only parallel-agent audit; not external human review or fresh application replication.",
+  "root_owned_separate_checks": [
+    "full original-engine sealed-choice reconstruction",
+    "old source/results preservation",
+    "artifact packaging and copy verification"
+  ],
+  "scientific_scope": "Locally frozen source-informed known-fault comparison. All three detection granularities retained. No external-guidance, ten-pooled-case, population-significance or online-deadline claim.",
+  "status": "COMPLETE_INDEPENDENT_SAVED_EVIDENCE_AND_METHODS_AUDIT"
+}

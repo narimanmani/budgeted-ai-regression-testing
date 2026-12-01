@@ -1,0 +1,15 @@
+{
+  "at_utc": "2026-12-01T17:22:42.972062+00:00",
+  "argv": [
+    "C:\\Users\\narim\\OneDrive\\Documents\\ChatGPT\\TOSEM\\experiment\\comparison_v13_20261201\\vanna\\env_memory\\Scripts\\python.exe",
+    "-I",
+    "-B",
+    "-c",
+    "import sys,json,importlib.metadata as m; print(json.dumps({\"prefix\":sys.prefix,\"version\":sys.version,\"dependencies\":{x:m.version(x) for x in ['chromadb', 'scikit-learn', 'numpy', 'pydantic']}}))"
+  ],
+  "return_code": 0,
+  "wall_seconds": 0.28241530002560467,
+  "target_calls": 0,
+  "stdout_sha256": "dad9f4eecf5bed6f6cba50801b50edf77900da2d0138624e0d3d501ec609d3c3",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}

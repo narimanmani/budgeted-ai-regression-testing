@@ -7,6 +7,23 @@ containers, models or paid providers. It does not claim to reexecute the
 original application environment or to independently validate the authored
 requirements.
 
+## Verify the latest six-fault evidence
+
+```text
+python -I -B scripts/reproduce_six_fault.py --output reproduced/six-fault
+```
+
+This is a separate checksum-pinned v1.2.0 archive with 264 native bank and
+1,056 fresh observations. The default saved check verifies all eighteen sealed
+fresh trajectories; the optional full mode reconstructs all 46,656 recorded
+trajectories. No new application/model calls are made. Read the
+[complete six-fault instructions](SIX_FAULT_REPRODUCIBILITY.md), including
+offline use, omitted runtime assets, archive size and native-replication limits.
+
+The remaining sections describe the original v8/v9 studies and their post hoc
+revision. Their archive layouts and omitted-asset statements apply to those
+protocols; use the separate guide above for the six-fault distribution.
+
 ## Reconstruct the additional post hoc revision
 
 The A01–A14 / R01–R14 revision has a separate one-command saved-record path:

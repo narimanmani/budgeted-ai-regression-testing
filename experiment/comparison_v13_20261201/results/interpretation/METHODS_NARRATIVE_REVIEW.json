@@ -1,0 +1,22 @@
+{
+  "checked_at_utc": "2026-12-01T18:55:20.442532+00:00",
+  "frozen_experiment_code_changed": false,
+  "gzip_trajectories_read": false,
+  "method_clarifications": [
+    "Recorded calls are logical allocation equivalents; actual confirmation callbacks are separately metered.",
+    "Impact admission is task-level nonempty token intersection; finite omission fraction need not equal nominal25%.",
+    "Request known-cache-miss quota stopping differs from duration per-episode share crossing and global deadline censoring.",
+    "Reuse uses logical case/state/task/pass identity, not bit-identical fresh databases."
+  ],
+  "methods_sha256": "7e2a820f57adce959c5e91a1ea54d201d374fc610002078c0612ace23daaa152",
+  "native_or_model_calls": 0,
+  "pareto_request_world_counts": {
+    "CG1_dominates_worlds": 319,
+    "baseline_dominates_worlds": 544,
+    "identical_worlds": 52,
+    "tradeoff_worlds": 813
+  },
+  "status": "PASS_METHODS_AND_FINAL_NARRATIVE_SCOPE_REVIEW",
+  "total_matched_repeated_worlds": 1728,
+  "writer_sha256": "7096481ea0ca56a51190df75c2bedc5afc3a2480b5b5a0fbf945a4d01e7b0e7d"
+}

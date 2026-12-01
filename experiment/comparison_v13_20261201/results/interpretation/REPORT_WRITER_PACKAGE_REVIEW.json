@@ -1,0 +1,16 @@
+{
+  "status": "PASS_REPORT_WRITER_SCHEMA_AND_PACKAGE_EXCLUSIONS",
+  "checked_at_utc": "2026-12-01T18:39:39.481055+00:00",
+  "bank_tasks": 44,
+  "affected_variants": 13,
+  "buggy_contract_failures": 39,
+  "completed_fresh_cell_column_schemas_checked": 8,
+  "main_reporting_or_packaging_executed": false,
+  "new_native_or_model_calls": 0,
+  "full_gzip_read": false,
+  "source_sha256": {
+    "write_results.py": "724057760c3699ecbd639a46ed9a3641999583af223cf8b13b15d9bfacec93f9",
+    "package_study.py": "0640bf12be62456dc6fddbd2e4bbec294727ed5e5e526d0bb7bfb420b470adee",
+    "rebuild_interpretation.py": "ae6a94cd86cef2863fd290135c4270c18bab1390972ee4ee50e518bcd10c2321"
+  }
+}

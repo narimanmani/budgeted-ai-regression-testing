@@ -1,0 +1,25 @@
+{
+  "schema": "v13-readonly-asset-copy-1",
+  "environments": [
+    {
+      "label": "memory",
+      "origin_read_only": "experiment/qualification_v11_20261201/vanna_text_memory/env",
+      "destination": "experiment/comparison_v13_20261201/vanna/env_memory",
+      "copied_at_utc": "2026-12-01T17:22:42.689475+00:00",
+      "copy_seconds": 29.769443199969828,
+      "new_download_bytes": 0,
+      "old_environment_modified": false
+    },
+    {
+      "label": "flask",
+      "origin_read_only": "experiment/qualification_v12_20261201/vanna/env",
+      "destination": "experiment/comparison_v13_20261201/vanna/env_flask",
+      "copied_at_utc": "2026-12-01T17:23:29.882246+00:00",
+      "copy_seconds": 46.90857490000781,
+      "new_download_bytes": 0,
+      "old_environment_modified": false
+    }
+  ],
+  "source_pairs": "Full retained source states copied from prior qualification folders, .git acquisition metadata excluded. No target calls or package installs occurred.",
+  "target_calls": 0
+}

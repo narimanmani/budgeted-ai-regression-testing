@@ -1,0 +1,7 @@
+{
+  "bank_records": 138,
+  "completed_at_utc": "2026-12-01T18:05:06.383524+00:00",
+  "new_model_or_paid_provider_calls": 0,
+  "owner": "haystack_rasa",
+  "status": "COMPLETE_NATIVE_BANK_PENDING_INDEPENDENT_AUDIT"
+}

@@ -1,0 +1,7 @@
+affected_variants,bank_contract_failures,bank_contract_passes,bank_physical_calls,case_id,codebase,fresh_matching_bank_outcomes,fresh_physical_calls,native_attempt_cap,tasks,total_physical_calls,unaffected_tasks
+2,6,30,36,HAYSTACK_AGENT_OPTIONAL_PROMPT,haystack,144,144,300,6,180,4
+2,6,48,54,HAYSTACK_JOINED_DEFAULT,haystack,216,216,300,9,270,7
+3,9,39,48,RASA_SQL_TRACKER_EVENT_ORDER,rasa,192,192,300,8,240,5
+2,6,30,36,VANNA_HISTORY_OPTIONAL_FIGURE,vanna,144,144,300,6,180,4
+2,6,42,48,VANNA_REDRAW_CHART_INSTRUCTIONS,vanna,192,192,300,8,240,6
+2,6,36,42,VANNA_TEXT_MEMORY_DISCRIMINATION,vanna,168,168,300,7,210,5

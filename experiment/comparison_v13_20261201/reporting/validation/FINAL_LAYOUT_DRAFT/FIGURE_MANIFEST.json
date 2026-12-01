@@ -1,0 +1,261 @@
+{
+  "files": {
+    "FIGURE_VERIFICATION.json": {
+      "bytes": 2597,
+      "sha256": "bb16189941822e8bb2bd0371e7eb18374bf178572ad6bbf34ea33a0b4f56c7bb"
+    },
+    "METHOD_LABELS.csv": {
+      "bytes": 322,
+      "sha256": "883a1be8c26b0fd2de9b4d5290203b4f2a88a30f76fe96f4139fef425b76c9ae"
+    },
+    "current_feedback_alarm_delta-standalone.tex": {
+      "bytes": 166,
+      "sha256": "cb788464e165cfed2a8120809bc616a110585ea8a6943849d0236035398e1b37"
+    },
+    "current_feedback_alarm_delta.caption.txt": {
+      "bytes": 308,
+      "sha256": "3a5a57d17310eb2567d8a0b6082154f491af72ed21549ef92b32e8233babd72d"
+    },
+    "current_feedback_alarm_delta.png": {
+      "bytes": 108896,
+      "sha256": "f6aacbe126b507dd65332de470a3951a17029801619d03f096ee732ad17d66ae"
+    },
+    "current_feedback_alarm_delta.svg": {
+      "bytes": 28673,
+      "sha256": "00e9366c93c33cc8d6ef938351ace89d0fdafc904983c9272bc8ba5205bd24d3"
+    },
+    "current_feedback_alarm_delta.tex": {
+      "bytes": 13777,
+      "sha256": "9c73e7e8ab3c3c818041d69999de3efca1d3278c2c2f0d6f75e7f244b66730d6"
+    },
+    "current_feedback_channels_by_case.csv": {
+      "bytes": 65718,
+      "sha256": "0e4b90a3f6122c7321e0db3175d9f8986117eeb0c06c88c7fa2b7a42055edfbb"
+    },
+    "current_feedback_channels_case_weighted.csv": {
+      "bytes": 5664,
+      "sha256": "99fa42787d9c0fc901ff07d6069edcd001a421083f6f792cb721af264cbb8c7f"
+    },
+    "current_feedback_channels_raw.csv": {
+      "bytes": 309448,
+      "sha256": "3205668ff9d6888a725ee06a21a1db9e1989af38ce668e3177b996369dcb5aa2"
+    },
+    "current_feedback_detection_delta-standalone.tex": {
+      "bytes": 170,
+      "sha256": "06248898288aa69188ecb735f900f13beb253c506a95f850c95ab054d2656d0d"
+    },
+    "current_feedback_detection_delta.caption.txt": {
+      "bytes": 308,
+      "sha256": "3a5a57d17310eb2567d8a0b6082154f491af72ed21549ef92b32e8233babd72d"
+    },
+    "current_feedback_detection_delta.png": {
+      "bytes": 107904,
+      "sha256": "d61cc42b16619d4ac888c78e3d32d29d5cad49dbb349e0559150327514e972d2"
+    },
+    "current_feedback_detection_delta.svg": {
+      "bytes": 28686,
+      "sha256": "fcc2fa23a8b31d89a7e344e398de37ea1983478b6b5986ac8d0c71ddfc5473eb"
+    },
+    "current_feedback_detection_delta.tex": {
+      "bytes": 13776,
+      "sha256": "3c853aa64fc67ae510d5e26a2231c39d419c987826a13b48292fa8ff7d544d2d"
+    },
+    "duration_censored_operations-standalone.tex": {
+      "bytes": 166,
+      "sha256": "058ba984eb19d8a8f992f1e7cc4807919ab6e4425e114637a65dd4e5e5edbd57"
+    },
+    "duration_censored_operations.caption.txt": {
+      "bytes": 269,
+      "sha256": "fdf67b27540fba3b7248ba1f93870f501e40277c5814c7359e9713dde0127e5b"
+    },
+    "duration_censored_operations.png": {
+      "bytes": 95959,
+      "sha256": "eb848c47aa9510f1b457b72f0ddd644b976c6b59b2bbc538fe5e482bdec2b1f4"
+    },
+    "duration_censored_operations.svg": {
+      "bytes": 42983,
+      "sha256": "0c66a49883dadc8985e0fd97570c070b6e86e6cb0788a66b18e9bf7f116db43f"
+    },
+    "duration_censored_operations.tex": {
+      "bytes": 16852,
+      "sha256": "575f7ec3729f7c8a5f48b2cacd3a02028668d8aa2bb2bc8e9c2ed2cb13ac4a56"
+    },
+    "duration_scope_sensitivity-standalone.tex": {
+      "bytes": 164,
+      "sha256": "6c177bf8f124c4755cc94c9cd03f40e504eef63350a4d5584bea90ac9eb87ac7"
+    },
+    "duration_scope_sensitivity.caption.txt": {
+      "bytes": 269,
+      "sha256": "fdf67b27540fba3b7248ba1f93870f501e40277c5814c7359e9713dde0127e5b"
+    },
+    "duration_scope_sensitivity.png": {
+      "bytes": 175928,
+      "sha256": "9eb74f3f503e387e239b953d41263d6c17a08cd16778cfe22b30798c895d7a66"
+    },
+    "duration_scope_sensitivity.svg": {
+      "bytes": 38875,
+      "sha256": "d0cf8677e1e1e5d4f7325f9f62301cba6b2e0700b99e94e1e3fa9cfb84905334"
+    },
+    "duration_scope_sensitivity.tex": {
+      "bytes": 12030,
+      "sha256": "08954bdb28af4f5de5afedb2a0c40f071b4e00ba01b08bfd83f029dda01f3d47"
+    },
+    "duration_scope_sensitivity_by_case.csv": {
+      "bytes": 85097,
+      "sha256": "583c67ef3cd284f135b10bb11b589b3b92c1b1d515d24a2f0aa0d1a6a4ae3f15"
+    },
+    "duration_scope_sensitivity_case_weighted.csv": {
+      "bytes": 5910,
+      "sha256": "ca1b710b978d5244797fe78c378d2221a645c22bdd75f33b4fc6cfcfc13b2e67"
+    },
+    "duration_scope_sensitivity_raw.csv": {
+      "bytes": 485658,
+      "sha256": "16e666ddca5e5fc83eb7e9b8946ee5980de2e20a7d6fdc33627db178d84fcda1"
+    },
+    "fresh_confirmation-standalone.tex": {
+      "bytes": 156,
+      "sha256": "9d9b111cb61023d3307c66029262c5ac8c1fdbafdbd13c4b0c42fc2c593299ba"
+    },
+    "fresh_confirmation.caption.txt": {
+      "bytes": 390,
+      "sha256": "23573cfa5da395128ef8d0bf49fafc5cc7f942299edd63c11b1370071c124206"
+    },
+    "fresh_confirmation.png": {
+      "bytes": 138192,
+      "sha256": "af71517d02f5ec82cbe687ef7d14b0b29f2f165ce19b809ea08c672943d9f1ad"
+    },
+    "fresh_confirmation.svg": {
+      "bytes": 58108,
+      "sha256": "a6f332142a1cefe34b80e4f8ea01b33eb432be52a01cdc740044079d130bccb0"
+    },
+    "fresh_confirmation.tex": {
+      "bytes": 21075,
+      "sha256": "446b223a13ed5d7edf0897a8b77039bd64caa26f4613e75dd654ca6a2091c645"
+    },
+    "fresh_confirmation_all_cells.csv": {
+      "bytes": 9566,
+      "sha256": "d1512b39c6275389a2a77baa9afdecbb5bb909ae0863359bf414d2988dee9554"
+    },
+    "primary_case_once_detection-standalone.tex": {
+      "bytes": 165,
+      "sha256": "b7cd8b2feb8199f33c7e189b24f7f6a8557b5cdf5e91ec6ab57474272df94a6c"
+    },
+    "primary_case_once_detection.caption.txt": {
+      "bytes": 498,
+      "sha256": "ec31c2cc0adf684cbc7d2530ff496258a80525adbb1dec92b5b7f5cbfffdaa9e"
+    },
+    "primary_case_once_detection.png": {
+      "bytes": 145936,
+      "sha256": "5b5e9116e81f6f368c827543af96877c566de8feda3496f8db11c777f0a24471"
+    },
+    "primary_case_once_detection.svg": {
+      "bytes": 93685,
+      "sha256": "fd1ec8109c4e47cd18e81002e9c229fc2a58b509c7c9fb1bcab1584b522fb5a2"
+    },
+    "primary_case_once_detection.tex": {
+      "bytes": 38332,
+      "sha256": "3aaaccb246278cad3d36880eab8424f15c107e9ae086e29eaa6256184aadffb3"
+    },
+    "primary_detection_by_case-standalone.tex": {
+      "bytes": 163,
+      "sha256": "3ff87ac2e1f82fd1502712a9194fba52da4bf36137bbc92d35ac3318b8c069cd"
+    },
+    "primary_detection_by_case.caption.txt": {
+      "bytes": 363,
+      "sha256": "b866a68e656face5415ae149eb8429d6ee6890e1e885de53eec567662226438d"
+    },
+    "primary_detection_by_case.csv": {
+      "bytes": 35676,
+      "sha256": "f339d55aeb4270d04e2ff4be4a5e86e5972757da19235764d42ce8a3a09b3080"
+    },
+    "primary_detection_by_case.png": {
+      "bytes": 148873,
+      "sha256": "a6641a04dee0861ffcd6c855b130a07adf03da52e3612c8a747de558d4918712"
+    },
+    "primary_detection_by_case.svg": {
+      "bytes": 93359,
+      "sha256": "212f599b19c1e585ffd64f454512d41ceb55726c1609af8912a4b9c820aa5eba"
+    },
+    "primary_detection_by_case.tex": {
+      "bytes": 38074,
+      "sha256": "2edb5136a579b6590f4755840d51a2a9074ba334541d9e7e1c0f64cb058fcef7"
+    },
+    "primary_detection_by_case_raw.csv": {
+      "bytes": 226649,
+      "sha256": "1d52b632239e795e0f012b2cbeff7ad898184f7ac417eaab497b7b800715e65f"
+    },
+    "primary_missed_introductions-standalone.tex": {
+      "bytes": 166,
+      "sha256": "a14184a8d9decf4e9ce40c4e5ba1a69cec890aecc907c9c100ccd9d62f1f19b4"
+    },
+    "primary_missed_introductions.caption.txt": {
+      "bytes": 363,
+      "sha256": "b866a68e656face5415ae149eb8429d6ee6890e1e885de53eec567662226438d"
+    },
+    "primary_missed_introductions.png": {
+      "bytes": 124043,
+      "sha256": "24382962ad0762c5cce8e9e1af1d71e12735b0fe93f91aa0bcddc97e66194bf2"
+    },
+    "primary_missed_introductions.svg": {
+      "bytes": 91214,
+      "sha256": "c147d2c12ed583a88bb1f42a6e0e820d57891016a350665861c55b93e68ac010"
+    },
+    "primary_missed_introductions.tex": {
+      "bytes": 37681,
+      "sha256": "70f8b275880af0feb05fae711c117540614bcaa662e50c81a3909ac420df1d60"
+    },
+    "primary_pair_detection_by_case-standalone.tex": {
+      "bytes": 168,
+      "sha256": "54c508bfd9dc3af71bfb9ff15fc1957773e4e8b2852c400e0ea2ffa46b475f5d"
+    },
+    "primary_pair_detection_by_case.caption.txt": {
+      "bytes": 478,
+      "sha256": "1d9961cfd39eedf93b8847e215e8209d2bd724566f1a4d580ae07bfb6fbeabd2"
+    },
+    "primary_pair_detection_by_case.png": {
+      "bytes": 165150,
+      "sha256": "2d627bfb7f91d8453c168ffe847367898b63a26f56cff24c7ac637d80bae5180"
+    },
+    "primary_pair_detection_by_case.svg": {
+      "bytes": 93474,
+      "sha256": "6f910eff48a2906fed4499861ec937b20d28f5a10550c78f8b826a9b0066071c"
+    },
+    "primary_pair_detection_by_case.tex": {
+      "bytes": 38355,
+      "sha256": "fcad07c4c396da6ceee856795a5f82a3942d5652b6cffecde1b619ed5f677bc8"
+    },
+    "reuse_cost_tradeoffs-standalone.tex": {
+      "bytes": 158,
+      "sha256": "9d5a8d5ea598fa80ae1e2e3c77b202f2aa271ae760cb235bb0c769c74910583a"
+    },
+    "reuse_cost_tradeoffs.caption.txt": {
+      "bytes": 398,
+      "sha256": "a022fc3b8d04009b2c52a34b039bb990174de25f97fea910c28562e0d96d04b2"
+    },
+    "reuse_cost_tradeoffs.png": {
+      "bytes": 184020,
+      "sha256": "5bb480247dd5993798d06f9a74ffd395e6b5b27ffb24e48a5107aa2ccf1af0b7"
+    },
+    "reuse_cost_tradeoffs.svg": {
+      "bytes": 65984,
+      "sha256": "003c78b4eba12a84da398ba564e19e978eca2c2780023b7e0147836db18d9760"
+    },
+    "reuse_cost_tradeoffs.tex": {
+      "bytes": 13096,
+      "sha256": "0ae95b655b932fc48c4bd6343c6e5e387ebb3cdf7e2e5bff3735cbf2b2ad8bbb"
+    },
+    "reuse_cost_tradeoffs_by_case.csv": {
+      "bytes": 54407,
+      "sha256": "2e371915797f1ae92044041456aabed7266e97502a2f66c5c1cd0327b9f5cf7d"
+    },
+    "reuse_cost_tradeoffs_case_weighted.csv": {
+      "bytes": 4967,
+      "sha256": "acafac8165da11d7c78851df1ded992edef092cf5fbcce87e3639b87e15ee5a1"
+    },
+    "reuse_cost_tradeoffs_raw.csv": {
+      "bytes": 309601,
+      "sha256": "4b7a34d014e2acfb07982d72fbc8d77e0cf116b30dbf48f86db5ebc6f4a23078"
+    }
+  },
+  "self_excluded": true
+}

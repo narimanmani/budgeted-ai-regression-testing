@@ -1,0 +1,54 @@
+{
+  "decision": "GO_SCOPED_PROSPECTIVE_DEVELOPMENT_COMPARISON",
+  "engine_manifest_files_verified": 8,
+  "followup": "After collection verify complete264record grid, raw contracts/native origins, all physical reservations/settlements, all18fresh policycells, sealed model reconstruction and per-case/codebase wins/ties/losses.",
+  "mandatory_scope_for_results": [
+    "Known-fix authored suites and repeated fault/repair sequences; no untouched changes or natural maintenance chronology.",
+    "Six new cases in three codebases are the new experimental units; retain original four-case results as a separate frame, not a pooled ten-case estimate.",
+    "Requestframe is task-invocation-budgeted with measured component ledger. Warm/cold frames are recorded-cost deadline simulations, not measured online production deadlines.",
+    "Synthetic mask/coordination elapsed is study processing, not natural semantic-checker accuracy or natural checker latency.",
+    "Logical exact-state raw reuse assumes this fixed-input fixture repeatability, not stochastic output safety or validity across new versions.",
+    "Vanna guarded in-process and externalfixture boundaries; Rasa indexed-layout condition/defaultnulls; instrumented timing overhead and collector/research costs remain explicit."
+  ],
+  "precollection_ready_marker_existed_at_report": false,
+  "prior_preservation_receipt_sha256": "1a0c6ed648bdb2a79b11e8a1241a61a11ce5484f4de0ed0086b66218a544f32c",
+  "resolved_preflight_findings": [
+    {
+      "finding": "SharedRasa domain/indexDDL/foreignsender omitted from exported logical state digest.",
+      "resolution": "Root added publiccasecommon configuration to merge_bank.py beforeREADY; whole native catalogs were already source-frozen, no target data used.",
+      "scope": "Provenance/cache identity clarification, not a selector or source change."
+    }
+  ],
+  "reviewed_at_utc": "2026-12-01T17:55:08.909225+00:00",
+  "reviewed_source_sha256": {
+    "CASE_ACTIVATIONS.json": "30dbddf33fb452194989f8452ae2613bc794ad49cdbe739d9b77758c97cc751f",
+    "EFFECTIVE_PROTOCOL.json": "ea6796977700325b2854ef7f5f0090c70caccc304dd9430381d243ba7c490548",
+    "PROTOCOL.json": "c2a4b29b0b999f96e66289cde97f8251c4b17038056f7029a6b1c70e9dad381e",
+    "PROTOCOL_AMENDMENT_01_PROCESSING_CLOCK.json": "603bcef3a369451914caad2f155f0ea934f0ea61d03ad98048134fc2441cf751",
+    "collect_bank.py": "1b01e79bcdd50030b1367c964b573a397a7e2e9e22287b3bae8455e8f2cdb8a3",
+    "engine/ENGINE_FILE_MANIFEST.json": "a00febafe6f2c45e29eb327de574421eacc8c91515e4adf2e61a5fba75bc4de1",
+    "engine/analyze.py": "ea2383ea0f30ec183fe6eda14a7c3dc1c64a17dcea47445a9e5d5b34e552b5cb",
+    "engine/original_cg1.py": "f14903ce1c0c3f73979eca11bd531df4303ee1fdb4d996baebcc58be89dc0989",
+    "engine/replay.py": "ae7167e6185d9d1b6e27af527d61fd0d5abee290a332cdd44bacd2bf05c8db45",
+    "engine/verify_saved.py": "787cfd99ef2fe3a8ea7285895ab8e5355ba8344e20583b559d242b796292e696",
+    "fresh_confirmation.py": "e19bbe562cb1c95100a55c84be6c8da9f0710706e06dccb77c41443f1e0e7bfb",
+    "merge_bank.py": "842442b3261dda2153a7aca085ab39b67a14e8ed44b0ffd31c348fd4c86e8c41",
+    "meter.py": "8fcbe93739422f18c9aeb4e64589e5e611ed7f3708c35f772b778aaddadfaebf",
+    "native.py": "cbc8b52e24e6630769ec70235cdfc4ea927ea007ad222f181bf3eee4b27fd213"
+  },
+  "reviewer_application_imports_or_native_or_model_calls": 0,
+  "reviewer_role": "Separate assistant-agent read-only source/method/code audit, not external human replication.",
+  "schema_version": "v13-independent-precollection-scientific-code-audit-1",
+  "source_findings": [
+    "Pure chooser accepts only public task identities, paid old-state profile costs/footprints, and earlier own selected operational judgments. BankIndex is evaluator-owned.",
+    "Profile public view excludes contract truth, source raw output and future task durations. Fresh callback is controller-owned and never supplied to rankers.",
+    "Synthetic edge omissions and endpoint error masks are truth/method/budget-independent; same potential flip supports matched current/feedback conditions.",
+    "All native acquisition/cache misses are charged; selected cached raw outputs incur checker processing; paid raw-profile output caching is symmetric and explicitly fixture-bounded.",
+    "Duration ranking/dispatch precedes actual hidden task duration lookup; late/censored outputs and history are withheld under the predeclared model.",
+    "Global reservation hash chain,1500phase/300case caps, source/worker freezes and rootREADY gate prevent unmetered planned collection. Local ledgers are linked mirrors, not extra logical native units.",
+    "Root bank task/state order and live case/method order use precommitted seeded hashes. Source-informed affected-role hypotheses are checked only after raw task execution, not supplied to selectors.",
+    "Native root and owner implementations preserve real production paths and actual backends; deterministic external reply/branch/code/embedding fixtures are bounded in protocol.",
+    "Analyzer retains per-case and equal-case codebase summaries and distinguishes repeated world cells from six independent upstream cases."
+  ],
+  "unresolved_blockers": []
+}

@@ -1,0 +1,40 @@
+{
+  "status": "PASS_LIGHTWEIGHT_HELPER_SCHEMA_REVIEW_PARTIAL_FRESH_GRID",
+  "checked_at_utc": "2026-12-01T18:35:49.203847+00:00",
+  "completed_fresh_cells_checked": [
+    {
+      "case_id": "HAYSTACK_JOINED_DEFAULT",
+      "method": "CG1",
+      "calls": 72
+    },
+    {
+      "case_id": "HAYSTACK_JOINED_DEFAULT",
+      "method": "profile_free_history",
+      "calls": 72
+    },
+    {
+      "case_id": "RASA_SQL_TRACKER_EVENT_ORDER",
+      "method": "budgeted_retest_all",
+      "calls": 64
+    },
+    {
+      "case_id": "VANNA_TEXT_MEMORY_DISCRIMINATION",
+      "method": "budgeted_retest_all",
+      "calls": 56
+    },
+    {
+      "case_id": "VANNA_TEXT_MEMORY_DISCRIMINATION",
+      "method": "CG1",
+      "calls": 56
+    }
+  ],
+  "negative_in_memory_checks_rejected": 10,
+  "closed_meter_dispatches_in_snapshot": 651,
+  "full_fresh_grid_claimed_complete": false,
+  "new_native_or_model_calls": 0,
+  "gzip_reconstruction_run": false,
+  "helpers_sha256": {
+    "verify_artifact.py": "0fb189d143fec755f48954f94dd7a1a4ac49281806b4c9afee9ac05c8aa27e17",
+    "reporting/finalize_study.py": "17c296879c392ba06ae9321ec65c82e9bcd375d3191587154f08d059bf350fb7"
+  }
+}

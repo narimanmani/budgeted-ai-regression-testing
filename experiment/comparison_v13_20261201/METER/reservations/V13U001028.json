@@ -1,0 +1,20 @@
+{
+  "at_utc": "2026-12-01T18:46:56.954923+00:00",
+  "case_id": "VANNA_HISTORY_OPTIONAL_FIGURE",
+  "case_reserved_count": 100,
+  "collection_phase": "confirmation",
+  "common_protocol_sha256": "c2a4b29b0b999f96e66289cde97f8251c4b17038056f7029a6b1c70e9dad381e",
+  "dispatch_id": "V13U001028",
+  "event": "RESERVED",
+  "event_sha256": "bb1aa772e7b6654d89e58126b31e719cc5400672794de0dc9367cb50be602774",
+  "operation_id": "confirmation:0d06e3fa3164ed513c50aebb22288d2bd4e71f68ebdba3c4a1613bad8f5b6f23",
+  "owner": "vanna",
+  "pass_index": 0,
+  "phase_reserved_count": 1028,
+  "previous_event_sha256": "1fc233bdb673c8e1778a83a33d646cdf7fde4116d21a2955fdee158ff85c32d7",
+  "purpose": "profile",
+  "ready_freeze_sha256": "e2d77c71bd8759c82cbfaf9027ce09194c0434700cfe0d52f58ccd85b4da98d8",
+  "state": "fixed",
+  "task_id": "T06",
+  "timeout_seconds": 180
+}

@@ -1,0 +1,38 @@
+{
+  "files": {
+    "FINAL_REPORTING_VERIFICATION.json": {
+      "bytes": 6019,
+      "sha256": "0b04bae06f1cf8e435cd45a3d6f3aee0e277b33ffa2827793b758714986e0712"
+    },
+    "POSTCOLLECTION_REPORTING_REVIEW.md": {
+      "bytes": 4804,
+      "sha256": "d6353211ca9ca29f4dcbed10088c42e5d7b79f1b5e28a906fd55d5ee62ae5554"
+    },
+    "README.md": {
+      "bytes": 9996,
+      "sha256": "15c2d35d2aff2736336819b9809676cfa1e9b4495f0c60ecf0a1a19a89e67944"
+    },
+    "build_figures.py": {
+      "bytes": 46057,
+      "sha256": "e8cbda6746df7b3d51e35052b980c31455f37a1d45a179f19f0ac3c0f023d668"
+    },
+    "check_numeric_contract.py": {
+      "bytes": 5358,
+      "sha256": "2332f9793b515901174b3bb1886f9daa1379a988f4e52029b72eba1f4b1a5b5b"
+    },
+    "validation/FINAL_RELEASE_TABLE_CONSISTENCY.json": {
+      "bytes": 1217,
+      "sha256": "f85d85e7d2a81a16c7c5d016d5dc446e896e5cc3b8332a278fa46b42cf953d27"
+    },
+    "validation/FINAL_SYNTHETIC_NUMERIC_CHECK.json": {
+      "bytes": 743,
+      "sha256": "281ab70a03cfde323871465b85c14bf841f3efa3fd32a49984d8f85988b55282"
+    },
+    "verify_export_tables.py": {
+      "bytes": 6348,
+      "sha256": "0a52f5ea11e04c4c7da618a574f01532baeb503790c94cd783f6c71e19774e4f"
+    }
+  },
+  "scope": "Final reporting source and completed replay/fresh presentation receipt; prior snapshots preserved.",
+  "self_excluded": true
+}

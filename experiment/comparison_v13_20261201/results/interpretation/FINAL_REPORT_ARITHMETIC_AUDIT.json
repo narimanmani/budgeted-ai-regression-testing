@@ -1,0 +1,19 @@
+{
+  "cg1_fresh_pair_recognitions": 17,
+  "checked_at_utc": "2026-12-01T19:03:15.998785+00:00",
+  "codebase_wtl_rows_independently_recomputed": 216,
+  "codebase_wtl_sha256": "d655d275c55f0d9ed98050ca79a6552663fca6d33d40d4dfd87e969dab5a301a",
+  "complete_codebase_mean_rows_checked": 81,
+  "displayed_codebase_wtl_markdown_rows_checked": 9,
+  "each_baseline_fresh_pair_recognitions": 26,
+  "each_method_authored_introductions_found": 12,
+  "each_method_cases_found": 6,
+  "fresh_cell_markdown_rows_checked": 18,
+  "fresh_method_aggregate_markdown_rows_checked": 3,
+  "full_gzip_stream_read": false,
+  "new_native_model_calls": 0,
+  "report_sha256": "7ed34d3c7c920e7c83e425dcb3aee6e53d52e3b8776a6150e772a586b64df5b5",
+  "scope": "Detection-only signs of case means are separate from joint cost/alarm dominance. Saved-result correctness is not external validation.",
+  "status": "PASS_FINAL_REPORT_FRESH_TABLES_AND_ALL216_CODEBASE_WTL_ROWS",
+  "writer_sha256": "b297ef40e86af69dfe98fe2b8df771f10072742cd40b8da6f45b4c5e706bf1b6"
+}

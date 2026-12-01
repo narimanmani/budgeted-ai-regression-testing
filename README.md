@@ -13,11 +13,40 @@ harm later selection. **The study does not establish a universally superior
 selector or externally validated selection guidance for complete unseen
 applications.**
 
+## Latest update: six-fault comparison (v1.2.0)
+
+The [new results guide](docs/SIX_FAULT_RESULTS.md) reports six additional known
+faults in Vanna, Haystack and Rasa: 44 tasks, nine methods, 264 new native bank
+observations, 1,056 fresh policy observations and 46,656 recorded trajectories.
+All three fresh policies detect six cases and twelve authored introductions;
+CG1 recognizes 17/26 revealing pairs versus 26/26 for the two simple controls,
+at the same 352 native calls each. CG1 spends 264 calls on profiling.
+
+The findings expose acquisition and reuse tradeoffs; they provide no additional
+CG1 recognition advantage over always-combined and no external validation on
+untouched applications. The older four-fault study remains a separate protocol.
+
+- [Latest code and compact results](experiment/comparison_v13_20261201/README.md)
+- [Detailed outcomes, costs and wins/ties/losses](docs/SIX_FAULT_RESULTS.md)
+- [One-command saved-evidence verification](docs/SIX_FAULT_REPRODUCIBILITY.md)
+- [Complete evidence archive and third-party notice supplement](https://github.com/narimanmani/budgeted-ai-regression-testing/releases/tag/v1.2.0)
+
+```text
+python -I -B scripts/reproduce_six_fault.py --output reproduced/six-fault
+```
+
+This downloads a checksum-pinned archive if needed and verifies saved evidence;
+it does not execute applications, models or containers. The optional full
+reconstruction checks every recorded scheduler trajectory using sealed timing
+charges. Native reexecution is a separately planned task.
+
 ## Start here
 
 | Goal | Entry point |
 |---|---|
-| Understand every main finding and its limits | [Results explained](docs/RESULTS.md) |
+| Read the latest six-fault comparison | [Six-fault results](docs/SIX_FAULT_RESULTS.md) |
+| Verify the latest complete evidence | [Six-fault reproduction guide](docs/SIX_FAULT_REPRODUCIBILITY.md) |
+| Understand the original interaction and ordering findings | [Original results explained](docs/RESULTS.md) |
 | Read the additional post hoc A01–A14 / R01–R14 findings | [Offline revision results](docs/REVISION_V10_RESULTS.md) |
 | Reconstruct the offline revision in one command | [Revision reproduction guide](experiment/revision_v10/README.md) |
 | Browse every completed revision table and receipt | [Revision results](results/revision_v10/) |
@@ -44,17 +73,19 @@ The contribution is an empirical characterization of these mechanisms and their
 operating limits. A characteristic-to-technique map, a new semantic oracle and a
 new state-of-the-art selection algorithm are not claimed.
 
-## Two complementary studies
+## Separately accounted study protocols
 
-The version labels `v8` and `v9` identify separate completed studies. Their
-observations, budgets and evidence archives remain separate.
+The original labels `v8` and `v9` and the additional six-fault protocol identify
+separate completed evaluations. Their observations, budgets and evidence
+archives remain separate; no pooled common-protocol estimate is formed.
 
 | Study | Executed setting | Completed evidence | What it establishes |
 |---|---|---|---|
 | Supporting native ordering study (`v8`) | OpenWebUI 0.12.5 and Dify 1.18.0; factual document-label workloads | 80 primary native trajectories; separate configuration development, reference acquisition, full-suite diagnostic and post hoc sensitivity | Small history-gating gains, coarse-impact limits and reference/index-instance transfer problems |
 | Main interaction study (`v9`) | Vanna SQL/visualization and Rasa form/ranking paths | Four independently sourced historical source faults; 376 completed native observations; one retained failed initialization; 672 primary and 1,344 secondary recorded-outcome trajectories; four fresh policy cells | Paid acquisition, exact-state reuse and controlled impact-history-judgment interactions within a fixed frame |
+| Additional six-fault comparison (`comparison_v13_20261201`) | Vanna memory/history/redraw, Haystack pipeline/Agent defaults and Rasa indexed tracker order | Six known fixes; 44 mixed tasks; 264 bank and 1,056 fresh observations; 46,656 recorded trajectories; nine methods | Acquisition/reuse operating limits, separated current/feedback errors and case/variant detection tradeoffs |
 
-Vanna executes actual local Qwen generation, SQLite queries and generated Plotly
+In the original interaction protocol, Vanna executes actual local Qwen generation, SQLite queries and generated Plotly
 code. Rasa executes native dialogue actions and trained CountVectors/logistic
 ranking; **Rasa is not a generative LLM subject**. The earlier OpenWebUI/Dify
 study executes native ingestion, indexing, retrieval and generation.
@@ -71,10 +102,12 @@ study executes native ingestion, indexing, retrieval and generation.
 - A failure in both states is an existing failure, rather than a new regression.
   Multiple tasks or repetitions revealing one fault do not create new bugs.
 
-The main study has **four independent historical fault mechanisms**. Its 2,016
+The original interaction study has **four distinct historical fault mechanisms**. Its 2,016
 replay trajectories and 18,816 decisions are not independent defect samples.
+The added cohort has six distinct faults; ten across these two protocols does
+not make a pooled ten-case comparison. The ordering study stays separate.
 
-## Methods and budget accounting
+## Original interaction protocol: methods and budgets
 
 The fixed mechanism arms are profiled latency ordering (`C`/`cost_only`), impact
 plus latency (`I`/`impact_only`), history plus latency (`H`/`history_only`) and
@@ -89,7 +122,7 @@ overlap the current change. One incompatible positive event can disable history
 globally, including useful local feedback. CG1 was frozen before the new case
 search and was not changed after the results were observed.
 
-The main comparison constrains **native-request counts**, not elapsed time.
+The original interaction comparison constrains **native-request counts**, not elapsed time.
 Each selected old/new pair costs two units. Profile-consuming methods buy three
 old executions for each of eight tasks in each distinct old state: 24 requests
 per state, at most 72 across recurring H/A/B states. Random and catalog retesting
@@ -268,15 +301,16 @@ cd budgeted-ai-regression-testing
 No model, container, paid API or GPU is needed for the supported **saved-data
 reanalysis**. Use Python 3.12 (verified with 3.12.14), download a complete release
 archive, verify its hash and extract it into its own empty directory. Then run
-the included verification and reconstruction tools. The two studies must be
-extracted separately because each archive has its own manifest.
+the included verification and reconstruction tools. Every study must be
+extracted separately because each archive has its own manifest. The added
+six-fault wrapper has its own standard-library verification path above.
 
 See [the exact commands and expected outputs](docs/REPRODUCIBILITY.md). Native
 reexecution is a different task: it requires separately acquired pinned model,
 binary, container and application assets and adaptation of recorded host paths.
 This repository does not promise a portable one-command native relaunch.
 
-Both studies passed fresh guarded saved-data reconstruction during publication,
+The original v8/v9 studies passed fresh guarded saved-data reconstruction during publication,
 with zero forbidden-access attempts and no new native/model calls. The public
 release ZIPs were downloaded again and matched the original hashes. See the
 [publication verification summary](evidence/PUBLICATION_REPRODUCTION_CHECKS.json).
@@ -303,6 +337,7 @@ experiment/RESULTS_DEVELOPMENT_V8.md
 experiment/transfer_v9/            Main design, cohorts, case bindings, runners and auditors
 experiment/development_v8/         Supporting design, evaluator and archive tooling
 experiment/revision_v10/           Post hoc saved-record analyses and one-command reconstruction
+experiment/comparison_v13_20261201/ Latest six-fault code, contracts and compact results
 results/v9/                       CSV tables, PNG/SVG figures and presentation receipts
 results/v8/                       Compact supporting-study summaries
 results/revision_v10/              Complete additional analyses, diagnostics and run receipts
@@ -311,9 +346,9 @@ evidence/                         Original archive manifests, guides and ZIP che
 scripts/                          Release download and saved-data reproduction helpers
 ```
 
-Complete immutable raw evidence, full frozen dependencies and native receipts
-are distributed in the [release archives](https://github.com/narimanmani/budgeted-ai-regression-testing/releases/tag/v1.0.0).
-Treat each archive's manifest and `ARTIFACT_README.md` as the authoritative map
+Complete immutable raw evidence, frozen source, declared dependency evidence and native receipts
+are distributed in their versioned release archives: [original studies](https://github.com/narimanmani/budgeted-ai-regression-testing/releases/tag/v1.0.0), [post hoc revision](https://github.com/narimanmani/budgeted-ai-regression-testing/releases/tag/v1.1.0) and [six-fault comparison](https://github.com/narimanmani/budgeted-ai-regression-testing/releases/tag/v1.2.0).
+Treat each archive's manifest and included study guide as the authoritative map
 for reproducing that sealed study. Browsable repository files provide navigation
 and explanation; they do not replace the manifest-bound evidence tree.
 
@@ -333,21 +368,24 @@ mixed collection.
 
 Codex assisted with protocol drafting, software implementation and debugging,
 execution orchestration, saved-data checking, data presentation and writing.
-Qwen2.5-7B supplied the evaluated application generations; the reference judgments
-came from executable contracts. The retained source, native outputs, freezes and
+Qwen2.5-7B supplied generations in the earlier generative paths; the six-fault
+comparison uses controlled functional inputs with no learned-model/provider
+calls. Reference judgments come from executable contracts. The retained source, native outputs, freezes and
 audit receipts are the evidence for the reported results. Such software checks
 do not substitute for author review of the research requirements and conclusions.
 
 ## Limits to carry forward
 
-- Four historical source mechanisms, small authored catalogs and repeated
-  fault/repair sequences are not a random sample of natural maintenance changes.
-- The main longitudinal comparisons are recorded-outcome replay; fresh live
-  policy execution covers only cold first changes with exact judgments.
+- Four earlier and six additional source faults, small authored catalogs and
+  repeated fault/repair sequences are not a random sample of natural maintenance
+  changes. The two source-fault cohorts have distinct protocols.
+- Longitudinal comparisons use recorded outcomes. Earlier fresh cells cover
+  cold first changes; the additional cohort executes four authored episodes in
+  each of eighteen fresh cells, all under exact judgments.
 - One generative weight snapshot was used. Model replacement, model-weight
   regression and human semantic-answer quality were not evaluated.
 - Rasa forms begin with parsed entity events, and its ranking path uses a
-  non-generative trained classifier. Neither study validates an entire unseen
+  non-generative trained classifier. No protocol validates an entire unseen
   deployed application.
 - Original edge omissions and judgment flips are synthetic, precommitted
   stresses and do not measure natural prevalence. The additional post hoc R01

@@ -1,0 +1,10 @@
+{
+  "case_id": "VANNA_TEXT_MEMORY_DISCRIMINATION",
+  "method": "CG1",
+  "completed_at_utc": "2026-12-01T18:27:14.634307+00:00",
+  "actual_fresh_native_task_calls": 56,
+  "all_selected_contract_outcomes_match_bank": true,
+  "matching_observations": 56,
+  "observation_count": 56,
+  "scope": "Actual selected outputs; unselected opportunities are evaluated from the sealed bank only after the trajectory."
+}

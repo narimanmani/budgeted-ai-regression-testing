@@ -1,0 +1,10 @@
+{
+  "status": "PASS_RELOCATED_SCRIPT_PORTABLE_TABLE_REBUILD",
+  "csv_tables": 12,
+  "rows_semantically_equal": 45468,
+  "original_script_sha256": "bd210a1146851dc0f9af02758ac8c302b20713fcd5438b90139928b73df6302c",
+  "relocated_script_sha256": "bd210a1146851dc0f9af02758ac8c302b20713fcd5438b90139928b73df6302c",
+  "original_script_bytes_preserved": true,
+  "new_native_model_or_app_calls": 0,
+  "gzip_read": false
+}

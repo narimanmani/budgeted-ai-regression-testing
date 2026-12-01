@@ -1,0 +1,25 @@
+{
+  "codebases": [
+    "haystack",
+    "rasa",
+    "vanna"
+  ],
+  "cost_ratios_with_zero_detections": "null; consumed cost still retained",
+  "current_feedback_interaction_cells": 11664,
+  "distinct_cases": [
+    "HAYSTACK_AGENT_OPTIONAL_PROMPT",
+    "HAYSTACK_JOINED_DEFAULT",
+    "RASA_SQL_TRACKER_EVENT_ORDER",
+    "VANNA_HISTORY_OPTIONAL_FIGURE",
+    "VANNA_REDRAW_CHART_INSTRUCTIONS",
+    "VANNA_TEXT_MEMORY_DISCRIMINATION"
+  ],
+  "fixed_arm_interaction_cells": 5184,
+  "independent_fault_count_not_trajectory_count": 6,
+  "interpretation": "Authored conditions and recorded native pass worlds are repeated observations. Case means and equal-case codebase summaries are descriptive; six cases in three codebases do not establish natural prevalence or external guidance validity.",
+  "matched_CG1_baseline_comparisons": 41472,
+  "matched_worlds": 5184,
+  "population_significance_claimed": false,
+  "status": "COMPLETE_DESCRIPTIVE_GENERALIZED_COMPARISON_ANALYSIS",
+  "trajectories": 46656
+}

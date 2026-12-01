@@ -1,0 +1,22 @@
+{
+  "active_destination": "env_clean",
+  "at_utc": "2026-12-01T17:37:34.081524+00:00",
+  "method": "Create a new environment copy while excluding cache directories and .pyc at copy time. No deletions performed.",
+  "new_downloaded_bytes": 0,
+  "old_environment_modified": false,
+  "prior_blocked_action": "Automatic approval review rejected attempted new-clone .pyc deletion with blocked-by-policy; no command execution or deletion occurred. Safer creation approach avoids deletion.",
+  "result": {
+    "executable": "C:\\Users\\narim\\OneDrive\\Documents\\ChatGPT\\TOSEM\\experiment\\comparison_v13_20261201\\haystack_rasa\\env_clean\\Scripts\\python.exe",
+    "origins": {
+      "jinja2": "C:\\Users\\narim\\OneDrive\\Documents\\ChatGPT\\TOSEM\\experiment\\comparison_v13_20261201\\haystack_rasa\\env_clean\\Lib\\site-packages\\jinja2\\__init__.py",
+      "numpy": "C:\\Users\\narim\\OneDrive\\Documents\\ChatGPT\\TOSEM\\experiment\\comparison_v13_20261201\\haystack_rasa\\env_clean\\Lib\\site-packages\\numpy\\__init__.py",
+      "pydantic": "C:\\Users\\narim\\OneDrive\\Documents\\ChatGPT\\TOSEM\\experiment\\comparison_v13_20261201\\haystack_rasa\\env_clean\\Lib\\site-packages\\pydantic\\__init__.py"
+    },
+    "prefix": "C:\\Users\\narim\\OneDrive\\Documents\\ChatGPT\\TOSEM\\experiment\\comparison_v13_20261201\\haystack_rasa\\env_clean",
+    "source_code_filename": "C:\\Users\\narim\\OneDrive\\Documents\\ChatGPT\\TOSEM\\experiment\\comparison_v13_20261201\\haystack_rasa\\env_clean\\Lib\\site-packages\\jinja2\\environment.py"
+  },
+  "seconds": 4.776040100026876,
+  "source": "experiment/qualification_v12_20261201/haystack/env",
+  "target_calls": 0,
+  "unused_initial_clone": "env/ retained as unused preparation artifact"
+}

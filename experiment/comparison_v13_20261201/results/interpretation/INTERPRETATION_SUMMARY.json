@@ -1,0 +1,24 @@
+{
+  "codebases": 3,
+  "distinct_cases": 6,
+  "gzip_trajectories_read": false,
+  "limitations": [
+    "Six source-informed known-fault suites; no independent end-user deployment validation.",
+    "Condition/pass averaging is descriptive; a mean loss is not a loss in every cell.",
+    "Pair recognition, fault-introduction detection and detecting the case at least once are different outcomes.",
+    "Duration regimes use recorded native-test costs plus measured processing, not online deadline trials.",
+    "Exact-state raw reuse concerns known-input fixtures and authored recurrences, not stochastic/new-version cache safety."
+  ],
+  "matched_CG1_baseline_comparisons": 41472,
+  "matched_worlds": 5184,
+  "native_app_model_calls": 0,
+  "new_ranking_or_favorable_frame_selected": false,
+  "outcomes_separated": {
+    "case_once": "distinct_case_detected",
+    "introduction": "detected_fault_introductions",
+    "pair": "detected_true_regressions"
+  },
+  "prespecified_anchor": "intact impact, exact judgment, exact-state profile reuse, no raw endpoint reuse; all three budgets, all frames/cases/methods/passes retained",
+  "status": "COMPLETE_LIGHTWEIGHT_READ_ONLY_INTERPRETATION",
+  "trajectory_rows_read": 46656
+}

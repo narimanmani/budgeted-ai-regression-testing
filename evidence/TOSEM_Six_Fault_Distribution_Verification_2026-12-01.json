@@ -1,0 +1,76 @@
+{
+  "schema": "six-fault-distribution-verification-1",
+  "status": "PASS_PREPUBLICATION_SAVED_EVIDENCE_AND_DISTRIBUTION_CHECKS",
+  "prepared_at_utc": "2026-12-01T20:13:56.216812+00:00",
+  "release": "v1.2.0",
+  "repository_baseline_commit": "75733a15aecbd964c97054e181e93ef5396b770f",
+  "archive_and_notice_assets": [
+    {
+      "name": "TOSEM_Six_Fault_Comparison_2026-12-01.zip",
+      "bytes": 675162400,
+      "sha256": "ce44a82560752e93a2ede5fdcdc4ddf78f924378291b500123969a1f94f510f1",
+      "download_url": "https://github.com/narimanmani/budgeted-ai-regression-testing/releases/download/v1.2.0/TOSEM_Six_Fault_Comparison_2026-12-01.zip"
+    },
+    {
+      "name": "TOSEM_Six_Fault_Third_Party_Notices_2026-12-01.zip",
+      "bytes": 314639,
+      "sha256": "267e11cf1f3015f18e100ae4ae529609e45e6e71e117741f1249ceb36216c271",
+      "download_url": "https://github.com/narimanmani/budgeted-ai-regression-testing/releases/download/v1.2.0/TOSEM_Six_Fault_Third_Party_Notices_2026-12-01.zip"
+    }
+  ],
+  "immutable_original_scientific_archive": true,
+  "public_view": {
+    "files": 4479,
+    "exact_frozen_copies": 4475,
+    "omitted_archive_files": 6654,
+    "source_copy_hashes_verified": true,
+    "largest_git_file_bytes": 23935833,
+    "manifest_sha256": "c7fa6c20ef8833b39cd8402ef20d7d47a38bbeb2ed7e0fd636ddf07b8f75e87a",
+    "distribution_additions": [
+      "public README",
+      "copy/omission manifest",
+      "two exact upstream Rasa NOTICE files"
+    ]
+  },
+  "saved_evidence_check": {
+    "status": "PASS_SIX_FAULT_SAVED_REPRODUCTION",
+    "verified_at_utc": "2026-12-01T20:11:40.782548+00:00",
+    "archive": {
+      "archive_bytes": 675162400,
+      "archive_sha256": "ce44a82560752e93a2ede5fdcdc4ddf78f924378291b500123969a1f94f510f1",
+      "archive_members": 11129,
+      "manifest_files": 11128,
+      "manifest_bytes": 888949291,
+      "manifest_sha256": "d43d0dc4197e29f6cbf42a62f30058105481c9fce0b53270dbcb8629b2c800b4",
+      "zip_crc_and_file_sha256_checked": true
+    },
+    "wrapper_sha256": "7ceef0b04f2eb08e3e3c01247d0def7d762681783a86553ee8c27b70d3eb58bc",
+    "downloaded_existing_public_evidence": false,
+    "manifest_files_verified": 11128,
+    "fresh_saved_trajectories_reconstructed": 18,
+    "physical_attempts_in_saved_evidence": 1320,
+    "fresh_physical_calls_in_saved_evidence": 1056,
+    "recorded_metric_rows": 46656,
+    "full_recorded_reconstruction_requested": false,
+    "full_recorded_reconstruction": null,
+    "blocked_access_attempts": [],
+    "application_imports_native_executions_model_or_provider_calls_in_this_run": 0,
+    "scope": "Saved bytes, native contract/receipt consistency and sealed decisions; this is not a new native replication, human review or external application validation."
+  },
+  "independent_checks": {
+    "native_and_fresh_counts_from_saved_data": true,
+    "source_copy_and_notice_addendum_bytes": true,
+    "privacy_scope": "All 11,128 non-trajectory archive members and a bounded first-100-row trajectory sample; no real credential identified. Upstream dummy-key placeholders and release-note filename substrings were explicitly classified."
+  },
+  "old_repository_files": 1881,
+  "old_repository_navigation_metadata_modified": [
+    "CITATION.cff",
+    "README.md",
+    "THIRD_PARTY_NOTICES.md",
+    "docs/REPRODUCIBILITY.md"
+  ],
+  "all_other_original_repository_files_unchanged": true,
+  "new_native_model_or_provider_calls": 0,
+  "full_recorded_scheduler_reconstruction_in_this_wrapper_run": false,
+  "scope": "Verifies saved evidence and distribution identity. Does not collect new observations, certify semantic answer quality, or validate selection guidance on new applications."
+}

@@ -1,0 +1,79 @@
+{
+  "compiler": "existing Tectonic, --only-cached; standalone T1 font encoding",
+  "figure_directory": "experiment\\comparison_v13_20261201\\figures_replay_verified",
+  "files": {
+    "figures_replay_verified\\current_feedback_alarm_delta.png": {
+      "bytes": 108896,
+      "sha256": "f6aacbe126b507dd65332de470a3951a17029801619d03f096ee732ad17d66ae"
+    },
+    "figures_replay_verified\\current_feedback_detection_delta.png": {
+      "bytes": 107904,
+      "sha256": "d61cc42b16619d4ac888c78e3d32d29d5cad49dbb349e0559150327514e972d2"
+    },
+    "figures_replay_verified\\duration_censored_operations.png": {
+      "bytes": 95959,
+      "sha256": "eb848c47aa9510f1b457b72f0ddd644b976c6b59b2bbc538fe5e482bdec2b1f4"
+    },
+    "figures_replay_verified\\duration_scope_sensitivity-compiled.png": {
+      "bytes": 141412,
+      "sha256": "aa99e2aeec682cbaf70f7d88642aa570d81d066204072be27bff24d69039affd"
+    },
+    "figures_replay_verified\\duration_scope_sensitivity-standalone.pdf": {
+      "bytes": 12702,
+      "sha256": "3b631b99c2e9a923f0762f38802036f36d42e6e3538247d81a6487c8d20cb76d"
+    },
+    "figures_replay_verified\\duration_scope_sensitivity.png": {
+      "bytes": 175928,
+      "sha256": "9eb74f3f503e387e239b953d41263d6c17a08cd16778cfe22b30798c895d7a66"
+    },
+    "figures_replay_verified\\primary_case_once_detection.png": {
+      "bytes": 145936,
+      "sha256": "5b5e9116e81f6f368c827543af96877c566de8feda3496f8db11c777f0a24471"
+    },
+    "figures_replay_verified\\primary_detection_by_case-compiled.png": {
+      "bytes": 144236,
+      "sha256": "bbca255965515a7ba0ac822c1a91b76e3bce4c449925a3f53ff20bd38674e48e"
+    },
+    "figures_replay_verified\\primary_detection_by_case-standalone.pdf": {
+      "bytes": 18576,
+      "sha256": "e4a5a9ffe4aff4fb57e4940efb0c0713612d9d85d84aae3727979e645d2355db"
+    },
+    "figures_replay_verified\\primary_detection_by_case.png": {
+      "bytes": 148873,
+      "sha256": "a6641a04dee0861ffcd6c855b130a07adf03da52e3612c8a747de558d4918712"
+    },
+    "figures_replay_verified\\primary_missed_introductions.png": {
+      "bytes": 124043,
+      "sha256": "24382962ad0762c5cce8e9e1af1d71e12735b0fe93f91aa0bcddc97e66194bf2"
+    },
+    "figures_replay_verified\\primary_pair_detection_by_case.png": {
+      "bytes": 165150,
+      "sha256": "2d627bfb7f91d8453c168ffe847367898b63a26f56cff24c7ac637d80bae5180"
+    },
+    "figures_replay_verified\\reuse_cost_tradeoffs-compiled.png": {
+      "bytes": 198475,
+      "sha256": "a89c7da0f7e8c34693a0e9113d4e443a6cb1de3bd19e6c6ab01683b6be23922b"
+    },
+    "figures_replay_verified\\reuse_cost_tradeoffs-standalone.pdf": {
+      "bytes": 13968,
+      "sha256": "81b97a7dbf832ea76bb21c9f972f0d684b23a9163dd0ad832dac7c624d94f0f3"
+    },
+    "figures_replay_verified\\reuse_cost_tradeoffs.png": {
+      "bytes": 184020,
+      "sha256": "5bb480247dd5993798d06f9a74ffd395e6b5b27ffb24e48a5107aa2ccf1af0b7"
+    }
+  },
+  "fresh_confirmation_explicitly_skipped": true,
+  "native_or_model_calls": 0,
+  "network_package_installations": 0,
+  "observed": "Numeric cells, labels, colorbars, captions and marker legends are legible in inspected exports; crowded initial TikZ cells were widened. Reuse charges are distinguished from actual new executions.",
+  "png_views_inspected": 9,
+  "representative_native_tikz_compilations_and_renders_inspected": 3,
+  "scope": "Saved-result numeric and visual presentation QA only; no claim of application reproduction, independent fault replication, generalizable selection guidance or venue readiness.",
+  "source_sha256": "0762df2dfbb9e716b9f6ddfe71ee4e65b3c7d09adc5f59777213870fab345051",
+  "status": "COMPLETE_REPLAY_ONLY_PRESENTATION_QA",
+  "validation_reports": [
+    "validation/SYNTHETIC_NUMERIC_CHECK_VERIFIED_REPLAY_SOURCE.json",
+    "validation/ACTUAL_ANCHOR_TABLE_CONSISTENCY.json"
+  ]
+}

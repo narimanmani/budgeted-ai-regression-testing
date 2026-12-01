@@ -1,0 +1,38 @@
+{
+  "recorded_at_utc": "2026-12-01T16:38:37.259790+00:00",
+  "schema": "post-acquisition-source-receipt-1",
+  "scope": "Later source inventory; original case freezes already contain all exact archive/source-file bindings. This is not a pre-download timestamp or new source acquisition.",
+  "source_acquisition": "Primary GitHub REST commit objects plus public codeload archives. Regular files extracted with containment checks. Original archives retain upstream full tar entries and licenses.",
+  "states": [
+    {
+      "archive": "source/75a92eca4c71601c29a28a508ab16bdd622dc0d3.tar.gz",
+      "archive_bytes": 30761448,
+      "archive_sha256": "83d7a30816574e23975d109c6db1914e8dd1e624fcc936212902393df6f14241",
+      "archive_url": "https://codeload.github.com/deepset-ai/haystack/tar.gz/75a92eca4c71601c29a28a508ab16bdd622dc0d3",
+      "commit": "75a92eca4c71601c29a28a508ab16bdd622dc0d3",
+      "extracted_regular_files": 13658,
+      "python_files": 586,
+      "source_root": "source/75a92eca4c71601c29a28a508ab16bdd622dc0d3"
+    },
+    {
+      "archive": "source/d5c96fb843fdb5234b4e159f6a3ed6648fb6ee94.tar.gz",
+      "archive_bytes": 30762564,
+      "archive_sha256": "feae964737d566b80b2d5263ba0794631dce29edcc588e056e1537efd582dec9",
+      "archive_url": "https://codeload.github.com/deepset-ai/haystack/tar.gz/d5c96fb843fdb5234b4e159f6a3ed6648fb6ee94",
+      "commit": "d5c96fb843fdb5234b4e159f6a3ed6648fb6ee94",
+      "extracted_regular_files": 13660,
+      "python_files": 586,
+      "source_root": "source/d5c96fb843fdb5234b4e159f6a3ed6648fb6ee94"
+    },
+    {
+      "archive": "source/fe10b7558c819c98ea90703a3b6eb3d06a6057b3.tar.gz",
+      "archive_bytes": 30762053,
+      "archive_sha256": "e7d70488e5f092f1729e92627040ad44bf1d02ae0c78be7ac6c806ad74992dd6",
+      "archive_url": "https://codeload.github.com/deepset-ai/haystack/tar.gz/fe10b7558c819c98ea90703a3b6eb3d06a6057b3",
+      "commit": "fe10b7558c819c98ea90703a3b6eb3d06a6057b3",
+      "extracted_regular_files": 13659,
+      "python_files": 586,
+      "source_root": "source/fe10b7558c819c98ea90703a3b6eb3d06a6057b3"
+    }
+  ]
+}

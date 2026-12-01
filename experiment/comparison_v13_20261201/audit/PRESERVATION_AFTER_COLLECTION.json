@@ -1,0 +1,10 @@
+{
+  "baseline_sha256": "c1150f102dbeeaede90c92b4ca154037e976ccd2cd8ca938eb88f7cc90098c1f",
+  "changed_or_missing_files": [],
+  "checked_at_utc": "2026-12-01T19:00:07.614591+00:00",
+  "elapsed_seconds": 131.4760382999666,
+  "new_application_imports_or_native_or_model_calls": 0,
+  "protected_files": 113621,
+  "scope": "Every byte commitment in the pre-extension protected baseline; not a claim about unlisted files.",
+  "status": "PASS_PROTECTED_PRIOR_EVIDENCE_PRESERVED"
+}

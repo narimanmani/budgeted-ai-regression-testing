@@ -1,0 +1,1 @@
+All six faults, with equal case weights after averaging three recorded-pass worlds. Warm/cold are recorded-cost deadline models, not observed online application deadlines. Cold adds measured production imports/bootstrap; OS/container lifecycle is reported separately.

@@ -1,0 +1,640 @@
+{
+  "cases": [
+    {
+      "case_id": "HAYSTACK_JOINED_DEFAULT",
+      "changed_tokens": [
+        "code:haystack/core/pipeline/base.py/PipelineBase._add_missing_input_defaults"
+      ],
+      "codebase": "haystack",
+      "commits": {
+        "buggy": "fe10b7558c819c98ea90703a3b6eb3d06a6057b3",
+        "fixed": "d5c96fb843fdb5234b4e159f6a3ed6648fb6ee94"
+      },
+      "source_roots": {
+        "buggy": "source/haystack/fe10b7558c819c98ea90703a3b6eb3d06a6057b3",
+        "fixed": "source/haystack/d5c96fb843fdb5234b4e159f6a3ed6648fb6ee94"
+      },
+      "tasks": [
+        {
+          "branches": {
+            "left": {
+              "content": "Alpha evidence",
+              "id": "doc-alpha",
+              "score": 0.9
+            }
+          },
+          "connected": [
+            "left",
+            "right"
+          ],
+          "mode": "pipeline_answer",
+          "query": "What evidence is retained?",
+          "reference_role": "unaffected",
+          "reply": "Declared result.",
+          "task_id": "T01"
+        },
+        {
+          "branches": {},
+          "connected": [
+            "left",
+            "right"
+          ],
+          "mode": "pipeline_answer",
+          "query": "What evidence is retained?",
+          "reference_role": "affected",
+          "reply": "Declared result.",
+          "task_id": "T02"
+        },
+        {
+          "documents": [
+            {
+              "content": "Alpha evidence",
+              "id": "doc-alpha",
+              "score": 0.9
+            },
+            {
+              "content": "Beta evidence",
+              "id": "doc-beta",
+              "score": 0.7
+            }
+          ],
+          "mode": "direct_answer",
+          "query": "What evidence is retained?",
+          "reference_role": "unaffected",
+          "reply": "Declared result.",
+          "task_id": "T03"
+        },
+        {
+          "documents": [],
+          "mode": "direct_answer",
+          "query": "What evidence is retained?",
+          "reference_role": "unaffected",
+          "reply": "Declared result.",
+          "task_id": "T04"
+        },
+        {
+          "branches": {
+            "left": {
+              "content": "Alpha evidence",
+              "id": "doc-alpha",
+              "score": 0.9
+            },
+            "right": {
+              "content": "Beta evidence",
+              "id": "doc-beta",
+              "score": 0.7
+            }
+          },
+          "connected": [
+            "left",
+            "right"
+          ],
+          "mode": "pipeline_answer",
+          "query": "What evidence is retained?",
+          "reference_role": "unaffected",
+          "reply": "Declared result.",
+          "task_id": "T05"
+        },
+        {
+          "branches": {},
+          "connected": [
+            "left"
+          ],
+          "mode": "pipeline_answer",
+          "query": "What evidence is retained?",
+          "reference_role": "unaffected",
+          "reply": "Declared result.",
+          "task_id": "T06"
+        },
+        {
+          "mode": "prompt_builder",
+          "prompt_inputs": {
+            "topic": "contract evidence"
+          },
+          "query": "What evidence is retained?",
+          "reference_role": "unaffected",
+          "reply": "Declared result.",
+          "task_id": "T07",
+          "template": "Summarize {{ topic }}."
+        },
+        {
+          "branches": {},
+          "connected": [
+            "left",
+            "right",
+            "third"
+          ],
+          "mode": "pipeline_answer",
+          "query": "What evidence is retained?",
+          "reference_role": "affected",
+          "reply": "Declared result.",
+          "task_id": "T08"
+        },
+        {
+          "document_groups": [
+            [
+              {
+                "content": "Alpha evidence",
+                "id": "doc-alpha",
+                "score": 0.9
+              }
+            ],
+            [
+              {
+                "content": "Beta evidence",
+                "id": "doc-beta",
+                "score": 0.7
+              }
+            ]
+          ],
+          "join_mode": "concatenate",
+          "mode": "document_joiner",
+          "query": "What evidence is retained?",
+          "reference_role": "unaffected",
+          "reply": "Declared result.",
+          "task_id": "T09"
+        }
+      ]
+    },
+    {
+      "case_id": "HAYSTACK_AGENT_OPTIONAL_PROMPT",
+      "changed_tokens": [
+        "code:haystack/components/agents/agent.py/Agent._register_prompt_variables"
+      ],
+      "codebase": "haystack",
+      "commits": {
+        "buggy": "75a92eca4c71601c29a28a508ab16bdd622dc0d3",
+        "fixed": "fe10b7558c819c98ea90703a3b6eb3d06a6057b3"
+      },
+      "source_roots": {
+        "buggy": "source/haystack/75a92eca4c71601c29a28a508ab16bdd622dc0d3",
+        "fixed": "source/haystack/fe10b7558c819c98ea90703a3b6eb3d06a6057b3"
+      },
+      "tasks": [
+        {
+          "mode": "pipeline_agent",
+          "prompt_inputs": {
+            "topic": "Paris"
+          },
+          "reference_role": "unaffected",
+          "reply": "Done",
+          "required_variables": null,
+          "task_id": "T01",
+          "template": "Tell me about {{ topic | default('anything') }}."
+        },
+        {
+          "mode": "pipeline_agent",
+          "prompt_inputs": {},
+          "reference_role": "affected",
+          "reply": "Ready",
+          "required_variables": null,
+          "task_id": "T02",
+          "template": "Tell me about {{ topic | default('anything') }} in {{ language | default('English') }}."
+        },
+        {
+          "mode": "pipeline_agent",
+          "prompt_inputs": {},
+          "reference_role": "affected",
+          "reply": "Done",
+          "required_variables": null,
+          "task_id": "T03",
+          "template": "Tell me about {{ topic | default('anything') }}."
+        },
+        {
+          "mode": "pipeline_agent",
+          "prompt_inputs": {
+            "topic": "Berlin"
+          },
+          "reference_role": "unaffected",
+          "reply": "Done",
+          "required_variables": [
+            "topic"
+          ],
+          "task_id": "T04",
+          "template": "Tell me about {{ topic }}."
+        },
+        {
+          "mode": "chat_prompt_builder",
+          "prompt_inputs": {},
+          "reference_role": "unaffected",
+          "reply": "unused",
+          "required_variables": null,
+          "task_id": "T05",
+          "template": "Tell me about {{ topic | default('anything') }}."
+        },
+        {
+          "mode": "pipeline_agent",
+          "prompt_inputs": {
+            "topic": null
+          },
+          "reference_role": "unaffected",
+          "reply": "Done",
+          "required_variables": null,
+          "task_id": "T06",
+          "template": "Tell me about {{ topic | default('anything') }}."
+        }
+      ]
+    },
+    {
+      "case_id": "RASA_SQL_TRACKER_EVENT_ORDER",
+      "changed_tokens": [
+        "code:rasa/core/tracker_store.py/SQLTrackerStore._event_query"
+      ],
+      "codebase": "rasa",
+      "commits": {
+        "buggy": "a0a95719fefaa2a4adb37978b84c41d1499723ac",
+        "fixed": "0df5212ad0a925216357f1226142484ca5883735"
+      },
+      "domain": {
+        "intents": [
+          "greet"
+        ],
+        "version": "3.1"
+      },
+      "foreign_sender": {
+        "events": [
+          {
+            "kind": "session_started",
+            "timestamp": 40
+          },
+          {
+            "intent": "greet",
+            "kind": "user",
+            "text": "Foreign question",
+            "timestamp": 41
+          },
+          {
+            "kind": "bot",
+            "text": "Foreign answer",
+            "timestamp": 42
+          }
+        ],
+        "sender_id": "foreign-sender"
+      },
+      "index_ddl": "CREATE INDEX comparison_sender_timestamp_id_desc ON events (sender_id, timestamp ASC, id DESC)",
+      "source_roots": {
+        "buggy": "source/rasa/a0a95719fefaa2a4adb37978b84c41d1499723ac",
+        "fixed": "source/rasa/0df5212ad0a925216357f1226142484ca5883735"
+      },
+      "tasks": [
+        {
+          "backend": "sql",
+          "empty_target": false,
+          "events": [
+            {
+              "kind": "session_started",
+              "timestamp": 3
+            },
+            {
+              "intent": "greet",
+              "kind": "user",
+              "text": "First request",
+              "timestamp": 4
+            },
+            {
+              "kind": "bot",
+              "text": "First response",
+              "timestamp": 4
+            },
+            {
+              "intent": "greet",
+              "kind": "user",
+              "text": "Last request",
+              "timestamp": 4
+            },
+            {
+              "kind": "bot",
+              "text": "Last response",
+              "timestamp": 4
+            }
+          ],
+          "layout": "indexed",
+          "reference_role": "affected",
+          "sender_id": "target-T01",
+          "task_id": "T01"
+        },
+        {
+          "backend": "memory",
+          "empty_target": false,
+          "events": [
+            {
+              "kind": "session_started",
+              "timestamp": 1
+            },
+            {
+              "intent": "greet",
+              "kind": "user",
+              "text": "Hola",
+              "timestamp": 2
+            },
+            {
+              "kind": "bot",
+              "text": "Hi",
+              "timestamp": 2
+            },
+            {
+              "intent": "greet",
+              "kind": "user",
+              "text": "How are you?",
+              "timestamp": 2
+            },
+            {
+              "kind": "bot",
+              "text": "I am good",
+              "timestamp": 2
+            },
+            {
+              "intent": "greet",
+              "kind": "user",
+              "text": "Ciao",
+              "timestamp": 2
+            },
+            {
+              "kind": "bot",
+              "text": "Bye",
+              "timestamp": 2
+            }
+          ],
+          "layout": "native_memory",
+          "reference_role": "unaffected",
+          "sender_id": "target-T02",
+          "task_id": "T02"
+        },
+        {
+          "backend": "sql",
+          "empty_target": false,
+          "events": [
+            {
+              "kind": "session_started",
+              "timestamp": 1
+            },
+            {
+              "intent": "greet",
+              "kind": "user",
+              "text": "Hola",
+              "timestamp": 2
+            },
+            {
+              "kind": "bot",
+              "text": "Hi",
+              "timestamp": 3
+            },
+            {
+              "kind": "session_started",
+              "timestamp": 10
+            },
+            {
+              "intent": "greet",
+              "kind": "user",
+              "text": "Current first",
+              "timestamp": 11
+            },
+            {
+              "kind": "bot",
+              "text": "Current response",
+              "timestamp": 11
+            },
+            {
+              "intent": "greet",
+              "kind": "user",
+              "text": "Current last",
+              "timestamp": 11
+            },
+            {
+              "kind": "bot",
+              "text": "Current final",
+              "timestamp": 11
+            }
+          ],
+          "layout": "indexed",
+          "reference_role": "affected",
+          "sender_id": "target-T03",
+          "task_id": "T03"
+        },
+        {
+          "backend": "sql",
+          "empty_target": true,
+          "events": [],
+          "layout": "indexed",
+          "reference_role": "unaffected",
+          "sender_id": "target-T04",
+          "task_id": "T04"
+        },
+        {
+          "backend": "sql",
+          "empty_target": false,
+          "events": [
+            {
+              "kind": "session_started",
+              "timestamp": 1
+            },
+            {
+              "intent": "greet",
+              "kind": "user",
+              "text": "Hola",
+              "timestamp": 2
+            },
+            {
+              "kind": "bot",
+              "text": "Hi",
+              "timestamp": 3
+            },
+            {
+              "kind": "session_started",
+              "timestamp": 10
+            },
+            {
+              "intent": "greet",
+              "kind": "user",
+              "text": "Latest request",
+              "timestamp": 11
+            },
+            {
+              "kind": "bot",
+              "text": "Latest answer",
+              "timestamp": 12
+            }
+          ],
+          "layout": "indexed",
+          "reference_role": "unaffected",
+          "sender_id": "target-T05",
+          "task_id": "T05"
+        },
+        {
+          "backend": "sql",
+          "empty_target": false,
+          "events": [
+            {
+              "kind": "session_started",
+              "timestamp": 1
+            },
+            {
+              "intent": "greet",
+              "kind": "user",
+              "text": "Hola",
+              "timestamp": 2
+            },
+            {
+              "kind": "bot",
+              "text": "Hi",
+              "timestamp": 2
+            },
+            {
+              "intent": "greet",
+              "kind": "user",
+              "text": "How are you?",
+              "timestamp": 2
+            },
+            {
+              "kind": "bot",
+              "text": "I am good",
+              "timestamp": 2
+            },
+            {
+              "intent": "greet",
+              "kind": "user",
+              "text": "Ciao",
+              "timestamp": 2
+            },
+            {
+              "kind": "bot",
+              "text": "Bye",
+              "timestamp": 2
+            }
+          ],
+          "layout": "native_default",
+          "reference_role": "unaffected",
+          "sender_id": "target-T06",
+          "task_id": "T06"
+        },
+        {
+          "backend": "sql",
+          "empty_target": false,
+          "events": [
+            {
+              "kind": "session_started",
+              "timestamp": 1
+            },
+            {
+              "intent": "greet",
+              "kind": "user",
+              "text": "Hola",
+              "timestamp": 2
+            },
+            {
+              "kind": "bot",
+              "text": "Hi",
+              "timestamp": 3
+            },
+            {
+              "intent": "greet",
+              "kind": "user",
+              "text": "How are you?",
+              "timestamp": 4
+            },
+            {
+              "kind": "bot",
+              "text": "I am good",
+              "timestamp": 5
+            },
+            {
+              "intent": "greet",
+              "kind": "user",
+              "text": "Ciao",
+              "timestamp": 6
+            },
+            {
+              "kind": "bot",
+              "text": "Bye",
+              "timestamp": 7
+            }
+          ],
+          "layout": "indexed",
+          "reference_role": "unaffected",
+          "sender_id": "target-T07",
+          "task_id": "T07"
+        },
+        {
+          "backend": "sql",
+          "empty_target": false,
+          "events": [
+            {
+              "kind": "session_started",
+              "timestamp": 1
+            },
+            {
+              "intent": "greet",
+              "kind": "user",
+              "text": "Hola",
+              "timestamp": 2
+            },
+            {
+              "kind": "bot",
+              "text": "Hi",
+              "timestamp": 2
+            },
+            {
+              "intent": "greet",
+              "kind": "user",
+              "text": "How are you?",
+              "timestamp": 2
+            },
+            {
+              "kind": "bot",
+              "text": "I am good",
+              "timestamp": 2
+            },
+            {
+              "intent": "greet",
+              "kind": "user",
+              "text": "Ciao",
+              "timestamp": 2
+            },
+            {
+              "kind": "bot",
+              "text": "Bye",
+              "timestamp": 2
+            }
+          ],
+          "layout": "indexed",
+          "reference_role": "affected",
+          "sender_id": "target-T08",
+          "task_id": "T08"
+        }
+      ]
+    }
+  ],
+  "native_primary_observations": 138,
+  "no_reference_roles_or_truth_to_selector": true,
+  "notes": [
+    "Task counts vary9/6/8; public paths include actual direct component and memory-store controls.",
+    "Source token footprints come only from actual productioncalls; reference_role is evaluator-only metadata.",
+    "No learned inference, semantic quality or complete application deployment claim.",
+    "Sameactualpatch-functionchangedtokens apply bothfault introduction andrepair directions."
+  ],
+  "passes": [
+    0,
+    1,
+    2
+  ],
+  "schema_version": "native-independent-case-task-catalog-1",
+  "source_informed_development_scope": true,
+  "states": [
+    "fixed",
+    "buggy"
+  ],
+  "task_order": {
+    "HAYSTACK_AGENT_OPTIONAL_PROMPT": {
+      "algorithm": "Sort authored candidate IDs once by SHA256(JSON([seed,case_id,old_id], separators=(comma,colon))); assign opaque ascending T01..; no reference role or outcomes in permutation.",
+      "seed": 20261201
+    },
+    "HAYSTACK_JOINED_DEFAULT": {
+      "algorithm": "Sort authored candidate IDs once by SHA256(JSON([seed,case_id,old_id], separators=(comma,colon))); assign opaque ascending T01..; no reference role or outcomes in permutation.",
+      "seed": 20261201
+    },
+    "RASA_SQL_TRACKER_EVENT_ORDER": {
+      "algorithm": "Sort authored candidate IDs once by SHA256(JSON([seed,case_id,old_id], separators=(comma,colon))); assign opaque ascending T01..; no reference role or outcomes in permutation.",
+      "seed": 20261201
+    }
+  }
+}

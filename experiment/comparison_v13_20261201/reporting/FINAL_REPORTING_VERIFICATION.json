@@ -1,0 +1,131 @@
+{
+  "actual_fresh_native_calls_recorded": 1056,
+  "builder_sha256": "e8cbda6746df7b3d51e35052b980c31455f37a1d45a179f19f0ac3c0f023d668",
+  "compiler": "Existing Tectonic --only-cached; T1 standalone wrappers; no optional TikZ libraries",
+  "figure_directory": "experiment\\comparison_v13_20261201\\figures",
+  "files": {
+    "figures\\COMPILED_RENDER_MANIFEST.json": {
+      "bytes": 2143,
+      "sha256": "1727d90d9269f5762f4d42f2758572469ab11cb21b901421886f9f9791f446b0"
+    },
+    "figures\\FIGURE_MANIFEST.json": {
+      "bytes": 10242,
+      "sha256": "eae8864f613ebabc02c09823e5e18369eab1a48572265f59a2c8b40c59e272aa"
+    },
+    "figures\\FIGURE_VERIFICATION.json": {
+      "bytes": 2597,
+      "sha256": "4a25164a56c7c11361548073049c6338a954a85994ba6567b2b35efcc842e4ee"
+    },
+    "figures\\current_feedback_alarm_delta.png": {
+      "bytes": 108896,
+      "sha256": "f6aacbe126b507dd65332de470a3951a17029801619d03f096ee732ad17d66ae"
+    },
+    "figures\\current_feedback_detection_delta.png": {
+      "bytes": 107904,
+      "sha256": "d61cc42b16619d4ac888c78e3d32d29d5cad49dbb349e0559150327514e972d2"
+    },
+    "figures\\duration_censored_operations.png": {
+      "bytes": 95959,
+      "sha256": "eb848c47aa9510f1b457b72f0ddd644b976c6b59b2bbc538fe5e482bdec2b1f4"
+    },
+    "figures\\duration_scope_sensitivity-compiled.png": {
+      "bytes": 193722,
+      "sha256": "10f72dcb3976ac1ad2ef35ca63c952a204af811648d015885dd75424fbfc742f"
+    },
+    "figures\\duration_scope_sensitivity-standalone.log": {
+      "bytes": 10768,
+      "sha256": "f0d430f0c6cc51afbd6969a2ee5857f4080ba1a5e9f503cb28bb05bce88b95f3"
+    },
+    "figures\\duration_scope_sensitivity-standalone.pdf": {
+      "bytes": 12922,
+      "sha256": "2ae6a366ab5e65924cf5d752856e839c6c2ab58b12fa924d58b43e4d61790f88"
+    },
+    "figures\\duration_scope_sensitivity.png": {
+      "bytes": 175928,
+      "sha256": "9eb74f3f503e387e239b953d41263d6c17a08cd16778cfe22b30798c895d7a66"
+    },
+    "figures\\fresh_confirmation-compiled.png": {
+      "bytes": 177492,
+      "sha256": "ff64a45527092a51d761d5700ab8454ff1063802b95d76b47515b4f7b41756bb"
+    },
+    "figures\\fresh_confirmation-standalone.log": {
+      "bytes": 10719,
+      "sha256": "0ae85536c4c8a0e0d1d9607e5ab3fa82ae9854ecd0e9f0220671887a03745f16"
+    },
+    "figures\\fresh_confirmation-standalone.pdf": {
+      "bytes": 16596,
+      "sha256": "eee157baa005462c538078863b0c5bc0418242ec67d6283b5ed98c6795779568"
+    },
+    "figures\\fresh_confirmation.png": {
+      "bytes": 138192,
+      "sha256": "af71517d02f5ec82cbe687ef7d14b0b29f2f165ce19b809ea08c672943d9f1ad"
+    },
+    "figures\\primary_case_once_detection.png": {
+      "bytes": 145936,
+      "sha256": "5b5e9116e81f6f368c827543af96877c566de8feda3496f8db11c777f0a24471"
+    },
+    "figures\\primary_detection_by_case-compiled.png": {
+      "bytes": 128082,
+      "sha256": "0e9e805290dfb089a8de8275fef9814e443e0a9a9c6e5244665a583493d682e5"
+    },
+    "figures\\primary_detection_by_case-standalone.log": {
+      "bytes": 10763,
+      "sha256": "8f9d5d5d024b8c032e4ed79b0ef3b10dd878f4763821beb690cc19702e2139a1"
+    },
+    "figures\\primary_detection_by_case-standalone.pdf": {
+      "bytes": 18611,
+      "sha256": "b6156d2b5948dfa3b1d41f5d5dd7a50e36edab61cc3b4d380f7e9e12564df797"
+    },
+    "figures\\primary_detection_by_case.png": {
+      "bytes": 148873,
+      "sha256": "a6641a04dee0861ffcd6c855b130a07adf03da52e3612c8a747de558d4918712"
+    },
+    "figures\\primary_missed_introductions.png": {
+      "bytes": 124043,
+      "sha256": "24382962ad0762c5cce8e9e1af1d71e12735b0fe93f91aa0bcddc97e66194bf2"
+    },
+    "figures\\primary_pair_detection_by_case.png": {
+      "bytes": 165150,
+      "sha256": "2d627bfb7f91d8453c168ffe847367898b63a26f56cff24c7ac637d80bae5180"
+    },
+    "figures\\reuse_cost_tradeoffs-compiled.png": {
+      "bytes": 207011,
+      "sha256": "9a4e3870dc33f31a371c68397a4fb33e5be995ee36498c674b1ffbeed4d05fea"
+    },
+    "figures\\reuse_cost_tradeoffs-standalone.log": {
+      "bytes": 10731,
+      "sha256": "f43716f06b87246fd8ab955aac40784b3ddd5c831a2b84ed7858d6b8849c0d12"
+    },
+    "figures\\reuse_cost_tradeoffs-standalone.pdf": {
+      "bytes": 14221,
+      "sha256": "5135c71fc8a325985893c728f2843ab89239d1911a7a37cb83ffb4c13c386d95"
+    },
+    "figures\\reuse_cost_tradeoffs.png": {
+      "bytes": 184020,
+      "sha256": "5bb480247dd5993798d06f9a74ffd395e6b5b27ffb24e48a5107aa2ccf1af0b7"
+    }
+  },
+  "fresh_bank_mismatches": 0,
+  "fresh_cells": 18,
+  "fresh_export_includes_all_trajectory_cost_keys": true,
+  "frozen_engine_protocol_and_native_code_changed": false,
+  "new_native_or_model_calls_by_reporting": 0,
+  "nine_replay_pngs_byte_identical_to_previously_inspected_views": {
+    "current_feedback_alarm_delta": true,
+    "current_feedback_detection_delta": true,
+    "duration_censored_operations": true,
+    "duration_scope_sensitivity": true,
+    "primary_case_once_detection": true,
+    "primary_detection_by_case": true,
+    "primary_missed_introductions": true,
+    "primary_pair_detection_by_case": true,
+    "reuse_cost_tradeoffs": true
+  },
+  "observed": "Final fresh columns distinguish pair recognition, recurring introductions, binary case-once outcome and actual allowance use. Wrapped TikZ panel headings, wider numeric cells and separated axis captions are legible. Costs retain invocation, warm/cold and research-controller boundaries.",
+  "png_views_inspected": 10,
+  "representative_final_native_tikz_compilations_and_renders_inspected": 4,
+  "scope": "Numeric and visual saved-result reporting verification; six known new faults in three codebases, no ten-case common-protocol pooling, unseen application validation or publication-readiness conclusion.",
+  "status": "COMPLETE_FINAL_REPLAY_AND_FRESH_PRESENTATION_QA",
+  "table_consistency_report": "validation/FINAL_RELEASE_TABLE_CONSISTENCY.json",
+  "table_numeric_comparisons": 4932
+}

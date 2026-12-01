@@ -1,0 +1,13 @@
+{
+  "native_target_calls_before_supplement": 0,
+  "original_execution_freeze_sha256": "5b525e6a74c53e0c8e88f86b836adb5185303eeb0c873d5fd8c130bdca0166f1",
+  "purpose": "Explicitly bind root meter code in addition to case freeze protocol/activation bindings. Root READY_FREEZE must bind this supplement and all root code before dispatch.",
+  "recorded_at_utc": "2026-12-01T17:41:07.413694+00:00",
+  "root_authority_sha256": {
+    "CASE_ACTIVATIONS.json": "30dbddf33fb452194989f8452ae2613bc794ad49cdbe739d9b77758c97cc751f",
+    "PROTOCOL.json": "c2a4b29b0b999f96e66289cde97f8251c4b17038056f7029a6b1c70e9dad381e",
+    "meter.py": "8fcbe93739422f18c9aeb4e64589e5e611ed7f3708c35f772b778aaddadfaebf"
+  },
+  "schema_version": "v13-vanna-pretarget-authority-supplement-1",
+  "unchanged": "All native inputs, contracts, worker/factory, runtime/source bytes, state pairs, task ID permutation, counts, caps and measured cost segmentation remain unchanged."
+}

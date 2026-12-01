@@ -1,0 +1,54 @@
+{
+  "files": {
+    "duration_scope_sensitivity-compiled.png": {
+      "bytes": 193722,
+      "sha256": "10f72dcb3976ac1ad2ef35ca63c952a204af811648d015885dd75424fbfc742f"
+    },
+    "duration_scope_sensitivity-standalone.log": {
+      "bytes": 10768,
+      "sha256": "f0d430f0c6cc51afbd6969a2ee5857f4080ba1a5e9f503cb28bb05bce88b95f3"
+    },
+    "duration_scope_sensitivity-standalone.pdf": {
+      "bytes": 12922,
+      "sha256": "2ae6a366ab5e65924cf5d752856e839c6c2ab58b12fa924d58b43e4d61790f88"
+    },
+    "fresh_confirmation-compiled.png": {
+      "bytes": 177492,
+      "sha256": "ff64a45527092a51d761d5700ab8454ff1063802b95d76b47515b4f7b41756bb"
+    },
+    "fresh_confirmation-standalone.log": {
+      "bytes": 10719,
+      "sha256": "0ae85536c4c8a0e0d1d9607e5ab3fa82ae9854ecd0e9f0220671887a03745f16"
+    },
+    "fresh_confirmation-standalone.pdf": {
+      "bytes": 16596,
+      "sha256": "eee157baa005462c538078863b0c5bc0418242ec67d6283b5ed98c6795779568"
+    },
+    "primary_detection_by_case-compiled.png": {
+      "bytes": 128082,
+      "sha256": "0e9e805290dfb089a8de8275fef9814e443e0a9a9c6e5244665a583493d682e5"
+    },
+    "primary_detection_by_case-standalone.log": {
+      "bytes": 10763,
+      "sha256": "8f9d5d5d024b8c032e4ed79b0ef3b10dd878f4763821beb690cc19702e2139a1"
+    },
+    "primary_detection_by_case-standalone.pdf": {
+      "bytes": 18611,
+      "sha256": "b6156d2b5948dfa3b1d41f5d5dd7a50e36edab61cc3b4d380f7e9e12564df797"
+    },
+    "reuse_cost_tradeoffs-compiled.png": {
+      "bytes": 207011,
+      "sha256": "9a4e3870dc33f31a371c68397a4fb33e5be995ee36498c674b1ffbeed4d05fea"
+    },
+    "reuse_cost_tradeoffs-standalone.log": {
+      "bytes": 10731,
+      "sha256": "f43716f06b87246fd8ab955aac40784b3ddd5c831a2b84ed7858d6b8849c0d12"
+    },
+    "reuse_cost_tradeoffs-standalone.pdf": {
+      "bytes": 14221,
+      "sha256": "5135c71fc8a325985893c728f2843ab89239d1911a7a37cb83ffb4c13c386d95"
+    }
+  },
+  "scope": "Four existing-cache native TikZ compilations and visually inspected PDF renderings; not additional application executions.",
+  "self_excluded": true
+}

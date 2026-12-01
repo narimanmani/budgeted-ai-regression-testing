@@ -1,0 +1,38 @@
+{
+  "files": {
+    "POSTCOLLECTION_REPORTING_REVIEW.md": {
+      "bytes": 3316,
+      "sha256": "1f9b48afbf2d36a674ea7362f551333af997e391f1a041f887313ab7585c0f0f"
+    },
+    "POSTCOLLECTION_REPORTING_VERIFICATION.json": {
+      "bytes": 3899,
+      "sha256": "5174910e6f8097a216dc0a76388473df029f3c3e487aa69f8cb17672aee53b92"
+    },
+    "README.md": {
+      "bytes": 7639,
+      "sha256": "e4c754dc650e6e9f678810dc0628cea81f853b3fc275bca4a49826b49defc939"
+    },
+    "build_figures.py": {
+      "bytes": 44259,
+      "sha256": "0762df2dfbb9e716b9f6ddfe71ee4e65b3c7d09adc5f59777213870fab345051"
+    },
+    "check_numeric_contract.py": {
+      "bytes": 5358,
+      "sha256": "2332f9793b515901174b3bb1886f9daa1379a988f4e52029b72eba1f4b1a5b5b"
+    },
+    "validation/ACTUAL_ANCHOR_TABLE_CONSISTENCY.json": {
+      "bytes": 900,
+      "sha256": "20681f759cf444e6c5c897a5b87196d1bece899b52a869905b65dd3fff3525d8"
+    },
+    "validation/SYNTHETIC_NUMERIC_CHECK_VERIFIED_REPLAY_SOURCE.json": {
+      "bytes": 743,
+      "sha256": "281ab70a03cfde323871465b85c14bf841f3efa3fd32a49984d8f85988b55282"
+    },
+    "verify_export_tables.py": {
+      "bytes": 3518,
+      "sha256": "d291ebae39a2d2ee094060673b62f892099438d038498aac83f80c7d85f07207"
+    }
+  },
+  "scope": "Latest reporting source and actual replay presentation receipt; older preparation manifest retained as its historical snapshot.",
+  "self_excluded": true
+}

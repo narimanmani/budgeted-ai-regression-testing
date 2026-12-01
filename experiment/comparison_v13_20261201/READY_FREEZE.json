@@ -1,0 +1,191 @@
+{
+  "case_catalog": {
+    "HAYSTACK_AGENT_OPTIONAL_PROMPT": {
+      "case_id": "HAYSTACK_AGENT_OPTIONAL_PROMPT",
+      "changed_tokens": [
+        "code:haystack/components/agents/agent.py/Agent._register_prompt_variables"
+      ],
+      "codebase": "haystack",
+      "owner": "haystack_rasa",
+      "scope": "Independent known-fault source pair with authored mixed native task catalog, not a previously unseen end-user application.",
+      "source_pair": {
+        "buggy_parent": "75a92eca4c71601c29a28a508ab16bdd622dc0d3",
+        "fixed_commit": "fe10b7558c819c98ea90703a3b6eb3d06a6057b3",
+        "repository": "deepset-ai/haystack"
+      },
+      "task_count": 6,
+      "task_ids": [
+        "T01",
+        "T02",
+        "T03",
+        "T04",
+        "T05",
+        "T06"
+      ]
+    },
+    "HAYSTACK_JOINED_DEFAULT": {
+      "case_id": "HAYSTACK_JOINED_DEFAULT",
+      "changed_tokens": [
+        "code:haystack/core/pipeline/base.py/PipelineBase._add_missing_input_defaults"
+      ],
+      "codebase": "haystack",
+      "owner": "haystack_rasa",
+      "scope": "Independent known-fault source pair with authored mixed native task catalog, not a previously unseen end-user application.",
+      "source_pair": {
+        "buggy_parent": "fe10b7558c819c98ea90703a3b6eb3d06a6057b3",
+        "fixed_commit": "d5c96fb843fdb5234b4e159f6a3ed6648fb6ee94",
+        "repository": "deepset-ai/haystack"
+      },
+      "task_count": 9,
+      "task_ids": [
+        "T01",
+        "T02",
+        "T03",
+        "T04",
+        "T05",
+        "T06",
+        "T07",
+        "T08",
+        "T09"
+      ]
+    },
+    "RASA_SQL_TRACKER_EVENT_ORDER": {
+      "case_id": "RASA_SQL_TRACKER_EVENT_ORDER",
+      "changed_tokens": [
+        "code:rasa/core/tracker_store.py/SQLTrackerStore._event_query"
+      ],
+      "codebase": "rasa",
+      "owner": "haystack_rasa",
+      "scope": "Independent known-fault source pair with authored mixed native task catalog, not a previously unseen end-user application.",
+      "source_pair": {
+        "buggy_parent": "a0a95719fefaa2a4adb37978b84c41d1499723ac",
+        "fixed_commit": "0df5212ad0a925216357f1226142484ca5883735",
+        "repository": "RasaHQ/rasa"
+      },
+      "task_count": 8,
+      "task_ids": [
+        "T01",
+        "T02",
+        "T03",
+        "T04",
+        "T05",
+        "T06",
+        "T07",
+        "T08"
+      ]
+    },
+    "VANNA_HISTORY_OPTIONAL_FIGURE": {
+      "case_id": "VANNA_HISTORY_OPTIONAL_FIGURE",
+      "changed_tokens": [
+        "code:route/api/v0/load_question"
+      ],
+      "codebase": "vanna",
+      "owner": "vanna",
+      "scope": "Independent known-fault source pair with authored mixed native task catalog, not a previously unseen end-user application.",
+      "source_pair": {
+        "buggy_parent": "a72b842d420cf1fa061e5f97d45ea08051651ebb",
+        "fixed_commit": "eaf6b467297c3549495c46cec2fa4b1d57712919",
+        "repository": "vanna-ai/vanna"
+      },
+      "task_count": 6,
+      "task_ids": [
+        "T01",
+        "T02",
+        "T03",
+        "T04",
+        "T05",
+        "T06"
+      ]
+    },
+    "VANNA_REDRAW_CHART_INSTRUCTIONS": {
+      "case_id": "VANNA_REDRAW_CHART_INSTRUCTIONS",
+      "changed_tokens": [
+        "code:route/api/v0/generate_plotly_figure"
+      ],
+      "codebase": "vanna",
+      "owner": "vanna",
+      "scope": "Independent known-fault source pair with authored mixed native task catalog, not a previously unseen end-user application.",
+      "source_pair": {
+        "buggy_parent": "56b782bcefd2e59b19cd7ba7878b95f54884f502",
+        "fixed_commit": "4d2011300343b757129f0858492ef66b3a5a3992",
+        "repository": "vanna-ai/vanna"
+      },
+      "task_count": 8,
+      "task_ids": [
+        "T01",
+        "T02",
+        "T03",
+        "T04",
+        "T05",
+        "T06",
+        "T07",
+        "T08"
+      ]
+    },
+    "VANNA_TEXT_MEMORY_DISCRIMINATION": {
+      "case_id": "VANNA_TEXT_MEMORY_DISCRIMINATION",
+      "changed_tokens": [
+        "code:src/vanna/integrations/chromadb/agent_memory.py/ChromaAgentMemory.get_recent_memories"
+      ],
+      "codebase": "vanna",
+      "owner": "vanna",
+      "scope": "Independent known-fault source pair with authored mixed native task catalog, not a previously unseen end-user application.",
+      "source_pair": {
+        "buggy_parent": "c0d2cf454ec2d2b6b3cfcc6afdd87a3b5fb4818f",
+        "fixed_commit": "fdfbfec94d9f39193c8688db4f639f897a6cc8e6",
+        "repository": "vanna-ai/vanna"
+      },
+      "task_count": 7,
+      "task_ids": [
+        "T01",
+        "T02",
+        "T03",
+        "T04",
+        "T05",
+        "T06",
+        "T07"
+      ]
+    }
+  },
+  "clock_amendment_sha256": "603bcef3a369451914caad2f155f0ea934f0ea61d03ad98048134fc2441cf751",
+  "common_protocol_sha256": "c2a4b29b0b999f96e66289cde97f8251c4b17038056f7029a6b1c70e9dad381e",
+  "effective_protocol_sha256": "ea6796977700325b2854ef7f5f0090c70caccc304dd9430381d243ba7c490548",
+  "execution_binding_sha256": {
+    "EFFECTIVE_PROTOCOL.json": "ea6796977700325b2854ef7f5f0090c70caccc304dd9430381d243ba7c490548",
+    "PROTOCOL_AMENDMENT_01_PROCESSING_CLOCK.json": "603bcef3a369451914caad2f155f0ea934f0ea61d03ad98048134fc2441cf751",
+    "haystack_rasa/EXECUTION_FREEZE.json": "bd9857121594503683075613b5a9b01927734a9fcbdb12325761542e4e31ed4c",
+    "vanna/AUTHORITY_SUPPLEMENT.json": "0d61788a28ad690dc04d1de8eef36cf257763845d88e3e688196ac68b311ab1c",
+    "vanna/EXECUTION_FREEZE.json": "5b525e6a74c53e0c8e88f86b836adb5185303eeb0c873d5fd8c130bdca0166f1"
+  },
+  "frozen_at_utc": "2026-12-01T17:55:25.669429+00:00",
+  "native_reservations_before_freeze": 0,
+  "old_evidence_preservation": "analysis/comparison_v13/PRESERVATION_BEFORE_COLLECTION.json",
+  "physical_native_cap": 1500,
+  "planned_live_confirmation_cells": 18,
+  "planned_primary_native_records": 264,
+  "planned_replay_trajectories": 46656,
+  "preflight": "Separate read-only assistant-agent preflight found no blocker after cache identity fix; no external human replication claimed.",
+  "root_code_sha256": {
+    "CASE_ACTIVATIONS.json": "30dbddf33fb452194989f8452ae2613bc794ad49cdbe739d9b77758c97cc751f",
+    "MEASUREMENT_SCOPE.json": "b6c5290e1cf5c447a15cb01ff468ef22fc6c90f55ac64dc91293080ae30ff474",
+    "VISUAL_ANALYSIS_PLAN.json": "587d051e6bb3e9e59599087c3f0b92c41724ee8fba8512bd246fdc5f5f468a2d",
+    "collect_bank.py": "1b01e79bcdd50030b1367c964b573a397a7e2e9e22287b3bae8455e8f2cdb8a3",
+    "engine/ENGINE_FILE_MANIFEST.json": "a00febafe6f2c45e29eb327de574421eacc8c91515e4adf2e61a5fba75bc4de1",
+    "engine/ENGINE_VERIFICATION.json": "e97d618ea92a9764ba471754d2aa366a729af037f09488c5e1293e5cded15bae",
+    "engine/README.md": "8ee17633ff88028e9d7acdc30da6b20b048ad10ba554c166521850f2dc3cc3df",
+    "engine/SCHEMA.md": "2d45f839aabe4e1253de4e322eb7c71ffb8a873ca8ab0c8aeb29b76c667dcee6",
+    "engine/analyze.py": "ea2383ea0f30ec183fe6eda14a7c3dc1c64a17dcea47445a9e5d5b34e552b5cb",
+    "engine/original_cg1.py": "f14903ce1c0c3f73979eca11bd531df4303ee1fdb4d996baebcc58be89dc0989",
+    "engine/replay.py": "ae7167e6185d9d1b6e27af527d61fd0d5abee290a332cdd44bacd2bf05c8db45",
+    "engine/test_replay.py": "9cc82036eb43c70873e4317d898a6c3c68d510202e3e653bf47cab10692d0283",
+    "engine/verify_saved.py": "787cfd99ef2fe3a8ea7285895ab8e5355ba8344e20583b559d242b796292e696",
+    "fresh_confirmation.py": "e19bbe562cb1c95100a55c84be6c8da9f0710706e06dccb77c41443f1e0e7bfb",
+    "merge_bank.py": "842442b3261dda2153a7aca085ab39b67a14e8ed44b0ffd31c348fd4c86e8c41",
+    "meter.py": "8fcbe93739422f18c9aeb4e64589e5e611ed7f3708c35f772b778aaddadfaebf",
+    "native.py": "cbc8b52e24e6630769ec70235cdfc4ea927ea007ad222f181bf3eee4b27fd213",
+    "vanna/CASE_EXPORT.json": "2b2000b7fd5508d0bbf2d57386c8ff24bda38ee36d06ba66a5a6f033b8856111",
+    "vanna/normalize.py": "2233c2eb87e9d430570340b9661f67cad680861d397b5dfa16ca30389778926f"
+  },
+  "schema": "root-v13-ready-freeze-1",
+  "status": "READY_FROZEN_NATIVE_AND_RECORDED_COMPARISON"
+}

@@ -5,9 +5,10 @@ upstream source files. These materials have different provenance and license
 terms. This repository does **not** place the complete collection under one
 umbrella license or replace any upstream terms.
 
-The complete evidence ZIPs retain the original notice bytes. The paths below
-are relative to the root of each extracted evidence archive and, where copied
-into the browsable repository, retain the same relative path.
+Retained license and notice texts keep their original bytes. The paths below
+are relative to the repository root and to the original v8/v9 evidence roots
+where applicable. The additional six-fault distribution and its separate notice
+addendum are described below.
 
 | Component | Retained terms and notices | Location |
 |---|---|---|
@@ -30,14 +31,55 @@ historical methods, patches and overlays are identified by the study's case and
 freeze records. Refer to those records when distinguishing upstream source from
 the controlled study interventions.
 
+## Additional six-fault source distribution (v1.2.0)
+
+The new snapshots are under `experiment/comparison_v13_20261201/`. Their
+original license files remain beside each production revision:
+
+| Component | Retained texts | Locations below the six-fault directory |
+|---|---|---|
+| Vanna | MIT License; copyright (c) 2024 Vanna.AI | `vanna/sources/{memory,history,redraw}/{buggy,fixed}/LICENSE` |
+| Haystack | Apache License 2.0 | `haystack_rasa/source/haystack/` (each revision's `LICENSE`) |
+| Rasa | Apache License 2.0 and original `NOTICE` | `haystack_rasa/source/rasa/` (each revision's `LICENSE.txt` and `NOTICE`) |
+
+The two Rasa `NOTICE` files were absent from the frozen production copy. The
+browsable distribution adds their exact upstream bytes from the preserved
+qualification source. Both match the `NOTICE` SHA-256 already recorded in the
+frozen `RASA_SOURCE_MANIFEST.json`:
+`ec7941a0c1c963d08bd8695849f4d0f8f66c5662e65646263223e54e386e0aa0`.
+These are documented distribution additions; the scientific archive, source
+implementations and results remain unchanged.
+
+When redistributing the complete scientific ZIP, also retain
+[`TOSEM_Six_Fault_Third_Party_Notices_2026-12-01.zip`](https://github.com/narimanmani/budgeted-ai-regression-testing/releases/download/v1.2.0/TOSEM_Six_Fault_Third_Party_Notices_2026-12-01.zip).
+This companion asset contains those Rasa notices, the exact source license
+texts and provenance, and the original license/notice texts and `METADATA` for
+the four supplemental dependency closures supplied in the scientific archive:
+pluggy 1.3.0, portalocker 2.7.0, structlog 23.1.0 and structlog-sentry 2.0.2.
+All four frozen closures already retain their license texts; structlog also
+retains its `NOTICE`. The addendum's `NOTICE_PROVENANCE.json` binds every copy
+to its source path and SHA-256. No generated summary replaces those legal texts.
+
+Companion asset: 314,639 bytes; SHA-256
+`267e11cf1f3015f18e100ae4ae529609e45e6e71e117741f1249ceb36216c271`.
+The [public copy manifest](experiment/comparison_v13_20261201/PUBLIC_VIEW_MANIFEST.json)
+distinguishes exact scientific copies, omissions and notice additions. The
+complete scientific ZIP retains its original SHA-256
+`ce44a82560752e93a2ede5fdcdc4ddf78f924378291b500123969a1f94f510f1`.
+
+## Distribution scope
+
 The original study authors' code, data and documentation retain any explicit
 file-level terms already present. This notice does not grant a new license for
 materials that lack one. Third-party permissions must not be inferred from the
 GitHub repository being publicly viewable.
 
-Model weights, runtime executables, Docker images, installed environments and
-private working databases are not supplied by the evidence archives. Obtaining
-or running those dependencies can involve additional upstream terms. The
+Model weights, runtime executables, Docker images and complete installed
+environments are not supplied. The original v8/v9 archives omit private working
+databases. The six-fault archive includes declared fixture database evidence
+and four supplemental dependency closures; its public Git view omits those
+database and dependency closure bytes. Obtaining or running other dependencies
+can involve additional upstream terms. The
 environment documentation and manifests record their versions and hashes; a
 recorded hash is not a redistribution of the asset itself.
 

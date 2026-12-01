@@ -1,0 +1,18 @@
+{
+  "checked_at_utc": "2026-12-01T18:32:21.133121+00:00",
+  "csv_rows_semantically_reconstructed": 45468,
+  "csv_tables_reconstructed": 12,
+  "frozen_engine_files_changed": false,
+  "gzip_trajectories_read": false,
+  "input_sha256": {
+    "experiment/comparison_v13_20261201/MEASUREMENT_SCOPE.json": "b6c5290e1cf5c447a15cb01ff468ef22fc6c90f55ac64dc91293080ae30ff474",
+    "experiment/comparison_v13_20261201/NATIVE_BANK.json": "d0b73f1c87b80871d76547d5f75c739dcd52a8daea32aa7bfad154e41123df63",
+    "experiment/comparison_v13_20261201/replay_results/TRAJECTORY_METRICS.csv": "db4d47cceaa9ddcc6adca253973e18cfa65b9f52085ba844a05e7de98fa68cdf",
+    "experiment/comparison_v13_20261201/replay_results/analysis/CURRENT_FEEDBACK_INTERACTION_CONTRASTS.csv": "c80a9dedc1da158857cfe71ea083e80ee4b45409a2334055c856e4a2e1608032",
+    "experiment/comparison_v13_20261201/replay_results/analysis/FIXED_ARM_INTERACTION_CONTRASTS.csv": "35ad416fb007d57f265168cadafe4fd8e08526cfc6c17e5d9d57459a59457e37"
+  },
+  "native_app_or_model_calls": 0,
+  "scope": "Complete descriptive CSV summaries and allthree outcomelevels; no new ranker, simulation, native execution or favorable-frame selection.",
+  "source_script_sha256": "bd210a1146851dc0f9af02758ac8c302b20713fcd5438b90139928b73df6302c",
+  "status": "PASS_READ_ONLY_INTERPRETATION_RECONSTRUCTION"
+}

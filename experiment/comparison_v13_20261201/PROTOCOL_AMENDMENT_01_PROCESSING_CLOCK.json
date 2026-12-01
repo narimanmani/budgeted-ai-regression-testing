@@ -1,0 +1,24 @@
+{
+  "at_utc": "2026-12-01T17:42:29.597807+00:00",
+  "changes": {
+    "cost_boundary": {
+      "coordination_seconds": "High-resolution exclusive elapsed time in bounded profile-estimation, impact/decision, cache, mask and feedback processing segments; no native callback inside these segments. This is elapsed time, not CPU time.",
+      "research_overheads": "Full closure hashing, scientific reference labeling and raw provenance serialization remain separately reported research costs."
+    },
+    "costs": {
+      "charge_measured_coordination_cpu": false,
+      "charge_measured_coordination_elapsed": true,
+      "coordination_clock": "time.perf_counter_ns",
+      "coordination_unit": "exclusive_elapsed_seconds"
+    },
+    "replay": {
+      "coordination_charge_reconstruction": "Store immutable measured processing elapsed charges with trajectory/episode/operation/input identities; saved reconstruction reuses sealed charges. Fresh timing on another run is not assumed bit-identical."
+    }
+  },
+  "commitment": "Root READY_FREEZE binds this supplement, effective protocol and final engine before any native dispatch.",
+  "common_protocol_sha256": "c2a4b29b0b999f96e66289cde97f8251c4b17038056f7029a6b1c70e9dad381e",
+  "native_target_reservations_before_amendment": 0,
+  "reason": "Source-free preparation checks found Windows process_time_ns produces zero segments and coarse15.625ms quanta for tiny coordination costs. Use high-resolution elapsed time before any real bank result.",
+  "schema": "prospective-processing-clock-amendment-1",
+  "unchanged": "Source pairs, all44tasks, samplecounts,9methods,3frames,4checkerchannels, budgets, profile/rawreuse definitions, liveconfirmationdesign and physical1500/300caps remain unchanged. Commonprotocol andownerfreezes remain byte-identical."
+}

@@ -1,0 +1,23 @@
+{
+  "asset_manifest_files": 36949,
+  "bound_files": {
+    "FINAL_ASSET_MANIFEST.json": "fa5ea55510cb7e0bf5b3c30c70ff67e2a67e92d44e7e4d3ed78aed51480cb547",
+    "SOURCE_PROVENANCE.json": "6a6c26838f95b5b6d7c3dd079a548080ce784f70dc9a9c2661b6afc78841a83c",
+    "SUITES.json": "b6d21021287ea37bbac4910eeed46cfc8ecb36e5202b93048a023be774a3ba49",
+    "TASK_ID_ASSIGNMENT.json": "cce154b1aa659ca75e5f757b0b12c6dd34916682e9279ceed00c09ad9b09b44a",
+    "commands.py": "dc8e843cb049553a2d11666e9071ef10171161fc00b4a87e09bd85c4a26e40d7",
+    "contracts.py": "4945331c09cd4d4054f87b388d98e3b1733c3ad59818727d25c3e0ed7cca8618",
+    "prepare_freeze.py": "469ddf14a6e233fba693d0e794e67a143535c08a0e5b6f6ade94aa1cf10d2100",
+    "worker.py": "a86589741169f126c2cf3020e3299b0e6687213735940b840128d02ebc7d3d11"
+  },
+  "dispatch_requires_root_ready_freeze": true,
+  "frozen_at_utc": "2026-12-01T17:40:25.907448+00:00",
+  "native_target_calls_before_freeze": 0,
+  "planned_bank_requests": 126,
+  "root_authority_sha256": {
+    "CASE_ACTIVATIONS.json": "30dbddf33fb452194989f8452ae2613bc794ad49cdbe739d9b77758c97cc751f",
+    "PROTOCOL.json": "c2a4b29b0b999f96e66289cde97f8251c4b17038056f7029a6b1c70e9dad381e"
+  },
+  "runtime_scope": "New source-only Windows CPython3.12.10 runtime copies with copied bytecode excluded. Initial prep copies are unused. Host standard library/base interpreter and OS remain declared external runtime dependencies.",
+  "schema_version": "v13-vanna-native-execution-freeze-1"
+}

@@ -1,0 +1,71 @@
+{
+  "at_utc": "2026-12-01T17:23:04.338416+00:00",
+  "new_downloaded_dependency_bytes": 0,
+  "old_environments_modified": false,
+  "read_only_copy_actions": [
+    {
+      "action": "read_only_copy_tree",
+      "bytes": 132295348,
+      "destination": "env",
+      "files": 10106,
+      "label": "New isolated Haystack environment copied from pinned qualified package closure; old environment untouched",
+      "seconds": 12.528651899890974,
+      "source": "experiment/qualification_v12_20261201/haystack/env"
+    },
+    {
+      "action": "read_only_copy_tree",
+      "bytes": 2712502,
+      "destination": "source/haystack/75a92eca4c71601c29a28a508ab16bdd622dc0d3/haystack",
+      "files": 304,
+      "label": "Complete unchanged Haystack production package 75a92eca4c71601c29a28a508ab16bdd622dc0d3",
+      "seconds": 0.3997462000697851,
+      "source": "experiment/qualification_v12_20261201/haystack/source/75a92eca4c71601c29a28a508ab16bdd622dc0d3/haystack"
+    },
+    {
+      "action": "read_only_copy_tree",
+      "bytes": 2712713,
+      "destination": "source/haystack/fe10b7558c819c98ea90703a3b6eb3d06a6057b3/haystack",
+      "files": 304,
+      "label": "Complete unchanged Haystack production package fe10b7558c819c98ea90703a3b6eb3d06a6057b3",
+      "seconds": 0.32925820001401007,
+      "source": "experiment/qualification_v12_20261201/haystack/source/fe10b7558c819c98ea90703a3b6eb3d06a6057b3/haystack"
+    },
+    {
+      "action": "read_only_copy_tree",
+      "bytes": 2712859,
+      "destination": "source/haystack/d5c96fb843fdb5234b4e159f6a3ed6648fb6ee94/haystack",
+      "files": 304,
+      "label": "Complete unchanged Haystack production package d5c96fb843fdb5234b4e159f6a3ed6648fb6ee94",
+      "seconds": 0.3656714999815449,
+      "source": "experiment/qualification_v12_20261201/haystack/source/d5c96fb843fdb5234b4e159f6a3ed6648fb6ee94/haystack"
+    },
+    {
+      "action": "read_only_copy_tree",
+      "bytes": 567199,
+      "destination": "rasa_deps",
+      "files": 107,
+      "label": "Case-owned Linux dependency additions copied read-only",
+      "seconds": 0.10421210003551096,
+      "source": "experiment/qualification_v11_20261201/rasa_sql_tracker/deps"
+    },
+    {
+      "action": "read_only_copy_tree",
+      "bytes": 3011478,
+      "destination": "source/rasa/a0a95719fefaa2a4adb37978b84c41d1499723ac/rasa",
+      "files": 311,
+      "label": "Complete unchanged Rasa production package a0a95719fefaa2a4adb37978b84c41d1499723ac",
+      "seconds": 0.4044628000119701,
+      "source": "experiment/qualification_v11_20261201/rasa_sql_tracker/source/buggy/rasa-a0a95719fefaa2a4adb37978b84c41d1499723ac/rasa"
+    },
+    {
+      "action": "read_only_copy_tree",
+      "bytes": 3011933,
+      "destination": "source/rasa/0df5212ad0a925216357f1226142484ca5883735/rasa",
+      "files": 311,
+      "label": "Complete unchanged Rasa production package 0df5212ad0a925216357f1226142484ca5883735",
+      "seconds": 0.302915700012818,
+      "source": "experiment/qualification_v11_20261201/rasa_sql_tracker/source/fixed/rasa-0df5212ad0a925216357f1226142484ca5883735/rasa"
+    }
+  ],
+  "source_or_target_model_calls": 0
+}

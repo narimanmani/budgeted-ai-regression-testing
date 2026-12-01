@@ -1,0 +1,277 @@
+% All six faults, with equal case weights after averaging three recorded-pass worlds. Warm/cold are recorded-cost deadline models, not observed online application deadlines. Cold adds measured production imports/bootstrap; OS/container lifecycle is reported separately.
+\begin{tikzpicture}[x=.65cm,y=.6cm,font=\scriptsize]
+\node[anchor=west,font=\small] at (-3,2) {Budget-censored operations per trajectory};
+\begin{scope}[shift={(0.0,0)}]
+\node[font=\scriptsize] at (4.5,.8) {Pre-imported native-test model};
+\definecolor{v0r0c0}{RGB}{32,83,130}
+\filldraw[fill=v0r0c0,draw=white,line width=.2pt] (0,0) rectangle (1,-1);
+\node[text=white,font=\tiny,inner sep=0pt] at (0.5,-0.5) {1.00};
+\definecolor{v0r0c1}{RGB}{32,83,130}
+\filldraw[fill=v0r0c1,draw=white,line width=.2pt] (1,0) rectangle (2,-1);
+\node[text=white,font=\tiny,inner sep=0pt] at (1.5,-0.5) {1.00};
+\definecolor{v0r0c2}{RGB}{32,83,130}
+\filldraw[fill=v0r0c2,draw=white,line width=.2pt] (2,0) rectangle (3,-1);
+\node[text=white,font=\tiny,inner sep=0pt] at (2.5,-0.5) {1.00};
+\definecolor{v0r0c3}{RGB}{32,83,130}
+\filldraw[fill=v0r0c3,draw=white,line width=.2pt] (3,0) rectangle (4,-1);
+\node[text=white,font=\tiny,inner sep=0pt] at (3.5,-0.5) {1.00};
+\definecolor{v0r0c4}{RGB}{32,83,130}
+\filldraw[fill=v0r0c4,draw=white,line width=.2pt] (4,0) rectangle (5,-1);
+\node[text=white,font=\tiny,inner sep=0pt] at (4.5,-0.5) {1.00};
+\definecolor{v0r0c5}{RGB}{32,83,130}
+\filldraw[fill=v0r0c5,draw=white,line width=.2pt] (5,0) rectangle (6,-1);
+\node[text=white,font=\tiny,inner sep=0pt] at (5.5,-0.5) {1.00};
+\definecolor{v0r0c6}{RGB}{32,83,130}
+\filldraw[fill=v0r0c6,draw=white,line width=.2pt] (6,0) rectangle (7,-1);
+\node[text=white,font=\tiny,inner sep=0pt] at (6.5,-0.5) {1.00};
+\definecolor{v0r0c7}{RGB}{32,83,130}
+\filldraw[fill=v0r0c7,draw=white,line width=.2pt] (7,0) rectangle (8,-1);
+\node[text=white,font=\tiny,inner sep=0pt] at (7.5,-0.5) {1.00};
+\definecolor{v0r0c8}{RGB}{32,83,130}
+\filldraw[fill=v0r0c8,draw=white,line width=.2pt] (8,0) rectangle (9,-1);
+\node[text=white,font=\tiny,inner sep=0pt] at (8.5,-0.5) {1.00};
+\node[anchor=east] at (-.15,-0.5) {0.5 of full suite};
+\definecolor{v0r1c0}{RGB}{32,83,130}
+\filldraw[fill=v0r1c0,draw=white,line width=.2pt] (0,-1) rectangle (1,-2);
+\node[text=white,font=\tiny,inner sep=0pt] at (0.5,-1.5) {1.00};
+\definecolor{v0r1c1}{RGB}{32,83,130}
+\filldraw[fill=v0r1c1,draw=white,line width=.2pt] (1,-1) rectangle (2,-2);
+\node[text=white,font=\tiny,inner sep=0pt] at (1.5,-1.5) {1.00};
+\definecolor{v0r1c2}{RGB}{175,195,213}
+\filldraw[fill=v0r1c2,draw=white,line width=.2pt] (2,-1) rectangle (3,-2);
+\node[text=black,font=\tiny,inner sep=0pt] at (2.5,-1.5) {0.33};
+\definecolor{v0r1c3}{RGB}{32,83,130}
+\filldraw[fill=v0r1c3,draw=white,line width=.2pt] (3,-1) rectangle (4,-2);
+\node[text=white,font=\tiny,inner sep=0pt] at (3.5,-1.5) {1.00};
+\definecolor{v0r1c4}{RGB}{175,195,213}
+\filldraw[fill=v0r1c4,draw=white,line width=.2pt] (4,-1) rectangle (5,-2);
+\node[text=black,font=\tiny,inner sep=0pt] at (4.5,-1.5) {0.33};
+\definecolor{v0r1c5}{RGB}{175,195,213}
+\filldraw[fill=v0r1c5,draw=white,line width=.2pt] (5,-1) rectangle (6,-2);
+\node[text=black,font=\tiny,inner sep=0pt] at (5.5,-1.5) {0.33};
+\definecolor{v0r1c6}{RGB}{32,83,130}
+\filldraw[fill=v0r1c6,draw=white,line width=.2pt] (6,-1) rectangle (7,-2);
+\node[text=white,font=\tiny,inner sep=0pt] at (6.5,-1.5) {1.00};
+\definecolor{v0r1c7}{RGB}{32,83,130}
+\filldraw[fill=v0r1c7,draw=white,line width=.2pt] (7,-1) rectangle (8,-2);
+\node[text=white,font=\tiny,inner sep=0pt] at (7.5,-1.5) {1.00};
+\definecolor{v0r1c8}{RGB}{32,83,130}
+\filldraw[fill=v0r1c8,draw=white,line width=.2pt] (8,-1) rectangle (9,-2);
+\node[text=white,font=\tiny,inner sep=0pt] at (8.5,-1.5) {1.00};
+\node[anchor=east] at (-.15,-1.5) {1.0 of full suite};
+\definecolor{v0r2c0}{RGB}{247,251,255}
+\filldraw[fill=v0r2c0,draw=white,line width=.2pt] (0,-2) rectangle (1,-3);
+\node[text=black,font=\tiny,inner sep=0pt] at (0.5,-2.5) {0.00};
+\definecolor{v0r2c1}{RGB}{247,251,255}
+\filldraw[fill=v0r2c1,draw=white,line width=.2pt] (1,-2) rectangle (2,-3);
+\node[text=black,font=\tiny,inner sep=0pt] at (1.5,-2.5) {0.00};
+\definecolor{v0r2c2}{RGB}{247,251,255}
+\filldraw[fill=v0r2c2,draw=white,line width=.2pt] (2,-2) rectangle (3,-3);
+\node[text=black,font=\tiny,inner sep=0pt] at (2.5,-2.5) {0.00};
+\definecolor{v0r2c3}{RGB}{247,251,255}
+\filldraw[fill=v0r2c3,draw=white,line width=.2pt] (3,-2) rectangle (4,-3);
+\node[text=black,font=\tiny,inner sep=0pt] at (3.5,-2.5) {0.00};
+\definecolor{v0r2c4}{RGB}{247,251,255}
+\filldraw[fill=v0r2c4,draw=white,line width=.2pt] (4,-2) rectangle (5,-3);
+\node[text=black,font=\tiny,inner sep=0pt] at (4.5,-2.5) {0.00};
+\definecolor{v0r2c5}{RGB}{247,251,255}
+\filldraw[fill=v0r2c5,draw=white,line width=.2pt] (5,-2) rectangle (6,-3);
+\node[text=black,font=\tiny,inner sep=0pt] at (5.5,-2.5) {0.00};
+\definecolor{v0r2c6}{RGB}{247,251,255}
+\filldraw[fill=v0r2c6,draw=white,line width=.2pt] (6,-2) rectangle (7,-3);
+\node[text=black,font=\tiny,inner sep=0pt] at (6.5,-2.5) {0.00};
+\definecolor{v0r2c7}{RGB}{247,251,255}
+\filldraw[fill=v0r2c7,draw=white,line width=.2pt] (7,-2) rectangle (8,-3);
+\node[text=black,font=\tiny,inner sep=0pt] at (7.5,-2.5) {0.00};
+\definecolor{v0r2c8}{RGB}{247,251,255}
+\filldraw[fill=v0r2c8,draw=white,line width=.2pt] (8,-2) rectangle (9,-3);
+\node[text=black,font=\tiny,inner sep=0pt] at (8.5,-2.5) {0.00};
+\node[anchor=east] at (-.15,-2.5) {1.5 of full suite};
+\node[rotate=45,anchor=north east] at (0.5,-3.2) {Rand};
+\node[rotate=45,anchor=north east] at (1.5,-3.2) {Cost};
+\node[rotate=45,anchor=north east] at (2.5,-3.2) {Impact};
+\node[rotate=45,anchor=north east] at (3.5,-3.2) {H-paid};
+\node[rotate=45,anchor=north east] at (4.5,-3.2) {I+H};
+\node[rotate=45,anchor=north east] at (5.5,-3.2) {CG1};
+\node[rotate=45,anchor=north east] at (6.5,-3.2) {Retest};
+\node[rotate=45,anchor=north east] at (7.5,-3.2) {H-free};
+\node[rotate=45,anchor=north east] at (8.5,-3.2) {Recent};
+\end{scope}
+\begin{scope}[shift={(10.4,0)}]
+\node[font=\scriptsize] at (4.5,.8) {Import-sensitive model};
+\definecolor{v1r0c0}{RGB}{32,83,130}
+\filldraw[fill=v1r0c0,draw=white,line width=.2pt] (0,0) rectangle (1,-1);
+\node[text=white,font=\tiny,inner sep=0pt] at (0.5,-0.5) {1.00};
+\definecolor{v1r0c1}{RGB}{32,83,130}
+\filldraw[fill=v1r0c1,draw=white,line width=.2pt] (1,0) rectangle (2,-1);
+\node[text=white,font=\tiny,inner sep=0pt] at (1.5,-0.5) {1.00};
+\definecolor{v1r0c2}{RGB}{32,83,130}
+\filldraw[fill=v1r0c2,draw=white,line width=.2pt] (2,0) rectangle (3,-1);
+\node[text=white,font=\tiny,inner sep=0pt] at (2.5,-0.5) {1.00};
+\definecolor{v1r0c3}{RGB}{32,83,130}
+\filldraw[fill=v1r0c3,draw=white,line width=.2pt] (3,0) rectangle (4,-1);
+\node[text=white,font=\tiny,inner sep=0pt] at (3.5,-0.5) {1.00};
+\definecolor{v1r0c4}{RGB}{32,83,130}
+\filldraw[fill=v1r0c4,draw=white,line width=.2pt] (4,0) rectangle (5,-1);
+\node[text=white,font=\tiny,inner sep=0pt] at (4.5,-0.5) {1.00};
+\definecolor{v1r0c5}{RGB}{32,83,130}
+\filldraw[fill=v1r0c5,draw=white,line width=.2pt] (5,0) rectangle (6,-1);
+\node[text=white,font=\tiny,inner sep=0pt] at (5.5,-0.5) {1.00};
+\definecolor{v1r0c6}{RGB}{32,83,130}
+\filldraw[fill=v1r0c6,draw=white,line width=.2pt] (6,0) rectangle (7,-1);
+\node[text=white,font=\tiny,inner sep=0pt] at (6.5,-0.5) {1.00};
+\definecolor{v1r0c7}{RGB}{32,83,130}
+\filldraw[fill=v1r0c7,draw=white,line width=.2pt] (7,0) rectangle (8,-1);
+\node[text=white,font=\tiny,inner sep=0pt] at (7.5,-0.5) {1.00};
+\definecolor{v1r0c8}{RGB}{32,83,130}
+\filldraw[fill=v1r0c8,draw=white,line width=.2pt] (8,0) rectangle (9,-1);
+\node[text=white,font=\tiny,inner sep=0pt] at (8.5,-0.5) {1.00};
+\definecolor{v1r1c0}{RGB}{32,83,130}
+\filldraw[fill=v1r1c0,draw=white,line width=.2pt] (0,-1) rectangle (1,-2);
+\node[text=white,font=\tiny,inner sep=0pt] at (0.5,-1.5) {1.00};
+\definecolor{v1r1c1}{RGB}{32,83,130}
+\filldraw[fill=v1r1c1,draw=white,line width=.2pt] (1,-1) rectangle (2,-2);
+\node[text=white,font=\tiny,inner sep=0pt] at (1.5,-1.5) {1.00};
+\definecolor{v1r1c2}{RGB}{175,195,213}
+\filldraw[fill=v1r1c2,draw=white,line width=.2pt] (2,-1) rectangle (3,-2);
+\node[text=black,font=\tiny,inner sep=0pt] at (2.5,-1.5) {0.33};
+\definecolor{v1r1c3}{RGB}{32,83,130}
+\filldraw[fill=v1r1c3,draw=white,line width=.2pt] (3,-1) rectangle (4,-2);
+\node[text=white,font=\tiny,inner sep=0pt] at (3.5,-1.5) {1.00};
+\definecolor{v1r1c4}{RGB}{175,195,213}
+\filldraw[fill=v1r1c4,draw=white,line width=.2pt] (4,-1) rectangle (5,-2);
+\node[text=black,font=\tiny,inner sep=0pt] at (4.5,-1.5) {0.33};
+\definecolor{v1r1c5}{RGB}{175,195,213}
+\filldraw[fill=v1r1c5,draw=white,line width=.2pt] (5,-1) rectangle (6,-2);
+\node[text=black,font=\tiny,inner sep=0pt] at (5.5,-1.5) {0.33};
+\definecolor{v1r1c6}{RGB}{32,83,130}
+\filldraw[fill=v1r1c6,draw=white,line width=.2pt] (6,-1) rectangle (7,-2);
+\node[text=white,font=\tiny,inner sep=0pt] at (6.5,-1.5) {1.00};
+\definecolor{v1r1c7}{RGB}{32,83,130}
+\filldraw[fill=v1r1c7,draw=white,line width=.2pt] (7,-1) rectangle (8,-2);
+\node[text=white,font=\tiny,inner sep=0pt] at (7.5,-1.5) {1.00};
+\definecolor{v1r1c8}{RGB}{32,83,130}
+\filldraw[fill=v1r1c8,draw=white,line width=.2pt] (8,-1) rectangle (9,-2);
+\node[text=white,font=\tiny,inner sep=0pt] at (8.5,-1.5) {1.00};
+\definecolor{v1r2c0}{RGB}{247,251,255}
+\filldraw[fill=v1r2c0,draw=white,line width=.2pt] (0,-2) rectangle (1,-3);
+\node[text=black,font=\tiny,inner sep=0pt] at (0.5,-2.5) {0.00};
+\definecolor{v1r2c1}{RGB}{247,251,255}
+\filldraw[fill=v1r2c1,draw=white,line width=.2pt] (1,-2) rectangle (2,-3);
+\node[text=black,font=\tiny,inner sep=0pt] at (1.5,-2.5) {0.00};
+\definecolor{v1r2c2}{RGB}{247,251,255}
+\filldraw[fill=v1r2c2,draw=white,line width=.2pt] (2,-2) rectangle (3,-3);
+\node[text=black,font=\tiny,inner sep=0pt] at (2.5,-2.5) {0.00};
+\definecolor{v1r2c3}{RGB}{247,251,255}
+\filldraw[fill=v1r2c3,draw=white,line width=.2pt] (3,-2) rectangle (4,-3);
+\node[text=black,font=\tiny,inner sep=0pt] at (3.5,-2.5) {0.00};
+\definecolor{v1r2c4}{RGB}{247,251,255}
+\filldraw[fill=v1r2c4,draw=white,line width=.2pt] (4,-2) rectangle (5,-3);
+\node[text=black,font=\tiny,inner sep=0pt] at (4.5,-2.5) {0.00};
+\definecolor{v1r2c5}{RGB}{247,251,255}
+\filldraw[fill=v1r2c5,draw=white,line width=.2pt] (5,-2) rectangle (6,-3);
+\node[text=black,font=\tiny,inner sep=0pt] at (5.5,-2.5) {0.00};
+\definecolor{v1r2c6}{RGB}{247,251,255}
+\filldraw[fill=v1r2c6,draw=white,line width=.2pt] (6,-2) rectangle (7,-3);
+\node[text=black,font=\tiny,inner sep=0pt] at (6.5,-2.5) {0.00};
+\definecolor{v1r2c7}{RGB}{247,251,255}
+\filldraw[fill=v1r2c7,draw=white,line width=.2pt] (7,-2) rectangle (8,-3);
+\node[text=black,font=\tiny,inner sep=0pt] at (7.5,-2.5) {0.00};
+\definecolor{v1r2c8}{RGB}{247,251,255}
+\filldraw[fill=v1r2c8,draw=white,line width=.2pt] (8,-2) rectangle (9,-3);
+\node[text=black,font=\tiny,inner sep=0pt] at (8.5,-2.5) {0.00};
+\node[rotate=45,anchor=north east] at (0.5,-3.2) {Rand};
+\node[rotate=45,anchor=north east] at (1.5,-3.2) {Cost};
+\node[rotate=45,anchor=north east] at (2.5,-3.2) {Impact};
+\node[rotate=45,anchor=north east] at (3.5,-3.2) {H-paid};
+\node[rotate=45,anchor=north east] at (4.5,-3.2) {I+H};
+\node[rotate=45,anchor=north east] at (5.5,-3.2) {CG1};
+\node[rotate=45,anchor=north east] at (6.5,-3.2) {Retest};
+\node[rotate=45,anchor=north east] at (7.5,-3.2) {H-free};
+\node[rotate=45,anchor=north east] at (8.5,-3.2) {Recent};
+\end{scope}
+\definecolor{legend0}{RGB}{247,251,255}
+\fill[legend0] (20.6,-3.0) rectangle (20.900000000000002,-2.915);
+\definecolor{legend1}{RGB}{241,247,252}
+\fill[legend1] (20.6,-2.925) rectangle (20.900000000000002,-2.84);
+\definecolor{legend2}{RGB}{236,242,249}
+\fill[legend2] (20.6,-2.85) rectangle (20.900000000000002,-2.765);
+\definecolor{legend3}{RGB}{230,238,245}
+\fill[legend3] (20.6,-2.775) rectangle (20.900000000000002,-2.69);
+\definecolor{legend4}{RGB}{225,234,242}
+\fill[legend4] (20.6,-2.7) rectangle (20.900000000000002,-2.615);
+\definecolor{legend5}{RGB}{219,229,239}
+\fill[legend5] (20.6,-2.625) rectangle (20.900000000000002,-2.54);
+\definecolor{legend6}{RGB}{214,225,236}
+\fill[legend6] (20.6,-2.55) rectangle (20.900000000000002,-2.465);
+\definecolor{legend7}{RGB}{208,221,233}
+\fill[legend7] (20.6,-2.475) rectangle (20.900000000000002,-2.39);
+\definecolor{legend8}{RGB}{203,217,229}
+\fill[legend8] (20.6,-2.4) rectangle (20.900000000000002,-2.315);
+\definecolor{legend9}{RGB}{197,212,226}
+\fill[legend9] (20.6,-2.325) rectangle (20.900000000000002,-2.24);
+\definecolor{legend10}{RGB}{192,208,223}
+\fill[legend10] (20.6,-2.25) rectangle (20.900000000000002,-2.165);
+\definecolor{legend11}{RGB}{186,204,220}
+\fill[legend11] (20.6,-2.175) rectangle (20.900000000000002,-2.09);
+\definecolor{legend12}{RGB}{181,199,217}
+\fill[legend12] (20.6,-2.1) rectangle (20.900000000000002,-2.015);
+\definecolor{legend13}{RGB}{175,195,213}
+\fill[legend13] (20.6,-2.025) rectangle (20.900000000000002,-1.94);
+\definecolor{legend14}{RGB}{170,191,210}
+\fill[legend14] (20.6,-1.95) rectangle (20.900000000000002,-1.865);
+\definecolor{legend15}{RGB}{164,186,207}
+\fill[legend15] (20.6,-1.875) rectangle (20.900000000000002,-1.79);
+\definecolor{legend16}{RGB}{159,182,204}
+\fill[legend16] (20.6,-1.8) rectangle (20.900000000000002,-1.715);
+\definecolor{legend17}{RGB}{153,178,201}
+\fill[legend17] (20.6,-1.725) rectangle (20.900000000000002,-1.6400000000000001);
+\definecolor{legend18}{RGB}{148,173,197}
+\fill[legend18] (20.6,-1.65) rectangle (20.900000000000002,-1.565);
+\definecolor{legend19}{RGB}{142,169,194}
+\fill[legend19] (20.6,-1.575) rectangle (20.900000000000002,-1.49);
+\definecolor{legend20}{RGB}{137,165,191}
+\fill[legend20] (20.6,-1.5) rectangle (20.900000000000002,-1.415);
+\definecolor{legend21}{RGB}{131,161,188}
+\fill[legend21] (20.6,-1.425) rectangle (20.900000000000002,-1.34);
+\definecolor{legend22}{RGB}{126,156,184}
+\fill[legend22] (20.6,-1.35) rectangle (20.900000000000002,-1.2650000000000001);
+\definecolor{legend23}{RGB}{120,152,181}
+\fill[legend23] (20.6,-1.275) rectangle (20.900000000000002,-1.19);
+\definecolor{legend24}{RGB}{115,148,178}
+\fill[legend24] (20.6,-1.2) rectangle (20.900000000000002,-1.115);
+\definecolor{legend25}{RGB}{109,143,175}
+\fill[legend25] (20.6,-1.125) rectangle (20.900000000000002,-1.04);
+\definecolor{legend26}{RGB}{104,139,172}
+\fill[legend26] (20.6,-1.05) rectangle (20.900000000000002,-0.9650000000000001);
+\definecolor{legend27}{RGB}{98,135,168}
+\fill[legend27] (20.6,-0.9750000000000001) rectangle (20.900000000000002,-0.8900000000000001);
+\definecolor{legend28}{RGB}{93,130,165}
+\fill[legend28] (20.6,-0.8999999999999999) rectangle (20.900000000000002,-0.815);
+\definecolor{legend29}{RGB}{87,126,162}
+\fill[legend29] (20.6,-0.8250000000000002) rectangle (20.900000000000002,-0.7400000000000002);
+\definecolor{legend30}{RGB}{82,122,159}
+\fill[legend30] (20.6,-0.75) rectangle (20.900000000000002,-0.665);
+\definecolor{legend31}{RGB}{76,117,156}
+\fill[legend31] (20.6,-0.6749999999999998) rectangle (20.900000000000002,-0.5899999999999999);
+\definecolor{legend32}{RGB}{71,113,152}
+\fill[legend32] (20.6,-0.6000000000000001) rectangle (20.900000000000002,-0.5150000000000001);
+\definecolor{legend33}{RGB}{65,109,149}
+\fill[legend33] (20.6,-0.5249999999999999) rectangle (20.900000000000002,-0.4399999999999999);
+\definecolor{legend34}{RGB}{60,105,146}
+\fill[legend34] (20.6,-0.4500000000000002) rectangle (20.900000000000002,-0.36500000000000016);
+\definecolor{legend35}{RGB}{54,100,143}
+\fill[legend35] (20.6,-0.375) rectangle (20.900000000000002,-0.29);
+\definecolor{legend36}{RGB}{49,96,140}
+\fill[legend36] (20.6,-0.2999999999999998) rectangle (20.900000000000002,-0.2149999999999998);
+\definecolor{legend37}{RGB}{43,92,136}
+\fill[legend37] (20.6,-0.2250000000000001) rectangle (20.900000000000002,-0.14000000000000007);
+\definecolor{legend38}{RGB}{38,87,133}
+\fill[legend38] (20.6,-0.1499999999999999) rectangle (20.900000000000002,-0.06499999999999992);
+\definecolor{legend39}{RGB}{32,83,130}
+\fill[legend39] (20.6,-0.07500000000000018) rectangle (20.900000000000002,0.00999999999999982);
+\node[anchor=west,font=\tiny] at (21.0,-3) {0.00};
+\node[anchor=west,font=\tiny] at (21.0,-1.5) {0.50};
+\node[anchor=west,font=\tiny] at (21.0,0) {1.00};
+\node[anchor=north west,text width=16cm,font=\tiny] at (-3,-5.8) {All six faults, with equal case weights after averaging three recorded-pass worlds. Warm/cold are recorded-cost deadline models, not observed online application deadlines. Cold adds measured production imports/bootstrap; OS/container lifecycle is reported separately.};
+\end{tikzpicture}

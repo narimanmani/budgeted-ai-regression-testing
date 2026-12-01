@@ -1,0 +1,124 @@
+{
+  "cases": [
+    {
+      "case_id": "VANNA_HISTORY_OPTIONAL_FIGURE",
+      "changed_tokens": [
+        "code:route/api/v0/load_question"
+      ],
+      "codebase": "vanna",
+      "common_setup_seconds": 0.0,
+      "cost_scope": "Per-native setup/entry/cleanup are charged per task; startup is separate cold sensitivity. No additional shared active-service setup allocation; package/source copy and integrity checks are research overhead.",
+      "input_contract_sha256": "b6d21021287ea37bbac4910eeed46cfc8ecb36e5202b93048a023be774a3ba49",
+      "native_boundary": "Actual in-process VannaFlaskApp/native MemoryCache/Pandas/Plotly; fixed external code fixture only",
+      "owner": "vanna",
+      "source_runtime_manifest_sha256": "fa5ea55510cb7e0bf5b3c30c70ff67e2a67e92d44e7e4d3ed78aed51480cb547",
+      "state_identity_scope": "Logical exact code/input/config/runtime fixture identity; generated UUIDs, process IDs, cache IDs and timestamps in fresh isolated stores are not bitwise database identity. This supports only declared known-input fixture reuse, not general stochastic cache safety.",
+      "states": {
+        "buggy": {
+          "changed_tokens": [
+            "code:route/api/v0/load_question"
+          ],
+          "commit": "a72b842d420cf1fa061e5f97d45ea08051651ebb",
+          "state_digest": "a2a482ded0a10ce04e3e854678271c647ca6f58f6c20b10a85009d557f953666"
+        },
+        "fixed": {
+          "changed_tokens": [
+            "code:route/api/v0/load_question"
+          ],
+          "commit": "eaf6b467297c3549495c46cec2fa4b1d57712919",
+          "state_digest": "e044dc69a627549c1ed238c07a714fa528f7ce27d91aab2609cd3485c5804d0e"
+        }
+      },
+      "task_ids": [
+        "T01",
+        "T02",
+        "T03",
+        "T04",
+        "T05",
+        "T06"
+      ]
+    },
+    {
+      "case_id": "VANNA_TEXT_MEMORY_DISCRIMINATION",
+      "changed_tokens": [
+        "code:src/vanna/integrations/chromadb/agent_memory.py/ChromaAgentMemory.get_recent_memories"
+      ],
+      "codebase": "vanna",
+      "common_setup_seconds": 0.0,
+      "cost_scope": "Per-native setup/entry/cleanup are charged per task; startup is separate cold sensitivity. No additional shared active-service setup allocation; package/source copy and integrity checks are research overhead.",
+      "input_contract_sha256": "b6d21021287ea37bbac4910eeed46cfc8ecb36e5202b93048a023be774a3ba49",
+      "native_boundary": "Actual Chroma persistent memory API with configured CPU features",
+      "owner": "vanna",
+      "source_runtime_manifest_sha256": "fa5ea55510cb7e0bf5b3c30c70ff67e2a67e92d44e7e4d3ed78aed51480cb547",
+      "state_identity_scope": "Logical exact code/input/config/runtime fixture identity; generated UUIDs, process IDs, cache IDs and timestamps in fresh isolated stores are not bitwise database identity. This supports only declared known-input fixture reuse, not general stochastic cache safety.",
+      "states": {
+        "buggy": {
+          "changed_tokens": [
+            "code:src/vanna/integrations/chromadb/agent_memory.py/ChromaAgentMemory.get_recent_memories"
+          ],
+          "commit": "c0d2cf454ec2d2b6b3cfcc6afdd87a3b5fb4818f",
+          "state_digest": "10ad9f18f2ca4f9e82d0f4cb8f300f9702e47757ae8ca9ca973452cce1c1ae5c"
+        },
+        "fixed": {
+          "changed_tokens": [
+            "code:src/vanna/integrations/chromadb/agent_memory.py/ChromaAgentMemory.get_recent_memories"
+          ],
+          "commit": "fdfbfec94d9f39193c8688db4f639f897a6cc8e6",
+          "state_digest": "d25ea43f97e6444437812467cee82cb72974f8d76064ce48e48cbdbf648fcd6a"
+        }
+      },
+      "task_ids": [
+        "T01",
+        "T02",
+        "T03",
+        "T04",
+        "T05",
+        "T06",
+        "T07"
+      ]
+    },
+    {
+      "case_id": "VANNA_REDRAW_CHART_INSTRUCTIONS",
+      "changed_tokens": [
+        "code:route/api/v0/generate_plotly_figure"
+      ],
+      "codebase": "vanna",
+      "common_setup_seconds": 0.0,
+      "cost_scope": "Per-native setup/entry/cleanup are charged per task; startup is separate cold sensitivity. No additional shared active-service setup allocation; package/source copy and integrity checks are research overhead.",
+      "input_contract_sha256": "b6d21021287ea37bbac4910eeed46cfc8ecb36e5202b93048a023be774a3ba49",
+      "native_boundary": "Actual in-process VannaFlaskApp/native MemoryCache/Pandas/Plotly; fixed external code fixture only",
+      "owner": "vanna",
+      "source_runtime_manifest_sha256": "fa5ea55510cb7e0bf5b3c30c70ff67e2a67e92d44e7e4d3ed78aed51480cb547",
+      "state_identity_scope": "Logical exact code/input/config/runtime fixture identity; generated UUIDs, process IDs, cache IDs and timestamps in fresh isolated stores are not bitwise database identity. This supports only declared known-input fixture reuse, not general stochastic cache safety.",
+      "states": {
+        "buggy": {
+          "changed_tokens": [
+            "code:route/api/v0/generate_plotly_figure"
+          ],
+          "commit": "56b782bcefd2e59b19cd7ba7878b95f54884f502",
+          "state_digest": "a204e587306784b8c48b0f3dd78a15b1a85048ba5bbd151760650ef58b8aef1f"
+        },
+        "fixed": {
+          "changed_tokens": [
+            "code:route/api/v0/generate_plotly_figure"
+          ],
+          "commit": "4d2011300343b757129f0858492ef66b3a5a3992",
+          "state_digest": "5c8423f3ef614c5eb59914996444936a8d1b0440ba22420247fc9934f85f1801"
+        }
+      },
+      "task_ids": [
+        "T01",
+        "T02",
+        "T03",
+        "T04",
+        "T05",
+        "T06",
+        "T07",
+        "T08"
+      ]
+    }
+  ],
+  "contains_reference_labels": false,
+  "native_calls": 0,
+  "schema_version": "v13-vanna-evaluator-case-export-1"
+}

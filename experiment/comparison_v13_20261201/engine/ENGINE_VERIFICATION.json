@@ -1,0 +1,22 @@
+{
+  "bounded_tests": 19,
+  "clock_preparation_note": "WindowsprocessCPUquantization identified before targetcalls; perf_counter_ns elapsed processing chosen via prospective root amendment. No native data used to choose clock.",
+  "matched_comparisons": 576,
+  "new_native_or_model_calls": 0,
+  "original_cg1_sha256": "f14903ce1c0c3f73979eca11bd531df4303ee1fdb4d996baebcc58be89dc0989",
+  "saved_reconstruction": "ALL648PASS with sealed high-resolution elapsed processing charges",
+  "source_files": {
+    "README.md": "8ee17633ff88028e9d7acdc30da6b20b048ad10ba554c166521850f2dc3cc3df",
+    "SCHEMA.md": "2d45f839aabe4e1253de4e322eb7c71ffb8a873ca8ab0c8aeb29b76c667dcee6",
+    "analyze.py": "ea2383ea0f30ec183fe6eda14a7c3dc1c64a17dcea47445a9e5d5b34e552b5cb",
+    "original_cg1.py": "f14903ce1c0c3f73979eca11bd531df4303ee1fdb4d996baebcc58be89dc0989",
+    "replay.py": "ae7167e6185d9d1b6e27af527d61fd0d5abee290a332cdd44bacd2bf05c8db45",
+    "test_replay.py": "9cc82036eb43c70873e4317d898a6c3c68d510202e3e653bf47cab10692d0283",
+    "verify_saved.py": "787cfd99ef2fe3a8ea7285895ab8e5355ba8344e20583b559d242b796292e696"
+  },
+  "status": "PRE_NATIVE_ENGINE_CHECKS_PASS",
+  "synthetic_decisions": 1296,
+  "synthetic_receipt": "analysis\\comparison_v13\\engine_synthetic_verification_final\\VERIFICATION.json",
+  "synthetic_trajectories": 648,
+  "verified_at_utc": "2026-12-01T17:44:28.182720+00:00"
+}

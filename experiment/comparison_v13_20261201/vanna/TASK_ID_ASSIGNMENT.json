@@ -1,0 +1,134 @@
+{
+  "mapping": [
+    {
+      "case_id": "VANNA_HISTORY_OPTIONAL_FIGURE",
+      "hash": "26064c47083646df8136cbd398240ef09d642f4b5259ff4759ae6ae81eb15668",
+      "original_candidate_id": "T05",
+      "task_id": "T01"
+    },
+    {
+      "case_id": "VANNA_HISTORY_OPTIONAL_FIGURE",
+      "hash": "29c5a1d0e6134cc15ae038ce2e640f716d6c74888defef771b9f68ae63eca4f8",
+      "original_candidate_id": "T02",
+      "task_id": "T02"
+    },
+    {
+      "case_id": "VANNA_HISTORY_OPTIONAL_FIGURE",
+      "hash": "6f758bb689dc5d726dc0d857aa8b4bf56aa136d05049cad458daf0748a3addbb",
+      "original_candidate_id": "T04",
+      "task_id": "T03"
+    },
+    {
+      "case_id": "VANNA_HISTORY_OPTIONAL_FIGURE",
+      "hash": "bdfcfc366f17a1efdbeb39bf583efa5dfd4d815f213f57015d0fd6743693fadf",
+      "original_candidate_id": "T03",
+      "task_id": "T04"
+    },
+    {
+      "case_id": "VANNA_HISTORY_OPTIONAL_FIGURE",
+      "hash": "e28e9db6d559a007481bc992d3108cd9fc95873aa3e383ddd7719f638b3d0742",
+      "original_candidate_id": "T01",
+      "task_id": "T05"
+    },
+    {
+      "case_id": "VANNA_HISTORY_OPTIONAL_FIGURE",
+      "hash": "e3f961588e9fad5d61a60ec000ee3a612bbdbbda0dbe3f354a73c7d503fe0f90",
+      "original_candidate_id": "T06",
+      "task_id": "T06"
+    },
+    {
+      "case_id": "VANNA_TEXT_MEMORY_DISCRIMINATION",
+      "hash": "04435efe9cf2b2127d2262d8ecdce20ed40074e70acdabf11902a1f296c102a6",
+      "original_candidate_id": "T06",
+      "task_id": "T01"
+    },
+    {
+      "case_id": "VANNA_TEXT_MEMORY_DISCRIMINATION",
+      "hash": "2aafc69536cc12121e467d66dc78b4a014a123bcf1c27d27b1c1bf403ced074e",
+      "original_candidate_id": "T03",
+      "task_id": "T02"
+    },
+    {
+      "case_id": "VANNA_TEXT_MEMORY_DISCRIMINATION",
+      "hash": "3f8c8d56fffb07db52327c8354335a46b96d8f9fc1a94e367ca9b87bc9717ba5",
+      "original_candidate_id": "T04",
+      "task_id": "T03"
+    },
+    {
+      "case_id": "VANNA_TEXT_MEMORY_DISCRIMINATION",
+      "hash": "786c8d2f859f8042ebd2e15abe04940237e4d48a4eaf37e8e15df3335364f183",
+      "original_candidate_id": "T07",
+      "task_id": "T04"
+    },
+    {
+      "case_id": "VANNA_TEXT_MEMORY_DISCRIMINATION",
+      "hash": "823aa9836116208264c6763ac4b535943f2e97ad31a095e8f2c82be748668e42",
+      "original_candidate_id": "T01",
+      "task_id": "T05"
+    },
+    {
+      "case_id": "VANNA_TEXT_MEMORY_DISCRIMINATION",
+      "hash": "d62668fd009da9abf9807396654eaa9674fa928953b4ad6c84c5ef9b22823c14",
+      "original_candidate_id": "T02",
+      "task_id": "T06"
+    },
+    {
+      "case_id": "VANNA_TEXT_MEMORY_DISCRIMINATION",
+      "hash": "fe6e82b9fb902b8cc8d483c89a4a1fd28b6a8b8f450b65ed131e29f9b6c0e002",
+      "original_candidate_id": "T05",
+      "task_id": "T07"
+    },
+    {
+      "case_id": "VANNA_REDRAW_CHART_INSTRUCTIONS",
+      "hash": "2cf2489fbc93c407ee4916fc561c76b5125173892d5b6736f6ff55d562a9be3c",
+      "original_candidate_id": "T03",
+      "task_id": "T01"
+    },
+    {
+      "case_id": "VANNA_REDRAW_CHART_INSTRUCTIONS",
+      "hash": "3a7876cc9ff809fde911f1ed28d3d8ba2ba3ca8c486875654e767a75000fe772",
+      "original_candidate_id": "T01",
+      "task_id": "T02"
+    },
+    {
+      "case_id": "VANNA_REDRAW_CHART_INSTRUCTIONS",
+      "hash": "559dbcb7485041dfc6bbc5727f637adca0a9193d3be5ffe84e409983a459ebc6",
+      "original_candidate_id": "T08",
+      "task_id": "T03"
+    },
+    {
+      "case_id": "VANNA_REDRAW_CHART_INSTRUCTIONS",
+      "hash": "695b963a38f1acdd17f42a03c83b69fe821238772816a06345f1bafaa274ebf2",
+      "original_candidate_id": "T07",
+      "task_id": "T04"
+    },
+    {
+      "case_id": "VANNA_REDRAW_CHART_INSTRUCTIONS",
+      "hash": "957ea43c502b67ee2e2f0dfb8103c3b01c6f698c838237b06e7323b5b5d5afc8",
+      "original_candidate_id": "T06",
+      "task_id": "T05"
+    },
+    {
+      "case_id": "VANNA_REDRAW_CHART_INSTRUCTIONS",
+      "hash": "c2a94774d960afc33e6e361574dcb7e626cca793ae314f596e86e1e6a27706a2",
+      "original_candidate_id": "T04",
+      "task_id": "T06"
+    },
+    {
+      "case_id": "VANNA_REDRAW_CHART_INSTRUCTIONS",
+      "hash": "df360891517290245717aff93b598fc46fb7c27268e5468d35f8b2ece6dd1862",
+      "original_candidate_id": "T02",
+      "task_id": "T07"
+    },
+    {
+      "case_id": "VANNA_REDRAW_CHART_INSTRUCTIONS",
+      "hash": "ffe7627f6f5d7ddec2404023cb615ee796592d264f793cb7671107fc38229d50",
+      "original_candidate_id": "T05",
+      "task_id": "T08"
+    }
+  ],
+  "outcome_dependent_reassignment": false,
+  "schema": "v13-pre-native-task-id-assignment-1",
+  "seed": 20261201,
+  "target_calls_before_assignment": 0
+}

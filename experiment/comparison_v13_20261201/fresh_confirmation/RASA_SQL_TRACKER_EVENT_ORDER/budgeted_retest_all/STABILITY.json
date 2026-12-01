@@ -1,0 +1,10 @@
+{
+  "case_id": "RASA_SQL_TRACKER_EVENT_ORDER",
+  "method": "budgeted_retest_all",
+  "completed_at_utc": "2026-12-01T18:30:44.938319+00:00",
+  "actual_fresh_native_task_calls": 64,
+  "all_selected_contract_outcomes_match_bank": true,
+  "matching_observations": 64,
+  "observation_count": 64,
+  "scope": "Actual selected outputs; unselected opportunities are evaluated from the sealed bank only after the trajectory."
+}

@@ -1,0 +1,39 @@
+{
+  "files": {
+    "ENGINE_VERIFICATION.json": {
+      "bytes": 1413,
+      "sha256": "e97d618ea92a9764ba471754d2aa366a729af037f09488c5e1293e5cded15bae"
+    },
+    "README.md": {
+      "bytes": 6558,
+      "sha256": "8ee17633ff88028e9d7acdc30da6b20b048ad10ba554c166521850f2dc3cc3df"
+    },
+    "SCHEMA.md": {
+      "bytes": 4556,
+      "sha256": "2d45f839aabe4e1253de4e322eb7c71ffb8a873ca8ab0c8aeb29b76c667dcee6"
+    },
+    "analyze.py": {
+      "bytes": 10161,
+      "sha256": "ea2383ea0f30ec183fe6eda14a7c3dc1c64a17dcea47445a9e5d5b34e552b5cb"
+    },
+    "original_cg1.py": {
+      "bytes": 10994,
+      "sha256": "f14903ce1c0c3f73979eca11bd531df4303ee1fdb4d996baebcc58be89dc0989"
+    },
+    "replay.py": {
+      "bytes": 37829,
+      "sha256": "ae7167e6185d9d1b6e27af527d61fd0d5abee290a332cdd44bacd2bf05c8db45"
+    },
+    "test_replay.py": {
+      "bytes": 10635,
+      "sha256": "9cc82036eb43c70873e4317d898a6c3c68d510202e3e653bf47cab10692d0283"
+    },
+    "verify_saved.py": {
+      "bytes": 5283,
+      "sha256": "787cfd99ef2fe3a8ea7285895ab8e5355ba8344e20583b559d242b796292e696"
+    }
+  },
+  "native_or_model_calls": 0,
+  "schema": "v13-engine-source-manifest-1",
+  "self_excluded": true
+}

@@ -1,0 +1,15 @@
+{
+  "checked_at_utc": "2026-12-01T17:56:05.303318+00:00",
+  "engine_sha256": "ae7167e6185d9d1b6e27af527d61fd0d5abee290a332cdd44bacd2bf05c8db45",
+  "reviewer_application_imports_or_native_or_model_calls": 0,
+  "schema_version": "independent-v13-synthetic-invariant-check-1",
+  "status": "PASS",
+  "test_data": "Private wholly synthetic4-task bank; not any application case or research result.",
+  "tests": {
+    "censored_profile_does_not_create_selected_truth_or_history": "PASS",
+    "future_new_state_truth_latency_cannot_change_first_decision": "PASS",
+    "profile_free_baselines_and_common_potential_error_masks": "PASS",
+    "simple_retesting_gets_symmetric_raw_reuse_but_pays_fresh_checkers": "PASS",
+    "tampered_processing_measurements_rejected": "PASS"
+  }
+}

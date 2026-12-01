@@ -1,0 +1,20 @@
+{
+  "HR_state_context_digests_recomputed": 6,
+  "all_unique_case_task_state_pass_cells": 264,
+  "checked_at_utc": "2026-12-01T18:13:19.326593+00:00",
+  "new_application_imports_or_native_or_model_calls": 0,
+  "normalized_rows_value_equal_canonical_root_records": 264,
+  "raw_receipts_rehashed": 264,
+  "receipt_binding_kinds": {
+    "canonical_root_settlement_event": 126,
+    "dispatcher_receipt_file_bytes": 138
+  },
+  "scope": "Normalization provenance and declared source/input/config/environment fixture identities only; no claim that ephemeral stores, timestamps or process identifiers are bitwise identical.",
+  "source_sha256": {
+    "bank": "d0b73f1c87b80871d76547d5f75c739dcd52a8daea32aa7bfad154e41123df63",
+    "independent_auditor": "3b7ced3f59014599b0a16cd0eaafe3c21c49c583da125d4534c4c87d10778803",
+    "root_ready": "e2d77c71bd8759c82cbfaf9027ce09194c0434700cfe0d52f58ccd85b4da98d8"
+  },
+  "status": "PASS_SAVED_BANK_NORMALIZATION_AND_STATE_CONTEXT_RECONSTRUCTION",
+  "vanna_public_case_exports_value_equal": 3
+}

@@ -1,0 +1,25 @@
+{
+  "actual_research_figures_generated": false,
+  "matplotlib": "3.10.9",
+  "native_or_model_calls": 0,
+  "numeric_check": {
+    "passed_checks": 8,
+    "path": "validation/SYNTHETIC_NUMERIC_CHECK_FINAL.json",
+    "sha256": "281ab70a03cfde323871465b85c14bf841f3efa3fd32a49984d8f85988b55282"
+  },
+  "numpy": "2.4.6",
+  "python": "3.13.13 (tags/v3.13.13:01104ce, Apr  7 2026, 19:25:48) [MSC v.1944 64 bit (AMD64)]",
+  "source_files": {
+    "README.md": "49c6193bf56410d9809c04e776cf47c1e374e4b2d4cc16ff41a9f4e75c65b108",
+    "build_figures.py": "8de2debbbcb1d1075a9f2265be152754645feabec44496d26b73f66fbc3b4d7f",
+    "check_numeric_contract.py": "2332f9793b515901174b3bb1886f9daa1379a988f4e52029b72eba1f4b1a5b5b"
+  },
+  "status": "REPORTING_SOURCE_READY_ACTUAL_RESULTS_PENDING",
+  "synthetic_export_visual_qa": {
+    "observed": "Cells, labels, caption and separately placed colorbar are legible; no overlap. This is fabricated formatting data, not actual experiment results.",
+    "path": "validation/SYNTHETIC_FORMAT_ONLY_V2/SYNTHETIC_FORMAT_ONLY.png",
+    "sha256": "0f8655314648299911d1d6ac46e462b44928fff023d4f3d617e6b118d220090e",
+    "tikz": "Native snippet and standalone wrapper emitted; single-backslash font command spot-checked. Actual-data complete TikZ compilation/rendering still pending."
+  },
+  "writes_outside_reporting": 0
+}

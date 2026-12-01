@@ -1,0 +1,59 @@
+{
+  "chosen_before_native_results": true,
+  "created_at_utc": "2026-12-01T17:53:17.764795+00:00",
+  "exports": [
+    "CSV",
+    "PNG/SVG where plotting runtime available",
+    "native TikZ picture sources with data tables"
+  ],
+  "figures": [
+    {
+      "coverage": "All6cases,9methods,3budgetlevels,all3nativepasses. Plot fault-introduction detection, raw denominators retained.",
+      "filters": {
+        "endpoint_reuse": "none",
+        "frame": "requests",
+        "impact_level": "observed_native_edges",
+        "judgment_channel": "exact",
+        "profile_reuse": "exact_state"
+      },
+      "id": "primary_detection_by_case"
+    },
+    {
+      "coverage": "All4judgmentchannels,all9methods and6cases; matched changes from exact channel, no case selection.",
+      "filters": {
+        "budget_level": 0,
+        "endpoint_reuse": "none",
+        "frame": "requests",
+        "impact_level": "observed_native_edges",
+        "profile_reuse": "exact_state"
+      },
+      "id": "current_feedback_channels"
+    },
+    {
+      "coverage": "All2x2profile/rawreuse cells,allmethods/cases; costprofile/selected/cache counts separate.",
+      "filters": {
+        "budget_level": 1,
+        "frame": "requests",
+        "impact_level": "observed_native_edges",
+        "judgment_channel": "exact"
+      },
+      "id": "reuse_cost_tradeoffs"
+    },
+    {
+      "coverage": "Both warm/cold models,allbudgets/methods/cases; normalized detection and censoring.",
+      "filters": {
+        "endpoint_reuse": "none",
+        "impact_level": "observed_native_edges",
+        "judgment_channel": "exact",
+        "profile_reuse": "exact_state"
+      },
+      "id": "duration_scope_sensitivity"
+    },
+    {
+      "coverage": "All18preselectedcase/methodcells; actualnewphysicalcalls,profiles/detection/falsealarms/stability. No choosing favorable examples.",
+      "id": "fresh_confirmation"
+    }
+  ],
+  "full_results": "Complete all-condition metric/paired/interaction tables accompany figures; plots do not replace null/unfavorable cells.",
+  "uncertainty_labels": "Mean/range of3repeated native-pass worlds; not confidence intervals over independent defects. Codebase summaries case-weighted andlabeln=6/3codebases."
+}

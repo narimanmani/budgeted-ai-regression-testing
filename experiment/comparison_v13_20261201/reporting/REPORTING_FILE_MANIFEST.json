@@ -1,0 +1,27 @@
+{
+  "actual_experiment_outputs_in_this_manifest": false,
+  "files": {
+    "README.md": {
+      "bytes": 5351,
+      "sha256": "49c6193bf56410d9809c04e776cf47c1e374e4b2d4cc16ff41a9f4e75c65b108"
+    },
+    "SOURCE_PREPARATION_VERIFICATION.json": {
+      "bytes": 1367,
+      "sha256": "ef1a0f7362dc3069af4d29cd7389c264f8a2ed5fdaf9145283abf2c66fe9248e"
+    },
+    "build_figures.py": {
+      "bytes": 40660,
+      "sha256": "8de2debbbcb1d1075a9f2265be152754645feabec44496d26b73f66fbc3b4d7f"
+    },
+    "check_numeric_contract.py": {
+      "bytes": 5358,
+      "sha256": "2332f9793b515901174b3bb1886f9daa1379a988f4e52029b72eba1f4b1a5b5b"
+    },
+    "validation/SYNTHETIC_NUMERIC_CHECK_FINAL.json": {
+      "bytes": 743,
+      "sha256": "281ab70a03cfde323871465b85c14bf841f3efa3fd32a49984d8f85988b55282"
+    }
+  },
+  "scope": "Postcollection reporting sources and explicitly synthetic preparation evidence only; no native execution code changed.",
+  "self_excluded": true
+}

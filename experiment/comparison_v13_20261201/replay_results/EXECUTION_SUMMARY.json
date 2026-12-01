@@ -1,0 +1,30 @@
+{
+  "analysis_wall_seconds": 579.1624613000313,
+  "codebases": [
+    "haystack",
+    "rasa",
+    "vanna"
+  ],
+  "counterfactual_decisions": 559872,
+  "counterfactual_trajectories": 46656,
+  "distinct_upstream_cases": [
+    "VANNA_HISTORY_OPTIONAL_FIGURE",
+    "VANNA_TEXT_MEMORY_DISCRIMINATION",
+    "VANNA_REDRAW_CHART_INSTRUCTIONS",
+    "HAYSTACK_JOINED_DEFAULT",
+    "HAYSTACK_AGENT_OPTIONAL_PROMPT",
+    "RASA_SQL_TRACKER_EVENT_ORDER"
+  ],
+  "duration_frames": "Recorded-cost deadline simulations, not fresh online application deadlines.",
+  "guidance_sha256": "f14903ce1c0c3f73979eca11bd531df4303ee1fdb4d996baebcc58be89dc0989",
+  "history_scope": "Authored recurring known fixed/buggy states with controlled judgment channels; no natural stale-history or unseen-version claim.",
+  "new_native_or_model_calls": 0,
+  "physical_bank_records": 264,
+  "processing_clock_amendment": {
+    "file": "PROTOCOL_AMENDMENT_01_PROCESSING_CLOCK.json",
+    "sha256": "603bcef3a369451914caad2f155f0ea934f0ea61d03ad98048134fc2441cf751"
+  },
+  "protocol_semantic_sha256": "ef63e9c6009a306401dbab55d7567cad44250539266bdbf12a3c0835e0aaa346",
+  "reference_frame": "Six newly prepared cases; original four-case comparison remains a separate preserved study.",
+  "status": "COMPLETE_RECORDED_OUTCOME_COMPARISON"
+}

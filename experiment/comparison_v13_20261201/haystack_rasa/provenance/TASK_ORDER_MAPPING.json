@@ -1,0 +1,38 @@
+{
+  "at_utc": "2026-12-01T17:35:14.211066+00:00",
+  "mappings": {
+    "HAYSTACK_AGENT_OPTIONAL_PROMPT": {
+      "T01": "T03",
+      "T02": "T02",
+      "T03": "T01",
+      "T04": "T06",
+      "T05": "T04",
+      "T06": "T05"
+    },
+    "HAYSTACK_JOINED_DEFAULT": {
+      "T01": "T02",
+      "T02": "T08",
+      "T03": "T06",
+      "T04": "T05",
+      "T05": "T01",
+      "T06": "T04",
+      "T07": "T03",
+      "T08": "T07",
+      "T09": "T09"
+    },
+    "RASA_SQL_TRACKER_EVENT_ORDER": {
+      "T01": "T08",
+      "T02": "T01",
+      "T03": "T03",
+      "T04": "T06",
+      "T05": "T07",
+      "T06": "T05",
+      "T07": "T02",
+      "T08": "T04"
+    }
+  },
+  "native_target_calls_before_mapping": 0,
+  "policy_outcomes_available": false,
+  "seed": 20261201,
+  "single_precommitted_permutation": true
+}

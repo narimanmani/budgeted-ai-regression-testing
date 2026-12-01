@@ -1,0 +1,20 @@
+{
+  "checked_at_utc": "2026-12-01T18:35:53.664137+00:00",
+  "contrast_rows_recomputed": {
+    "CURRENT_FEEDBACK_INTERACTION_CONTRASTS.csv": 11664,
+    "FIXED_ARM_INTERACTION_CONTRASTS.csv": 5184
+  },
+  "gzip_trajectories_read": false,
+  "interaction_sign_groups_recomputed": 90,
+  "reviewer_application_imports_native_or_model_calls": 0,
+  "scope": "Finite sequential-policy regime contrasts and controlled current/feedback error-channel contrasts. Own acquired histories can differ between policies. No population interaction estimate or natural checker accuracy is inferred.",
+  "source_sha256": {
+    "CURRENT_FEEDBACK_INTERACTION_CONTRASTS.csv": "c80a9dedc1da158857cfe71ea083e80ee4b45409a2334055c856e4a2e1608032",
+    "FIXED_ARM_INTERACTION_CONTRASTS.csv": "35ad416fb007d57f265168cadafe4fd8e08526cfc6c17e5d9d57459a59457e37",
+    "INTERACTION_SIGN_COUNTS.csv": "a0bec47ab9610b2f684206f181b939d9db35944f778d6250c5b702fb6ebd58eb",
+    "independent_auditor": "fa7855d63349e671fd79afdc60363ca125d9b7eda200e492cf10b2349282fe26",
+    "summary_csv": "db4d47cceaa9ddcc6adca253973e18cfa65b9f52085ba844a05e7de98fa68cdf"
+  },
+  "status": "PASS_INDEPENDENT_FINITE_INTERACTION_CSV_RECONSTRUCTION",
+  "summary_rows_read": 46656
+}

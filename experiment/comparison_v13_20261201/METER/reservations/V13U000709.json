@@ -1,0 +1,20 @@
+{
+  "at_utc": "2026-12-01T18:37:15.673817+00:00",
+  "case_id": "HAYSTACK_JOINED_DEFAULT",
+  "case_reserved_count": 221,
+  "collection_phase": "confirmation",
+  "common_protocol_sha256": "c2a4b29b0b999f96e66289cde97f8251c4b17038056f7029a6b1c70e9dad381e",
+  "dispatch_id": "V13U000709",
+  "event": "RESERVED",
+  "event_sha256": "363ffb8476285877f160e5b3c40c15d4292373698b758faf9f208674366e4352",
+  "operation_id": "confirmation:929ff1c6f6e3b4149c535b2e516c60fd08593ebd56947c3a5e98de48cc6f41f5",
+  "owner": "haystack_rasa",
+  "pass_index": 0,
+  "phase_reserved_count": 709,
+  "previous_event_sha256": "cbf941e32c79118071443fe88ab1d851efcfd56f3104880030903a7fefcb5f42",
+  "purpose": "selected",
+  "ready_freeze_sha256": "e2d77c71bd8759c82cbfaf9027ce09194c0434700cfe0d52f58ccd85b4da98d8",
+  "state": "buggy",
+  "task_id": "T03",
+  "timeout_seconds": 180
+}

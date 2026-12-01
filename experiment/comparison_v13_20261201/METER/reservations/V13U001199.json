@@ -1,0 +1,20 @@
+{
+  "at_utc": "2026-12-01T18:53:56.416389+00:00",
+  "case_id": "VANNA_TEXT_MEMORY_DISCRIMINATION",
+  "case_reserved_count": 202,
+  "collection_phase": "confirmation",
+  "common_protocol_sha256": "c2a4b29b0b999f96e66289cde97f8251c4b17038056f7029a6b1c70e9dad381e",
+  "dispatch_id": "V13U001199",
+  "event": "RESERVED",
+  "event_sha256": "8fe7575e6540b3bbc537f334e0a5042e275a82f6d726aa8395d70b05a86adcee",
+  "operation_id": "confirmation:d5fbbb4c121d911cb47bcc3290760b06aa049466906765bbe8746f089949049d",
+  "owner": "vanna",
+  "pass_index": 0,
+  "phase_reserved_count": 1199,
+  "previous_event_sha256": "f20c4bb5058859a2b8da632713bbb10f6ce62f565d88f83808d6d063a9650854",
+  "purpose": "selected",
+  "ready_freeze_sha256": "e2d77c71bd8759c82cbfaf9027ce09194c0434700cfe0d52f58ccd85b4da98d8",
+  "state": "fixed",
+  "task_id": "T01",
+  "timeout_seconds": 180
+}

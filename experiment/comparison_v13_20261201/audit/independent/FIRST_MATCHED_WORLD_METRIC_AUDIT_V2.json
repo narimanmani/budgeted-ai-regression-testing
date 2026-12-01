@@ -1,0 +1,120 @@
+{
+  "case_mean_detection_wins_ties_losses": [
+    {
+      "baseline": "always_combined",
+      "count": 1,
+      "frame": "requests",
+      "outcome": "tie"
+    },
+    {
+      "baseline": "budgeted_retest_all",
+      "count": 1,
+      "frame": "requests",
+      "outcome": "loss"
+    },
+    {
+      "baseline": "cost_only",
+      "count": 1,
+      "frame": "requests",
+      "outcome": "tie"
+    },
+    {
+      "baseline": "history_only",
+      "count": 1,
+      "frame": "requests",
+      "outcome": "tie"
+    },
+    {
+      "baseline": "impact_only",
+      "count": 1,
+      "frame": "requests",
+      "outcome": "tie"
+    },
+    {
+      "baseline": "profile_free_history",
+      "count": 1,
+      "frame": "requests",
+      "outcome": "loss"
+    },
+    {
+      "baseline": "recent_failure",
+      "count": 1,
+      "frame": "requests",
+      "outcome": "loss"
+    },
+    {
+      "baseline": "seeded_random",
+      "count": 1,
+      "frame": "requests",
+      "outcome": "loss"
+    }
+  ],
+  "checked_at_utc": "2026-12-01T18:20:00.882879+00:00",
+  "complete_factorial_required_and_verified": false,
+  "distinct_new_cases": 6,
+  "episodes_audited": 108,
+  "independently_reaggregated_analyzer_rows": {},
+  "matched_CG1_baseline_comparisons": 8,
+  "matched_worlds": 1,
+  "reviewer_application_imports_or_native_or_model_calls": 0,
+  "scope": "Detection-only win/tie/loss counts are descriptive. Cost/false-alarm tradeoffs are separate; repeated worlds are not independent faults.",
+  "selected_pairs_recomputed": 234,
+  "source_sha256": {
+    "bank": "d0b73f1c87b80871d76547d5f75c739dcd52a8daea32aa7bfad154e41123df63",
+    "independent_audit_code": "07fb7017f4c63882ad7f70139e07d20a430473249aa78681e3ead653bdf86785",
+    "protocol": "ea6796977700325b2854ef7f5f0090c70caccc304dd9430381d243ba7c490548",
+    "sealed_trajectories": "a052e2f4502719831780c3fdb0d202f46854d462c7892f961cb22ebfa02a1745"
+  },
+  "status": "PASS_INDEPENDENT_COMPARISON_METRIC_RECONSTRUCTION",
+  "trajectories_audited": 9,
+  "world_detection_wins_ties_losses": [
+    {
+      "baseline": "always_combined",
+      "count": 1,
+      "frame": "requests",
+      "outcome": "tie"
+    },
+    {
+      "baseline": "budgeted_retest_all",
+      "count": 1,
+      "frame": "requests",
+      "outcome": "loss"
+    },
+    {
+      "baseline": "cost_only",
+      "count": 1,
+      "frame": "requests",
+      "outcome": "tie"
+    },
+    {
+      "baseline": "history_only",
+      "count": 1,
+      "frame": "requests",
+      "outcome": "tie"
+    },
+    {
+      "baseline": "impact_only",
+      "count": 1,
+      "frame": "requests",
+      "outcome": "tie"
+    },
+    {
+      "baseline": "profile_free_history",
+      "count": 1,
+      "frame": "requests",
+      "outcome": "loss"
+    },
+    {
+      "baseline": "recent_failure",
+      "count": 1,
+      "frame": "requests",
+      "outcome": "loss"
+    },
+    {
+      "baseline": "seeded_random",
+      "count": 1,
+      "frame": "requests",
+      "outcome": "loss"
+    }
+  ]
+}

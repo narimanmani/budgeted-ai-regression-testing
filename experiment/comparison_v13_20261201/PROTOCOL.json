@@ -1,0 +1,212 @@
+{
+  "analysis": {
+    "external_validity": "Known fixes, authored finite suites and recurrence order, deterministic external fixtures, Rasa indexed-condition and guarded Vanna runtime limits remain explicit.",
+    "legacy_four_cases": "Retain and cite original analyses separately. No silently merged common-protocol ten-case estimate.",
+    "required_outputs": [
+      "All-method/case/codebase condition cells",
+      "Revealing pairs selected versus recognized",
+      "Distinct-fault detection and missed fault introductions",
+      "False alarms on nonregressions and expected invalid-request controls",
+      "Native/profile/evidence/checker/coordination/cache costs",
+      "Impact admission/omission and history-channel audit traces",
+      "Matched-cell paired wins/ties/losses and absolute differences",
+      "Budget exhaustion/censoring/setup incidents",
+      "Fresh actual policy confirmation vs bank/replay stability"
+    ],
+    "uncertainty": "Descriptive paired case/codebase results. Any resampling must cluster by case and label n=6/three codebases; no fake large-n significance from episodes or masks.",
+    "unit": "Six distinct new upstream cases in three codebases. Native passes, tasks, recurrent episodes, seeds and replay cells are repeated observations, not additional faults."
+  },
+  "authorized_objective": "Prepare six newly qualified faults for comparative test selection, freeze and execute a matched-budget extension, analyze detection/misses/alarms/costs including wins, ties and losses.",
+  "case_eligibility": {
+    "external_fixtures": "Deterministic public provider reply/code, branch input and CPU embedding interfaces may be configured identically in both states; actual internal prompt/code/pipeline/backend execution remains native.",
+    "impact": "Actual old-state production function calls during paid setup+entry+cleanup and observed public route operations, canonical CG1 tokens, with source-diff-supported changed scope. Imports/harness/reference calls excluded. No known affected labels used to fabricate admission.",
+    "minimum_affected_task_variants": 2,
+    "minimum_unaffected_control_tasks": 3,
+    "native_paths": "Complete unchanged production packages at exact actual fix/direct-parent pairs and actual backends/routes/components. No target helper copy, AST surrogate, mock faulty method or invented current-output input.",
+    "public_task_identifiers": "Opaque stable T01...; source-informed contract/role definitions are evaluator-only, not selection metadata. Task order is precommitted by catalog before outcomes."
+  },
+  "case_task_counts": {
+    "HAYSTACK_AGENT_OPTIONAL_PROMPT": 6,
+    "HAYSTACK_JOINED_DEFAULT": 9,
+    "RASA_SQL_TRACKER_EVENT_ORDER": 8,
+    "VANNA_HISTORY_OPTIONAL_FIGURE": 6,
+    "VANNA_REDRAW_CHART_INSTRUCTIONS": 8,
+    "VANNA_TEXT_MEMORY_DISCRIMINATION": 7
+  },
+  "cost_boundary": {
+    "checker_seconds": "Measured functional judgment processing, separately from artifact preservation. Profile observations do not automatically incur a judgment or grant it free.",
+    "coordination_seconds": "Measured policy feature/ranking/allocation processing, charged to that method; no current outcomes used to rank.",
+    "elapsed_seconds": "Exclusive public native API/route/pipeline entry duration.",
+    "feature_seconds": "Measured consumed footprint/context normalization, excluding source archive/hash research integrity work.",
+    "native_cleanup_seconds": "Exclusive actual native backend/task teardown, if any, after the task; zero if no explicit cleanup.",
+    "native_cold_seconds": "elapsed_seconds + native_setup_seconds + native_cleanup_seconds + startup_seconds.",
+    "native_setup_seconds": "Exclusive native input/cache/DB/application constructor setup before entry; zero only if already included and declared.",
+    "native_warm_seconds": "elapsed_seconds + native_setup_seconds + native_cleanup_seconds.",
+    "research_overheads": "Package/source/environment acquisition, full closure hashing, raw provenance serialization, private reference labeling and collector bookkeeping reported separately; no claim these are free end-to-end research costs.",
+    "response_serialization_seconds": "Research raw-provenance serialization is reported separately; ordinary response materialization already inside native API entry or checker processing must not be double-charged.",
+    "scope": "Request-matched primary with complete component ledger; warm/cold hard-duration recorded-outcome sensitivities test explicit active-service/cold-worker assumptions. Neither is a new measured live online production deadline study.",
+    "startup_seconds": "Exclusive production imports and standard-library bootstrap measured inside the worker. OS interpreter launch/exit and research evidence output overhead remain separately reported collector cost; cold model is import-sensitive, not observed end-to-end online deadline performance.",
+    "units": "Within-case native task units may contain different backend operations. Report native/cache/embedding/SQL/provider-fixture operations separately; do not pool heterogeneous task units as equal physical costs across codebases."
+  },
+  "costs": {
+    "charge_measured_coordination_cpu": true,
+    "cold_startup_field": "startup_seconds",
+    "native_duration_fields": [
+      "elapsed_seconds",
+      "native_setup_seconds",
+      "native_cleanup_seconds"
+    ],
+    "reference_labeling_separate": true,
+    "research_artifact_hashing_charged_as_operational_evidence": false
+  },
+  "existing_evidence": {
+    "new_comparison_cases": 6,
+    "old_results_and_resource_counters_remain_closed": true,
+    "original_comparative_faults": 4,
+    "pooled_ten_case_same_protocol_inference": false,
+    "total_distinct_upstream_faults_across_separate_studies": 10
+  },
+  "freeze_authority": {
+    "before_first_target_call": "Root final READY_FREEZE must bind actual common protocol, original CG1, engine and all six case catalogs/contracts/workers/controllers/source/runtime commitments. Case freeze alone does not authorize target dispatch.",
+    "post_output_changes": "Preserve all earlier evidence, record explicit prospective amendment/version and spent budget; no outcome-driven policy/case substitution or silent overwriting.",
+    "preregistration": "Local prospective commitment, not externally registered or defect-blind."
+  },
+  "fresh_confirmation": {
+    "bank_outputs_must_not_be_presented_as_fresh_execution": true,
+    "cases": "All six prospectively fixed cases, no selecting favorable source cases.",
+    "enabled": true,
+    "endpoint_reuse": "none",
+    "episodes": 4,
+    "impact_level": "observed_native_edges",
+    "judgment_channel": "exact",
+    "max_native_requests": 1056,
+    "method_order": "Precommitted seeded case/method order, one descriptive live trajectory per cell; no population uncertainty or longitudinal production claim.",
+    "methods": [
+      "CG1",
+      "budgeted_retest_all",
+      "profile_free_history"
+    ],
+    "native_request_budget_multiplier": 8,
+    "new_actual_native_calls_required": true,
+    "profile_reuse": "exact_state",
+    "profiles": "Three fresh actual OLD-state calls per task when needed, paid from each method budget; no bank costs/traces/labels supplied as free policy inputs.",
+    "reference_use": "Bank truth may define opportunity denominators only after trajectory; selected fresh outputs are evaluated from their actual receipts and checked for stability against bank.",
+    "sequence": "fault,repair,fault,repair"
+  },
+  "native_bank": {
+    "bank_execution_order": "Before dispatch fixed seeded permutation of task/state blocks within each pass; record order, no favorable stopping.",
+    "expected_native_observations": 264,
+    "freshness": "Fresh process and isolated per-task state by default. Any batched process must predeclare fresh DB/cache per task and record shared import/startup separately.",
+    "outcomes": "Reference contract from frozen input semantics and raw outputs; unexpected environment/fixture failure is retained and not mislabeled as product defect.",
+    "passes": [
+      0,
+      1,
+      2
+    ],
+    "profile_trace_collection": "All bank tasks retain production footprints; policy pays profile native calls and consumed feature extraction. Instrumentation overhead is present in measured source execution and disclosed.",
+    "record_unit": "One case/task/source-state/pass native scenario, may contain multiple backend operations recorded separately.",
+    "states": [
+      "fixed",
+      "buggy"
+    ],
+    "task_id_mapping": "One seed20261201 SHA-based permutation per case, using original candidate identity and case only, before outcomes; no reference role/truth in permutation key and no redraw for favorable positions. Original mapping retained."
+  },
+  "phase_id": "comparison_v13_20261201",
+  "protocol_preparation_revision": "Before any target call, initial design draft retained as analysis/comparison_v13/PROTOCOL_DRAFT_00.json; root READY_FREEZE will bind the final protocol and all code/catalogs.",
+  "replay": {
+    "budget_admission": "Rank/dispatch before observing selected endpoint truth or actual future duration; preserve rank prefix and stop at first unaffordable endpoint. No oracle cheap-task skipping. Request budgets count all physical profile/selected/cache-miss task calls; feature/checker/coordination time separately charged and reported.",
+    "coordination_charge_reconstruction": "Original model records measured coordination/feature/checker adjustment charges in an immutable operation ledger/tape bound to input identities. Saved reconstruction uses sealed charges; freshly measuring CPU on another run is not assumed bit-identical.",
+    "deadline_censoring": "Duration simulation reveals measured actual cost only after dispatch. If an endpoint/profile/checker/coordination segment exhausts deadline, charge remaining budget and provide no unavailable output, alarm or future history; retained censored work is explicit.",
+    "duration_anchor_formula": "episodes * sum over tasks(native_fixed + native_buggy + checker_fixed + checker_buggy), adding startup for cold frame; native includes setup+entry+cleanup. For12episodes this is24N endpoint-equivalents.",
+    "duration_anchor_visibility": "Evaluator benchmark anchor computed by predeclared formula; never supplied to chooser as task future-cost knowledge.",
+    "duration_budget_fractions": [
+      0.5,
+      1.0,
+      1.5
+    ],
+    "duration_native_request_ceiling_multiplier": 60,
+    "endpoint_reuse": [
+      "none",
+      "exact_paid"
+    ],
+    "episodes": 12,
+    "estimator": "Unchanged original CG1 exactly three paid old-state task observations; only durations/traces/receipts enter paid profile view, never old contract truth.",
+    "expected_primary_decisions": 559872,
+    "expected_primary_trajectories": 46656,
+    "frames": [
+      "requests",
+      "duration_warm",
+      "duration_cold"
+    ],
+    "history": "Strictly earlier own selected operational paired verdicts, no unselected/reference/future labels. One-case sequences have stable public changed scope; misleading history is controlled feedback error, not claimed naturally stale compatibility.",
+    "impact_levels": [
+      "observed_native_edges",
+      "seeded_edge_omission"
+    ],
+    "impact_omission_probability": 0.25,
+    "judgment_channels": [
+      "exact",
+      "noisy_current_exact_feedback",
+      "noisy_feedback_exact_current",
+      "noisy_current_and_feedback"
+    ],
+    "mask_seeds": [
+      20261201
+    ],
+    "methods": [
+      "seeded_random",
+      "cost_only",
+      "impact_only",
+      "history_only",
+      "always_combined",
+      "CG1",
+      "budgeted_retest_all",
+      "profile_free_history",
+      "recent_failure"
+    ],
+    "negative_results": "No positive-gain requirement, no stop-on-win, no selecting a simple baseline based on outcomes.",
+    "no_reuse_intervention": "Profile none explicitly forces fresh3N timing/context acquisition per episode; exact_state reuses only an actually paid complete profile at identical case/source/input/config identity.",
+    "operational_error_probability": 0.25,
+    "potential_error_identity": "Hash(seed,case,bankpass,episode,task,endpoint), independent of reference truth, method, budget and selectedness. Same potential endpoint flip used across current/feedback channels when both perturbed.",
+    "profile_reuse": [
+      "exact_state",
+      "none"
+    ],
+    "ranking_seeds": [
+      130013
+    ],
+    "raw_cache_rule": "exact_paid may cache raw handles from ANY earlier own paid native call, including profiling. Cache identity case/state/task/pass; no labels during profiling. Selected cache hits pay a fresh checker/mask cost. All methods have identical permissions. Cache repeatability is an assumption for this logical fixed-input exact-state fixture, not stochastic response or new-version cache safety.",
+    "recorded_passes": [
+      0,
+      1,
+      2
+    ],
+    "request_budget_multipliers": [
+      12,
+      24,
+      36
+    ],
+    "sequence": "Alternating fixed-to-buggy fault and buggy-to-fixed repair, six recurrences of the same known case. All sequences are authored, not actual maintenance chronology."
+  },
+  "resources": {
+    "all_failed_dispatches_and_target_probes_count": true,
+    "cloning_existing_pinned_runtime_allowed": true,
+    "contingency": 180,
+    "fresh_confirmation_ceiling": 1056,
+    "learned_model_downloads": 0,
+    "maximum_target_attempts_per_case": 300,
+    "maximum_target_native_attempts_phase": 1500,
+    "new_llm_generations": 0,
+    "old_model_service_calls": 0,
+    "ordinary_dependency_download_ceiling_per_new_environment_bytes": 524288000,
+    "paid_provider_calls": 0,
+    "planned_bank_attempts": 264,
+    "planned_core_ceiling": 1320,
+    "root_meter": "Append-only unified root reservation before every native dispatch, with per-owner linked receipts. Local ledger mirrors do not count as extra logical invocations.",
+    "software_setup": "New owned environments/state only; old source/env/cache assets may be copied read-only. No installs/edits in old environments, no old service restarts and no reopening legacy counters.",
+    "worker_timeout_seconds": 180
+  },
+  "schema_version": "v13-prospective-six-case-comparison-1",
+  "scientific_scope": "Source-informed known-fault native subsystem/workflow experiment with authored recurrence sequences, executable contracts, new native response bank, recorded-outcome factorial comparison and separately fresh short native policy confirmation. No external unseen-application validation, natural maintenance chronology, semantic judge accuracy or production online deadline claim.",
+  "status": "PROSPECTIVE_PROTOCOL_CASE_AND_ENGINE_FREEZES_REQUIRED"
+}

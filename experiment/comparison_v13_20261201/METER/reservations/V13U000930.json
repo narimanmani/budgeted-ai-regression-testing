@@ -1,0 +1,20 @@
+{
+  "at_utc": "2026-12-01T18:43:42.881931+00:00",
+  "case_id": "VANNA_REDRAW_CHART_INSTRUCTIONS",
+  "case_reserved_count": 188,
+  "collection_phase": "confirmation",
+  "common_protocol_sha256": "c2a4b29b0b999f96e66289cde97f8251c4b17038056f7029a6b1c70e9dad381e",
+  "dispatch_id": "V13U000930",
+  "event": "RESERVED",
+  "event_sha256": "fb06d562f4690f8b1bbc9be1c80f8e1a315298e0c92905f21e955388f444bd3c",
+  "operation_id": "confirmation:220fee35ee3ea3c8615a8593ab2b6d48c590468df7830504f69c540859092d68",
+  "owner": "vanna",
+  "pass_index": 0,
+  "phase_reserved_count": 930,
+  "previous_event_sha256": "9af1bd19b488537bf8cec95db141ab8ee14ec275a43acd751cb9dec3c9a0252e",
+  "purpose": "selected",
+  "ready_freeze_sha256": "e2d77c71bd8759c82cbfaf9027ce09194c0434700cfe0d52f58ccd85b4da98d8",
+  "state": "buggy",
+  "task_id": "T06",
+  "timeout_seconds": 180
+}

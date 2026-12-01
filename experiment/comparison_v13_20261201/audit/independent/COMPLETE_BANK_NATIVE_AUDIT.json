@@ -1,0 +1,31 @@
+{
+  "bank_cells_audited": 264,
+  "bank_complete": true,
+  "checked_at_utc": "2026-12-01T18:06:59.457649+00:00",
+  "completed_fresh_cells": 0,
+  "counts": {
+    "direct_predicates_reconstructed": 1428,
+    "source_linked_buggy_contract_failures": 39,
+    "valid_bank_observations": 264
+  },
+  "executed_source_runtime_files_rehashed": 177,
+  "independent_audit_code_sha256": "29a745eec4bcdc4c94fcbda149fde675b399801241f2c21cdf311e6caae36e90",
+  "pending_native_attempts": 0,
+  "physical_reservations": 264,
+  "physical_reservations_by_case": {
+    "HAYSTACK_AGENT_OPTIONAL_PROMPT": 36,
+    "HAYSTACK_JOINED_DEFAULT": 54,
+    "RASA_SQL_TRACKER_EVENT_ORDER": 48,
+    "VANNA_HISTORY_OPTIONAL_FIGURE": 36,
+    "VANNA_REDRAW_CHART_INSTRUCTIONS": 48,
+    "VANNA_TEXT_MEMORY_DISCRIMINATION": 42
+  },
+  "physical_settlements": 264,
+  "ready_sha256": "e2d77c71bd8759c82cbfaf9027ce09194c0434700cfe0d52f58ccd85b4da98d8",
+  "retained_blocked_events": {
+    "socket.bind": 126
+  },
+  "reviewer_application_imports_or_native_or_model_calls": 0,
+  "scope": "Direct reconstruction from frozen authored input and saved actual outputs. Six known cases, repeated observations, controlled fixtures and guarded runtime limits; not external human replication.",
+  "status": "PASS_PARTIAL_NATIVE_AUDIT"
+}

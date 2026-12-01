@@ -1,0 +1,20 @@
+{
+  "at_utc": "2026-12-01T18:45:14.250266+00:00",
+  "case_id": "RASA_SQL_TRACKER_EVENT_ORDER",
+  "case_reserved_count": 165,
+  "collection_phase": "confirmation",
+  "common_protocol_sha256": "c2a4b29b0b999f96e66289cde97f8251c4b17038056f7029a6b1c70e9dad381e",
+  "dispatch_id": "V13U000976",
+  "event": "RESERVED",
+  "event_sha256": "6166d14d54fc89e817e593016a9bd4abfaa23d4a352e678c07d6c3a4fc6df8aa",
+  "operation_id": "confirmation:5d9395f7736b66a60da8b6f5729f2d2e4535787584fcaf98a4d0358dfacd827a",
+  "owner": "haystack_rasa",
+  "pass_index": 0,
+  "phase_reserved_count": 976,
+  "previous_event_sha256": "c5f5e78f13251862860e78a5c1b60d591218c648a2e21b2235bf27f445c64a32",
+  "purpose": "selected",
+  "ready_freeze_sha256": "e2d77c71bd8759c82cbfaf9027ce09194c0434700cfe0d52f58ccd85b4da98d8",
+  "state": "buggy",
+  "task_id": "T08",
+  "timeout_seconds": 180
+}

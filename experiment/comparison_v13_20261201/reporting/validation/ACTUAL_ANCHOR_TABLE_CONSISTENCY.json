@@ -1,0 +1,15 @@
+{
+  "all_three_outcome_levels_checked": true,
+  "case_method_frame_budget_cells": 486,
+  "figures_directory": "C:\\Users\\narim\\OneDrive\\Documents\\ChatGPT\\TOSEM\\experiment\\comparison_v13_20261201\\figures_replay_verified",
+  "interpretation_csv_sha256": "beb94f3c2efbf7b40bb65298793565e58e23ae7aae88f35b8ffcecb1907072fb",
+  "native_or_model_calls": 0,
+  "numeric_comparisons": 4374,
+  "numeric_fields_per_cell": 9,
+  "plotted_csv_sha256": {
+    "duration_scope_sensitivity_by_case.csv": "583c67ef3cd284f135b10bb11b589b3b92c1b1d515d24a2f0aa0d1a6a4ae3f15",
+    "primary_detection_by_case.csv": "f339d55aeb4270d04e2ff4be4a5e86e5972757da19235764d42ce8a3a09b3080"
+  },
+  "scope": "Numeric presentation consistency with separately implemented saved-result interpretation; not a rerun or validation of scientific generalizability.",
+  "status": "PASS_SAVED_ANCHOR_EXPORT_CONSISTENCY"
+}

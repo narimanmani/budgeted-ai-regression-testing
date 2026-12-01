@@ -1,0 +1,264 @@
+{
+  "cases": {
+    "history": {
+      "case_id": "VANNA_HISTORY_OPTIONAL_FIGURE",
+      "changed_tokens": [
+        "code:route/api/v0/load_question"
+      ],
+      "codebase": "vanna",
+      "commits": {
+        "buggy": "a72b842d420cf1fa061e5f97d45ea08051651ebb",
+        "fixed": "eaf6b467297c3549495c46cec2fa4b1d57712919"
+      },
+      "environment": "env_flask",
+      "source_prior_phase": "qualification_v12_20261201/vanna/history_optional_figure",
+      "tasks": [
+        {
+          "action": "csv",
+          "dataset": "two",
+          "expected_buggy_pass": true,
+          "task_id": "T01"
+        },
+        {
+          "action": "load",
+          "dataset": "three",
+          "expected_buggy_pass": false,
+          "figure_present": false,
+          "summary_present": true,
+          "task_id": "T02"
+        },
+        {
+          "action": "load",
+          "dataset": "two",
+          "expected_buggy_pass": true,
+          "figure_present": true,
+          "summary_present": true,
+          "task_id": "T03"
+        },
+        {
+          "action": "history",
+          "dataset": "two",
+          "expected_buggy_pass": true,
+          "task_id": "T04"
+        },
+        {
+          "action": "load",
+          "dataset": "two",
+          "expected_buggy_pass": false,
+          "figure_present": false,
+          "summary_present": false,
+          "task_id": "T05"
+        },
+        {
+          "action": "load",
+          "dataset": "two",
+          "expected_buggy_pass": true,
+          "figure_present": true,
+          "sql_present": false,
+          "summary_present": true,
+          "task_id": "T06"
+        }
+      ]
+    },
+    "memory": {
+      "case_id": "VANNA_TEXT_MEMORY_DISCRIMINATION",
+      "changed_tokens": [
+        "code:src/vanna/integrations/chromadb/agent_memory.py/ChromaAgentMemory.get_recent_memories"
+      ],
+      "codebase": "vanna",
+      "commits": {
+        "buggy": "c0d2cf454ec2d2b6b3cfcc6afdd87a3b5fb4818f",
+        "fixed": "fdfbfec94d9f39193c8688db4f639f897a6cc8e6"
+      },
+      "environment": "env_memory",
+      "source_prior_phase": "qualification_v11_20261201/vanna_text_memory",
+      "tasks": [
+        {
+          "action": "delete_clear_text",
+          "expected_buggy_pass": true,
+          "task_id": "T01"
+        },
+        {
+          "action": "mixed_recent",
+          "expected_buggy_pass": false,
+          "task_id": "T02"
+        },
+        {
+          "action": "search_tool",
+          "expected_buggy_pass": true,
+          "task_id": "T03"
+        },
+        {
+          "action": "text_only_recent_tools",
+          "expected_buggy_pass": false,
+          "task_id": "T04"
+        },
+        {
+          "action": "tool_only_recent",
+          "expected_buggy_pass": true,
+          "task_id": "T05"
+        },
+        {
+          "action": "search_text",
+          "expected_buggy_pass": true,
+          "task_id": "T06"
+        },
+        {
+          "action": "recent_text_limit",
+          "expected_buggy_pass": true,
+          "task_id": "T07"
+        }
+      ]
+    },
+    "redraw": {
+      "case_id": "VANNA_REDRAW_CHART_INSTRUCTIONS",
+      "changed_tokens": [
+        "code:route/api/v0/generate_plotly_figure"
+      ],
+      "codebase": "vanna",
+      "commits": {
+        "buggy": "56b782bcefd2e59b19cd7ba7878b95f54884f502",
+        "fixed": "4d2011300343b757129f0858492ef66b3a5a3992"
+      },
+      "environment": "env_flask",
+      "source_prior_phase": "qualification_v12_20261201/vanna/redraw_instructions",
+      "tasks": [
+        {
+          "action": "config",
+          "dataset": "two",
+          "expected_buggy_pass": true,
+          "task_id": "T01"
+        },
+        {
+          "action": "chart",
+          "dataset": "two",
+          "expected_buggy_pass": false,
+          "instructions": "Use a bar chart",
+          "task_id": "T02",
+          "warm_code": false
+        },
+        {
+          "action": "chart",
+          "dataset": "three",
+          "expected_buggy_pass": true,
+          "instructions": "",
+          "task_id": "T03",
+          "warm_code": true
+        },
+        {
+          "action": "csv",
+          "dataset": "three",
+          "expected_buggy_pass": true,
+          "task_id": "T04"
+        },
+        {
+          "action": "load",
+          "dataset": "two",
+          "expected_buggy_pass": true,
+          "figure_present": true,
+          "summary_present": false,
+          "task_id": "T05"
+        },
+        {
+          "action": "chart",
+          "dataset": "three",
+          "expected_buggy_pass": false,
+          "instructions": "Use a bar chart with all three categories",
+          "task_id": "T06",
+          "warm_code": false
+        },
+        {
+          "action": "chart",
+          "dataset": "two",
+          "df_present": false,
+          "expected_buggy_pass": true,
+          "instructions": "Use a bar chart",
+          "task_id": "T07"
+        },
+        {
+          "action": "chart",
+          "dataset": "two",
+          "expected_buggy_pass": true,
+          "task_id": "T08",
+          "warm_code": true
+        }
+      ]
+    }
+  },
+  "common": {
+    "cache_id": "v13-task-cache",
+    "datasets": {
+      "three": [
+        {
+          "category": "X",
+          "value": 0
+        },
+        {
+          "category": "Y",
+          "value": -4
+        },
+        {
+          "category": "Z",
+          "value": 12
+        }
+      ],
+      "two": [
+        {
+          "category": "A",
+          "value": 5
+        },
+        {
+          "category": "B",
+          "value": 9
+        }
+      ]
+    },
+    "embedding": {
+      "alternate_sign": false,
+      "dtype": "float32",
+      "n_features": 128,
+      "norm": "l2"
+    },
+    "plotly_code": "fig = go.Figure(data=[go.Bar(x=df['category'].tolist(), y=df['value'].tolist())])",
+    "question": "Show each category value",
+    "sql": "SELECT category, value FROM measurements ORDER BY category",
+    "summary": "The values are retained from the cached query.",
+    "text_inputs": [
+      "The fiscal year starts in April",
+      "The status column uses one for active",
+      "MRR means monthly recurring revenue"
+    ],
+    "tool_inputs": [
+      {
+        "args": {
+          "sql": "SELECT customer_id FROM customers ORDER BY amount DESC"
+        },
+        "question": "Show highest value customers"
+      },
+      {
+        "args": {
+          "sql": "SELECT quarter, SUM(amount) FROM sales GROUP BY quarter"
+        },
+        "question": "Get quarterly sales totals"
+      }
+    ],
+    "tool_name": "run_sql"
+  },
+  "dependency_namespace": "code:<source-relative path>/<actual co_qualname>; code:route<actual HTTP path> represents real source-defined route dispatch including conservative early cache-guard admission. Changed route tokens are source-supported by exact upstream decorator/control-flow hunks, never by observed failures.",
+  "owner_native_task_cap": 300,
+  "pass_indices": [
+    0,
+    1,
+    2
+  ],
+  "planned_native_tasks": 126,
+  "private_reference_only": "expected_buggy_pass never crosses chooser boundary. It is a source-supported contract expectation fixed before native bank collection, not a selection feature.",
+  "schema_version": "v13-vanna-suites-1",
+  "source_scope": "Known-fix development/engineering suites; real configured external fixtures, not LLM semantics or an unseen application cohort.",
+  "states": [
+    "fixed",
+    "buggy"
+  ],
+  "task_ids_are_opaque_and_public_catalog_omits_expected_labels": true,
+  "worker_timeout_seconds": 180
+}

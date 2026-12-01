@@ -1,0 +1,8 @@
+{
+  "at_utc": "2026-12-01T17:34:52.149998+00:00",
+  "status": "PASS",
+  "production_and_metadata_files_checked": 1549,
+  "basis": "Every copied production package/metadata file equals its previously frozen canonical upstream source byte commitment. No source modifications.",
+  "prior_haystack_freeze_sha256": "5411a92f2b59fa09d24b19e934c9bbcc7bf7324eae2880a6d5992ca5276583b5",
+  "prior_rasa_source_manifest_sha256": "f22ef1d29e39df1760f4c4987c77bf24d07e771a99131510053a38e200d42fb8"
+}

@@ -1,0 +1,17 @@
+{
+  "actual_experiment_results_generated": false,
+  "checks": [
+    "Complete synthetic factorial accepted",
+    "Equal-case detection averaging differs correctly from pooled opportunity weighting",
+    "Zero selected-nonregression denominator remains undefined, not zero",
+    "Missing repeated-pass cell rejected",
+    "Duplicate cell rejected",
+    "Discordant alarm under exact judgments rejected",
+    "Native allowance overflow rejected",
+    "Wrong missed-detection arithmetic rejected"
+  ],
+  "count": 8,
+  "native_or_model_calls": 0,
+  "scope": "Fabricated numeric fixtures test denominator, coverage and weighting rules only; no result or visual-quality claim.",
+  "status": "PASS_SYNTHETIC_FIGURE_NUMERIC_CHECKS"
+}

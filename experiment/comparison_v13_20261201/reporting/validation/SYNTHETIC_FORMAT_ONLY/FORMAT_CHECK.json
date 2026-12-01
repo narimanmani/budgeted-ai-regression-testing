@@ -1,0 +1,12 @@
+{
+  "status": "PASS_SYNTHETIC_EXPORT_FORMAT",
+  "native_or_model_calls": 0,
+  "actual_experiment_data_used": false,
+  "files": {
+    "SYNTHETIC_FORMAT_ONLY-standalone.tex": "feadbd4483b03f5a8af2616028da8dbde6498682f7f22582907a7828600691c9",
+    "SYNTHETIC_FORMAT_ONLY.caption.txt": "d94b8e011c511ddd48e2f2ee585087e82c042a167af95f638b468db13465a292",
+    "SYNTHETIC_FORMAT_ONLY.png": "9b0c72d68a9f98fdf8f97cd6936273798e1a1c09ad56868d50ec00c37bc11389",
+    "SYNTHETIC_FORMAT_ONLY.svg": "67af0047fb6e4536d4824e113f747b88f4bd82420bbc8c06e7046ccf3242ce3a",
+    "SYNTHETIC_FORMAT_ONLY.tex": "b6a0809849e39daa5845f11a5a34a16645c6c04c41bb17eeacc60d80d4e31b47"
+  }
+}

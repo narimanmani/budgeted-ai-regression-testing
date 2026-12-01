@@ -1,0 +1,10 @@
+method,short_label,full_label
+seeded_random,Rand,Random
+cost_only,Cost,Cost
+impact_only,Impact,Impact
+history_only,H-paid,History (profiled)
+always_combined,I+H,Impact + history
+CG1,CG1,CG1
+budgeted_retest_all,Retest,Retest
+profile_free_history,H-free,History (profile-free)
+recent_failure,Recent,Recent failure

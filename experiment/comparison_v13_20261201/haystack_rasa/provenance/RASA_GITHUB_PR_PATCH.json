@@ -1,0 +1,28 @@
+{
+  "patches": [
+    {
+      "filename": "changelog/13019.bugfix.md",
+      "patch": "@@ -0,0 +1 @@\n+Changed the ordering of returned events to order by ID (previously timestamp) in SQL Tracker Store"
+    },
+    {
+      "filename": "rasa/core/exporter.py",
+      "patch": "@@ -160,7 +160,7 @@ def _validate_all_requested_ids_exist(\n         self, conversation_ids_in_tracker_store: Set[Text]\n     ) -> None:\n         \"\"\"Warn user if `self.requested_conversation_ids` contains IDs not found in\n-        `conversation_ids_in_tracker_store`\n+        `conversation_ids_in_tracker_store`.\n \n         Args:\n             conversation_ids_in_tracker_store: Set of conversation IDs contained in\n@@ -241,6 +241,12 @@ async def _fetch_events_within_time_range(self) -> AsyncIterator[Dict[Text, Any]\n                 continue\n \n             events = self._get_events_for_conversation_id(_events, conversation_id)\n+\n+            # the order of events was changed after ATO-2192\n+            # more context: https://github.com/RasaHQ/rasa/pull/13019\n+            # we should sort the events by timestamp to keep the order\n+            events.sort(key=lambda x: x[\"timestamp\"])\n+\n             # the conversation IDs are needed in the event publishing\n             for event in events:\n                 if ("
+    },
+    {
+      "filename": "rasa/core/tracker_store.py",
+      "patch": "@@ -1291,6 +1291,9 @@ def _event_query(\n         self, session: \"Session\", sender_id: Text, fetch_events_from_all_sessions: bool\n     ) -> \"Query\":\n         \"\"\"Provide the query to retrieve the conversation events for a specific sender.\n+        The events are ordered by ID to ensure correct sequence of events.\n+        As `timestamp` is not guaranteed to be unique and low-precision (float), it\n+        cannot be used to order the events.\n \n         Args:\n             session: Current database session.\n@@ -1325,7 +1328,7 @@ def _event_query(\n                 )\n             )\n \n-        return event_query.order_by(self.SQLEvent.timestamp)\n+        return event_query.order_by(self.SQLEvent.id)\n \n     async def save(self, tracker: DialogueStateTracker) -> None:\n         \"\"\"Update database with events from the current conversation.\"\"\""
+    },
+    {
+      "filename": "tests/core/test_exporter.py",
+      "patch": "@@ -73,9 +73,9 @@ async def test_fetch_events_within_time_range():\n     conversation_ids = [\"some-id\", \"another-id\"]\n \n     # prepare events from different senders and different timestamps\n-    event_1 = random_user_uttered_event(3)\n-    event_2 = random_user_uttered_event(2)\n-    event_3 = random_user_uttered_event(1)\n+    event_1 = random_user_uttered_event(1)\n+    event_2 = random_user_uttered_event(3)\n+    event_3 = random_user_uttered_event(2)\n     events = {conversation_ids[0]: [event_1, event_2], conversation_ids[1]: [event_3]}\n \n     def _get_tracker(conversation_id: Text) -> DialogueStateTracker:"
+    },
+    {
+      "filename": "tests/core/test_tracker_stores.py",
+      "patch": "@@ -614,6 +614,36 @@ async def test_sql_additional_events_with_session_start(domain: Domain):\n         assert isinstance(additional_events[0], UserUttered)\n \n \n+async def test_tracker_store_retrieve_ordered_by_id(\n+    domain: Domain,\n+):\n+    tracker_store_kwargs = {\"host\": \"sqlite:///\"}\n+    tracker_store = SQLTrackerStore(domain, **tracker_store_kwargs)\n+    events = [\n+        SessionStarted(timestamp=1),\n+        UserUttered(\"Hola\", {\"name\": \"greet\"}, timestamp=2),\n+        BotUttered(\"Hi\", timestamp=2),\n+        UserUttered(\"How are you?\", {\"name\": \"greet\"}, timestamp=2),\n+        BotUttered(\"I am good, whats up\", timestamp=2),\n+        UserUttered(\"Ciao\", {\"name\": \"greet\"}, timestamp=2),\n+        BotUttered(\"Bye\", timestamp=2),\n+    ]\n+    sender_id = \"test_sql_tracker_store_events_order\"\n+    tracker = DialogueStateTracker.from_events(sender_id, events)\n+    await tracker_store.save(tracker)\n+\n+    # Save other tracker to ensure that we don't run into problems with other senders\n+    other_tracker = DialogueStateTracker.from_events(\"other-sender\", [SessionStarted()])\n+    await tracker_store.save(other_tracker)\n+\n+    # Retrieve tracker with events since latest SessionStarted\n+    tracker = await tracker_store.retrieve(sender_id)\n+\n+    assert len(tracker.events) == 7\n+    # assert the order of events is same as the order in which they were added\n+    assert all((event == tracker.events[i] for i, event in enumerate(events)))\n+\n+\n @pytest.mark.parametrize(\n     \"tracker_store_type,tracker_store_kwargs\",\n     [(MockedMongoTrackerStore, {}), (SQLTrackerStore, {\"host\": \"sqlite:///\"})],"
+    }
+  ],
+  "url": "https://github.com/RasaHQ/rasa/pull/13019",
+  "title": "RasaHQ/rasa#13019 (patch)",
+  "display_url": "https://github.com/RasaHQ/rasa/pull/13019",
+  "display_title": "RasaHQ/rasa#13019 (patch)"
+}

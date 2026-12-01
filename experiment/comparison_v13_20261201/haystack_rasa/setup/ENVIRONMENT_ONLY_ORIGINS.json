@@ -1,0 +1,29 @@
+{
+  "at_utc": "2026-12-01T17:23:04.337962+00:00",
+  "command": [
+    "C:\\Users\\narim\\OneDrive\\Documents\\ChatGPT\\TOSEM\\experiment\\comparison_v13_20261201\\haystack_rasa\\env\\Scripts\\python.exe",
+    "-I",
+    "-B",
+    "-c",
+    "import sys,json,importlib.metadata as m,jinja2,numpy,pydantic; print(json.dumps({'prefix':sys.prefix,'executable':sys.executable,'versions':{k:m.version(k) for k in ['Jinja2','numpy','pydantic','networkx','openai']},'origins':{x.__name__:x.__file__ for x in [jinja2,numpy,pydantic]}}))"
+  ],
+  "seconds": 0.5570582998916507,
+  "result": {
+    "prefix": "C:\\Users\\narim\\OneDrive\\Documents\\ChatGPT\\TOSEM\\experiment\\comparison_v13_20261201\\haystack_rasa\\env",
+    "executable": "C:\\Users\\narim\\OneDrive\\Documents\\ChatGPT\\TOSEM\\experiment\\comparison_v13_20261201\\haystack_rasa\\env\\Scripts\\python.exe",
+    "versions": {
+      "Jinja2": "3.1.6",
+      "numpy": "2.5.5",
+      "pydantic": "2.14.4",
+      "networkx": "3.7",
+      "openai": "3.61.0"
+    },
+    "origins": {
+      "jinja2": "C:\\Users\\narim\\OneDrive\\Documents\\ChatGPT\\TOSEM\\experiment\\comparison_v13_20261201\\haystack_rasa\\env\\Lib\\site-packages\\jinja2\\__init__.py",
+      "numpy": "C:\\Users\\narim\\OneDrive\\Documents\\ChatGPT\\TOSEM\\experiment\\comparison_v13_20261201\\haystack_rasa\\env\\Lib\\site-packages\\numpy\\__init__.py",
+      "pydantic": "C:\\Users\\narim\\OneDrive\\Documents\\ChatGPT\\TOSEM\\experiment\\comparison_v13_20261201\\haystack_rasa\\env\\Lib\\site-packages\\pydantic\\__init__.py"
+    }
+  },
+  "target_calls": 0,
+  "new_downloaded_dependency_bytes": 0
+}
